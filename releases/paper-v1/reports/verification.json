@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "ordinary": {
+    "points": 4802,
+    "complete_points": 4134,
+    "timings": 414460
+  },
+  "extended_qubits": {
+    "points": 24,
+    "complete_points": 24,
+    "timings": 2400
+  },
+  "records": 46180,
+  "input_recipes": 430,
+  "figure_rows_verified": 3682,
+  "ratios_verified": 30,
+  "source_record_checksums_verified": 46180,
+  "ordinary_input_recipes_reconstructed": 350,
+  "extended_input_pairs_matched": 120,
+  "figures_rendered": 11,
+  "vector_pdf_svg_checks": true,
+  "smoke_example_checks": 5,
+  "privacy_scan": {
+    "passed": true,
+    "scope": "plain text, compressed record streams and source snapshot members"
+  },
+  "clean_clone": {
+    "passed": true,
+    "fresh_plot_environment": true,
+    "benchmark_packages_required": false,
+    "figures_regenerated": 11,
+    "identical_numerical_exports": true,
+    "path_with_spaces": true
+  },
+  "local_replay": {
+    "dense_commutator_records_passed": 2,
+    "partial_pilot_not_production": true,
+    "older_build_rejected_for_adaptive_sparse_tasks": true
+  }
+}

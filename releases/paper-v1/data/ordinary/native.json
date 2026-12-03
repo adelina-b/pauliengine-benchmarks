@@ -1,0 +1,1095 @@
+{
+  "libraries": {
+    "paulib": {
+      "name": "PauLIB",
+      "threads": [
+        1,
+        16,
+        64
+      ],
+      "errors": [],
+      "stopped": [],
+      "version": "cbdf68e"
+    },
+    "stim": {
+      "name": "Stim, sums emulated",
+      "threads": [
+        1
+      ],
+      "errors": [],
+      "stopped": [],
+      "version": "ffe0d04"
+    },
+    "qulacs": {
+      "name": "Qulacs",
+      "threads": [
+        1,
+        16,
+        64
+      ],
+      "errors": [],
+      "stopped": [],
+      "version": "66a0aaff"
+    },
+    "fastfermion": {
+      "name": "fastfermion",
+      "threads": [
+        1,
+        16,
+        64
+      ],
+      "errors": [],
+      "stopped": [],
+      "version": "2dc495d"
+    },
+    "fast_pauli": {
+      "name": "fast-pauli",
+      "threads": [
+        1,
+        16,
+        64
+      ],
+      "errors": [],
+      "stopped": [],
+      "version": "0225a88"
+    },
+    "tket": {
+      "name": "tket, sums emulated",
+      "threads": [
+        1
+      ],
+      "errors": [],
+      "stopped": [],
+      "version": "dbf6e1a49"
+    },
+    "zixy": {
+      "name": "zixy",
+      "threads": [
+        1,
+        16,
+        64
+      ],
+      "errors": [],
+      "stopped": [],
+      "version": "crate 0.4.3"
+    },
+    "struqture": {
+      "name": "struqture",
+      "threads": [
+        1,
+        16,
+        64
+      ],
+      "errors": [],
+      "stopped": [],
+      "version": "crate 2.6.0"
+    },
+    "qiskit_so": {
+      "name": "Qiskit SparseObservable",
+      "threads": [
+        1,
+        16,
+        64
+      ],
+      "errors": [],
+      "stopped": [],
+      "version": "cf8c5aedf"
+    },
+    "paulistrings_jl": {
+      "name": "PauliStrings.jl",
+      "threads": [
+        1
+      ],
+      "errors": [],
+      "stopped": [],
+      "version": null
+    },
+    "quantumclifford": {
+      "name": "QuantumClifford.jl, sums emulated",
+      "threads": [
+        1
+      ],
+      "errors": [],
+      "stopped": [],
+      "version": null
+    },
+    "binsim": {
+      "name": "BinSim",
+      "threads": [
+        1
+      ],
+      "errors": [],
+      "stopped": [],
+      "version": "6fa8a4e"
+    },
+    "pauliengine": {
+      "name": "PauliEngine",
+      "threads": [
+        1,
+        16,
+        64
+      ],
+      "errors": [],
+      "stopped": [],
+      "version": null,
+      "versions": [
+        "bdbed35",
+        "fac5748"
+      ]
+    }
+  },
+  "hardware": {
+    "os": {
+      "system": "Linux",
+      "release": "6.8.0-117-generic",
+      "version": "#117-Ubuntu SMP PREEMPT_DYNAMIC Tue May  5 19:26:24 UTC 2026",
+      "machine": "x86_64"
+    },
+    "cpu": {
+      "model": "AMD EPYC 7713 64-Core Processor",
+      "logical_cores": 128
+    },
+    "memory": {
+      "total_bytes": 1081617055744
+    },
+    "python": {
+      "version": "3.12.16",
+      "implementation": "CPython"
+    },
+    "packages": {
+      "pauliengine": "mixed revisions; see build_variants",
+      "numpy": "2.2.6"
+    },
+    "git": {
+      "commit": "88dfa3f9ac9c14824ed2c2b2ed85b96ee977a3fd"
+    }
+  },
+  "config": {
+    "threads": [
+      1,
+      16,
+      64
+    ],
+    "instances": 10,
+    "repeats": 10,
+    "scans": [
+      {
+        "name": "terms_dense",
+        "title": "dense strings, 64 qubits",
+        "axis": "n_terms",
+        "values": [
+          10,
+          32,
+          100,
+          316,
+          1000,
+          3162
+        ],
+        "fixed": 64,
+        "weight": null
+      },
+      {
+        "name": "terms_local",
+        "title": "weight-4 strings, 64 qubits",
+        "axis": "n_terms",
+        "values": [
+          10,
+          32,
+          100,
+          316,
+          1000,
+          3162
+        ],
+        "fixed": 64,
+        "weight": 4
+      },
+      {
+        "name": "qubits_dense",
+        "title": "dense strings, 316 terms",
+        "axis": "n_qubits",
+        "values": [
+          8,
+          16,
+          32,
+          64,
+          128,
+          256,
+          512,
+          1024
+        ],
+        "fixed": 316,
+        "weight": null
+      },
+      {
+        "name": "qubits_local",
+        "title": "weight-4 strings, 316 terms",
+        "axis": "n_qubits",
+        "values": [
+          8,
+          16,
+          32,
+          64,
+          128,
+          256,
+          512,
+          1024,
+          2048,
+          4096
+        ],
+        "fixed": 316,
+        "weight": 4
+      }
+    ]
+  },
+  "sources": {
+    "pauliengine": {
+      "status": "mixed",
+      "scope": {
+        "scope": {
+          "interfaces": [
+            "frontend",
+            "native"
+          ],
+          "library": "pauliengine",
+          "scan": "terms_local",
+          "weight": 4,
+          "operations": [
+            "commutator"
+          ],
+          "threads": [
+            1,
+            16,
+            64
+          ],
+          "qubits": 64
+        },
+        "retained_pauli_revision": "fac574879b3d67075fb91637a3605100370a4bf5",
+        "replacement_pauli_revision": "fac574879b3d67075fb91637a3605100370a4bf5"
+      }
+    },
+    "PauLIB": {
+      "repository": "Flousen/PauLIB",
+      "requested": "cbdf68e",
+      "commit": "cbdf68e202f24e6ca23e499036f1333f2906870c",
+      "status": "ready"
+    },
+    "Stim": {
+      "repository": "quantumlib/Stim",
+      "requested": "ffe0d04",
+      "commit": "ffe0d043598ed5df0851a3e6b4920359a23fafbd",
+      "status": "ready"
+    },
+    "qulacs": {
+      "repository": "qulacs/qulacs",
+      "requested": "66a0aaf",
+      "commit": "66a0aaff47f8b7f1be52fae1845a48f5ee380842",
+      "status": "ready"
+    },
+    "fastfermion": {
+      "repository": "hfawzi/fastfermion",
+      "requested": "2dc495d",
+      "commit": "2dc495dbdeae12b08c23dd181138d1db4ef7d008",
+      "status": "ready"
+    },
+    "fast-pauli": {
+      "repository": "Qognitive/fast-pauli",
+      "requested": "0225a88",
+      "commit": "0225a8839108e26d53d2eaf821263ea80f5d4872",
+      "status": "ready"
+    },
+    "tket": {
+      "repository": "CQCL/tket",
+      "requested": "dbf6e1a",
+      "commit": "dbf6e1a49dcb96863bbd7c877d625bc8998a5d83",
+      "status": "ready"
+    },
+    "qiskit": {
+      "repository": "Qiskit/qiskit",
+      "requested": "cf8c5ae",
+      "commit": "cf8c5aedfac79ef6c7d892bb21a24673459ee781",
+      "status": "ready"
+    },
+    "BinSim": {
+      "repository": "halili138/BinSim",
+      "requested": "6fa8a4e",
+      "commit": "6fa8a4ed46bcf831afed36db2e48d4942d0b0d3a",
+      "status": "ready"
+    },
+    "PauliStrings.py": {
+      "repository": "nicolasloizeau/PauliStrings.py",
+      "requested": "main",
+      "commit": "86c72afe152dac033b4409dee5634f53cc077caf",
+      "status": "ready"
+    },
+    "pauliarray": {
+      "repository": "algolab-quantique/pauliarray",
+      "requested": "main",
+      "commit": "e0e245aa8c9470324f3454c9624e3412018fb106",
+      "status": "ready"
+    }
+  },
+  "build_variants": {
+    "1279e8d1bd0b6c084a4f69fa6a4078a2bc15d9653e21cf3de12077318c6b51cd": {
+      "entry": {
+        "status": "ready",
+        "command": [
+          "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/build/native/bin/paulib"
+        ],
+        "version": "cbdf68e",
+        "description": "g++ 13.3.0 -O3 -march=znver3 -fopenmp -DNDEBUG -ffast-math, as its own build",
+        "env": {
+          "LD_LIBRARY_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/base/lib:",
+          "JULIA_DEPOT_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/julia-depot"
+        },
+        "max_qubits": 1024,
+        "executable_sha256": "d697a6489cdf34b3ca4d63e5d12778a615e2b220560424499828b7288b93e8d5",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "881e6325f4766ef9a43c037a2d9aab52064e0dff032af1a7c6f15dc21963adf8": {
+      "entry": {
+        "status": "ready",
+        "command": [
+          "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/build/native/bin/stim"
+        ],
+        "version": "ffe0d04",
+        "description": "g++ 13.3.0 -O3 -march=znver3 -fopenmp -DNDEBUG",
+        "env": {
+          "LD_LIBRARY_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/base/lib:",
+          "JULIA_DEPOT_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/julia-depot"
+        },
+        "executable_sha256": "47c4c862bdd3f50533f3628292777ee2e9f5cfb7003e119cb7501f75e6e4b0c3",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "0c0e04da17d2e9a57aa237def4743080432b4e2ce48b68f6addf08c36e5c02c9": {
+      "entry": {
+        "status": "ready",
+        "command": [
+          "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/build/native/bin/qulacs"
+        ],
+        "version": "66a0aaff",
+        "description": "g++ 13.3.0 -O3 -march=znver3 -fopenmp -DNDEBUG",
+        "env": {
+          "LD_LIBRARY_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/base/lib:",
+          "JULIA_DEPOT_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/julia-depot"
+        },
+        "executable_sha256": "9d11d99406480ebffdfe50720b9a85c95d2bd385371c8bbf1a027b72e058d4ad",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": {
+        "repository": "qulacs/qulacs",
+        "requested": "66a0aaf",
+        "commit": "66a0aaff47f8b7f1be52fae1845a48f5ee380842",
+        "status": "ready"
+      },
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "43120a209a263b3055eb2a77dd0684a3723c7346fc8fdda1321dad6ad91c4579": {
+      "entry": {
+        "status": "ready",
+        "command": [
+          "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/build/native/bin/fastfermion"
+        ],
+        "version": "2dc495d",
+        "description": "g++ 13.3.0 -O3 -march=znver3 -fopenmp -DNDEBUG",
+        "env": {
+          "LD_LIBRARY_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/base/lib:",
+          "JULIA_DEPOT_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/julia-depot"
+        },
+        "max_qubits": 128,
+        "executable_sha256": "60ae9ecd4c15cc9e507690768dbb816045e3acf44fc6b4aed7c1a754ec9c6cc3",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": {
+        "repository": "hfawzi/fastfermion",
+        "requested": "2dc495d",
+        "commit": "2dc495dbdeae12b08c23dd181138d1db4ef7d008",
+        "status": "ready"
+      },
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "2788f74270f994d42c242402f8734bdb2639e189b97bf5c743621a76d750877d": {
+      "entry": {
+        "status": "ready",
+        "command": [
+          "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/build/native/bin/fast_pauli"
+        ],
+        "version": "0225a88",
+        "description": "g++ 13.3.0 -O3 -march=znver3 -fopenmp -DNDEBUG",
+        "env": {
+          "LD_LIBRARY_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/base/lib:",
+          "JULIA_DEPOT_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/julia-depot"
+        },
+        "executable_sha256": "a49e5c5a243c79a7ee77b46750cf046b47561ab8a0c4bd06e52a5afef7d32b26",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "1833174d66eb0532d88fdf45a311e0788d4309ef2d4c614e14cefa182befa051": {
+      "entry": {
+        "status": "ready",
+        "command": [
+          "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/build/native/bin/tket"
+        ],
+        "version": "dbf6e1a49",
+        "description": "g++ 13.3.0 -O3 -march=znver3 -fopenmp -DNDEBUG",
+        "env": {
+          "LD_LIBRARY_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/base/lib:",
+          "JULIA_DEPOT_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/julia-depot"
+        },
+        "executable_sha256": "98c91a372501c1bc2110f4fa8d4ff3761efda485387748ac852eb2dcac30617b",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": {
+        "repository": "CQCL/tket",
+        "requested": "dbf6e1a",
+        "commit": "dbf6e1a49dcb96863bbd7c877d625bc8998a5d83",
+        "status": "ready"
+      },
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "bd27e38929feff8121bb62af9701b3fd2018b77d1a1cb7d28b5d836b82f0e276": {
+      "entry": {
+        "status": "ready",
+        "command": [
+          "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/build/native/cargo_target/release/zixy_backend"
+        ],
+        "version": "crate 0.4.3",
+        "description": "rustc 1.100.0 release, lto, codegen-units=1, target-cpu=znver3",
+        "env": {
+          "LD_LIBRARY_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/base/lib:",
+          "JULIA_DEPOT_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/julia-depot"
+        },
+        "executable_sha256": "1b6add5d72fcaa59264bc1403dadb9f2e14bd1efa99e8fc3f960843f6324a199",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "d5c184a385c2e082264168b474a6bc13988b59bd1771ebf8332be83b65aeb260": {
+      "entry": {
+        "status": "ready",
+        "command": [
+          "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/build/native/cargo_target/release/struqture_backend"
+        ],
+        "version": "crate 2.6.0",
+        "description": "rustc 1.100.0 release, lto, codegen-units=1, target-cpu=znver3",
+        "env": {
+          "LD_LIBRARY_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/base/lib:",
+          "JULIA_DEPOT_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/julia-depot"
+        },
+        "executable_sha256": "9d60466e8fa59e5ee752b68845e19ec016e39923639346e82fc51898f982d7cc",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "df057e53be6d40c6a3478f0c6c6a7116d33b3af0650d3c4ee7de2c9a839d410c": {
+      "entry": {
+        "status": "ready",
+        "command": [
+          "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/build/native/cargo_target/release/qiskit_so_backend"
+        ],
+        "version": "cf8c5aedf",
+        "description": "rustc 1.100.0 release, lto, codegen-units=1, target-cpu=znver3",
+        "env": {
+          "LD_LIBRARY_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/base/lib:",
+          "JULIA_DEPOT_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/julia-depot"
+        },
+        "executable_sha256": "09c80a11979bb35c967951d7f253d8f9b630699bcc9bd5fc456a66afc9c8cc86",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "2d6c72d20f1c200c04a51dafd248e9224edb502bf49d49b9fbd0471717a85546": {
+      "entry": {
+        "status": "ready",
+        "command": [
+          "<cluster-work>/julia-1.12.7/bin/julia",
+          "-O3",
+          "--project=<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/source/benchmarks/related/native/julia",
+          "--startup-file=no",
+          "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/source/benchmarks/related/native/julia/paulistrings.jl"
+        ],
+        "version": null,
+        "description": "Julia 1.12.7 -O3",
+        "env": {
+          "LD_LIBRARY_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/base/lib:",
+          "JULIA_DEPOT_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/julia-depot"
+        },
+        "executable_sha256": "582718c20c563d824b88a08e2a9d0afcf5015b3053f425697cecc79ec4e9ea36",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "6d0764c157fef2b29d817c17bca68812ee4e0e575b592b44fb00808b45fd4e82": {
+      "entry": {
+        "status": "ready",
+        "command": [
+          "<cluster-work>/julia-1.12.7/bin/julia",
+          "-O3",
+          "--project=<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/source/benchmarks/related/native/julia",
+          "--startup-file=no",
+          "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/source/benchmarks/related/native/julia/quantumclifford.jl"
+        ],
+        "version": null,
+        "description": "Julia 1.12.7 -O3",
+        "env": {
+          "LD_LIBRARY_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/base/lib:",
+          "JULIA_DEPOT_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/julia-depot"
+        },
+        "executable_sha256": "582718c20c563d824b88a08e2a9d0afcf5015b3053f425697cecc79ec4e9ea36",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "a1e5405121b8bc689ceae8c7ac1bf20bf779e37f7060ee0f10bcb1d7954d1bc5": {
+      "entry": {
+        "status": "ready",
+        "command": [
+          "<cluster-work>/julia-1.12.7/bin/julia",
+          "-O3",
+          "--project=<cluster-work>/pauliengine-benchmarks/preparations/20261119-licca-recovery/source/benchmarks/related/native/julia",
+          "--startup-file=no",
+          "<cluster-work>/pauliengine-benchmarks/preparations/20261119-licca-recovery/source/benchmarks/related/native/julia/binsim.jl"
+        ],
+        "version": "6fa8a4e",
+        "description": "Julia 1.12.7 -O3",
+        "env": {
+          "LD_LIBRARY_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/base/lib:",
+          "JULIA_DEPOT_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/julia-depot",
+          "BINSIM_ROOT": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/src/BinSim",
+          "BINSIM_COMMIT": "6fa8a4ed46bcf831afed36db2e48d4942d0b0d3a"
+        },
+        "max_qubits": 256,
+        "executable_sha256": "582718c20c563d824b88a08e2a9d0afcf5015b3053f425697cecc79ec4e9ea36",
+        "benchmark_build_commit": "1eb6be35194e4a0043c21daf56014246385848fa",
+        "limitations": [
+          "Pinned upstream zero-product constructor references undefined BinaryQubit. One-term JIT warm-up avoids creating an artificial zero product; comparator source and measured arithmetic are unmodified."
+        ]
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "69ef17eccfecec32455e6c4e10ee313eb106321569dc6f50b8369441ebf67f3f": {
+      "entry": {
+        "status": "ready",
+        "command": [
+          "<cluster-work>/pauliengine-benchmarks/preparations/20261123-licca-commutator-recheck/build/native/bin/pauliengine"
+        ],
+        "version": "fac5748",
+        "description": "g++ 13.3.0 -O3 -march=znver3 -fopenmp -DNDEBUG",
+        "env": {
+          "LD_LIBRARY_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/base/lib:",
+          "JULIA_DEPOT_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/julia-depot"
+        },
+        "source_commit": "fac574879b3d67075fb91637a3605100370a4bf5",
+        "executable_sha256": "8b5f4a60dbb05928f34b6ec4aaa33fe5facc3a71f6caf2972801664241874652",
+        "benchmark_build_commit": "88dfa3f9ac9c14824ed2c2b2ed85b96ee977a3fd"
+      },
+      "source": {
+        "repository": "tequilahub/pauliengine",
+        "requested": "fac574879b3d67075fb91637a3605100370a4bf5",
+        "commit": "fac574879b3d67075fb91637a3605100370a4bf5",
+        "status": "ready"
+      },
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "ddae9c092e6070b5351ee5403354c5f3fe69f8a7a85b0b4279cdb5e7020e126f": {
+      "entry": {
+        "status": "ready",
+        "command": [
+          "<cluster-work>/pauliengine-benchmarks/preparations/20261123-licca-weight4/build/native/bin/pauliengine"
+        ],
+        "version": "fac5748",
+        "description": "g++ 13.3.0 -O3 -march=znver3 -fopenmp -DNDEBUG",
+        "env": {
+          "LD_LIBRARY_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/base/lib:",
+          "JULIA_DEPOT_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/julia-depot"
+        },
+        "source_commit": "fac574879b3d67075fb91637a3605100370a4bf5",
+        "executable_sha256": "8b5f4a60dbb05928f34b6ec4aaa33fe5facc3a71f6caf2972801664241874652",
+        "benchmark_build_commit": "19a34b7ec509387d730fe98025ee5416644c7852"
+      },
+      "source": {
+        "repository": "tequilahub/pauliengine",
+        "requested": "fac574879b3d67075fb91637a3605100370a4bf5",
+        "commit": "fac574879b3d67075fb91637a3605100370a4bf5",
+        "status": "ready"
+      },
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "3ec5b5363b1b930e549628835f8f8ba812233e98797f4849330631eae842f4c1": {
+      "entry": {
+        "status": "ready",
+        "command": [
+          "<cluster-work>/pauliengine-benchmarks/preparations/20261120-licca-refresh/build/native/bin/pauliengine"
+        ],
+        "version": "bdbed35",
+        "description": "g++ 13.3.0 -O3 -march=znver3 -fopenmp -DNDEBUG",
+        "env": {
+          "LD_LIBRARY_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/base/lib:",
+          "JULIA_DEPOT_PATH": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/julia-depot"
+        },
+        "source_commit": "bdbed3598931eebcfaf04c3cff0c3a330c4a847e",
+        "executable_sha256": "48b60ea5e3d7bebcd647f44c180bb4d9bfa5be80988eecdc45d570a838ade324",
+        "benchmark_build_commit": "0e1cb3fa00f5061d5c0a38a6325a0f9a1f45b660"
+      },
+      "source": {
+        "repository": "tequilahub/pauliengine",
+        "requested": "bdbed3598931eebcfaf04c3cff0c3a330c4a847e",
+        "commit": "bdbed3598931eebcfaf04c3cff0c3a330c4a847e",
+        "status": "ready"
+      },
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "5f323a28411e287226ae1ab1e2bed1c51073c7fa0c5202ae041db8653fe6c60b": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/paulib/bin/python",
+        "requirement": null,
+        "python_path": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/src/PauLIB/python",
+        "freeze_sha256": "e3cee2688cd418ff2f722b697aadca394c234cbe4b1eb278180d251945f7f4d5",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "1b4045f0f24c5dbcf735795b5ef3b471a73162116a25a5fc17f6c9b2da5d3000": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/qiskit/bin/python",
+        "requirement": "qiskit==2.6.2",
+        "python_path": null,
+        "freeze_sha256": "14a8e6c3d8d93bca2c88ccd096332795f212163a490fd15e2b83014e0cfec1e9",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "d84c795fbf768fa7645f67a5a114831ddb464a2cd1da97021a230941285289f7": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/zixy/bin/python",
+        "requirement": "zixy==0.4.3",
+        "python_path": null,
+        "freeze_sha256": "440c4545c28c2d209c28117975a315415a92f207116158bc89e6e408825b9dd3",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "5573ad90df76730176f485b34a28c9c57cfda9200b5800bf1b732da93257fa60": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/fast_pauli/bin/python",
+        "requirement": null,
+        "python_path": null,
+        "freeze_sha256": "cc69c14badc254dd735673b67a64df4cd7bc32db70ec4eb83be53e5c462a570d",
+        "benchmark_build_commit": "7014edc2cf0785a6c3e7a96a1a64cb943c3bdb08"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "debe78722d12792c6c56eaa8b63a46a9e9a43bbb8b4b6aad896159f8305556c1": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/paulie/bin/python",
+        "requirement": "paulie==0.2.3",
+        "python_path": null,
+        "freeze_sha256": "6cd5b0cc83bf2f54402b4bd905088ddfc5155cc2ac65364c27dd8673d92d4205",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "a8f368e13827b8d9bec2f613fff5391035fc2604b0197b9f96088e5e37df0871": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/struqture/bin/python",
+        "requirement": "struqture-py==2.6.0",
+        "python_path": null,
+        "freeze_sha256": "0ec2e26d144a110f7ea58d5d0f7b6c103b7d221b6ed37e2dc43e3b88f0d19801",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "0434b2cad7195326cf0707c34070d16bcdc6210f96015a6cd5396265b109992f": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/qulacs/bin/python",
+        "requirement": "qulacs==0.6.14",
+        "python_path": null,
+        "freeze_sha256": "77adc68828ca2d1b709e9db5a9c4c5ead947101002710046c438a75cce105543",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": {
+        "repository": "qulacs/qulacs",
+        "requested": "66a0aaf",
+        "commit": "66a0aaff47f8b7f1be52fae1845a48f5ee380842",
+        "status": "ready"
+      },
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "103138a88a0e78f1dc56c10fe7506f6c7be26087e83bdce726e11b481847a950": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/fastfermion/bin/python",
+        "requirement": "fastfermion==0.2.0",
+        "python_path": null,
+        "freeze_sha256": "aba49fcd7719d741bfddfe494a8083ec021310f07f095b50418c7900069ec75e",
+        "benchmark_build_commit": "a460d75f0f34a3911fcc0a42a5691e1368a3b7f9"
+      },
+      "source": {
+        "repository": "hfawzi/fastfermion",
+        "requested": "2dc495d",
+        "commit": "2dc495dbdeae12b08c23dd181138d1db4ef7d008",
+        "status": "ready"
+      },
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "ae4520563589ef6a24dcb8ea46a18a294f403bbb7cd49677c4c7b02df323476a": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/paulistrings/bin/python",
+        "requirement": null,
+        "python_path": null,
+        "freeze_sha256": "08beafbecfab2f2d24f9a4ea40e0f46b4c0f415d1f80d3531f6002d2fac40acd",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "5591f6fe251835d744c7873d3b0c493d1de2fd045db6dbaea118085581d3bd20": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/stim/bin/python",
+        "requirement": "stim==1.16.0",
+        "python_path": null,
+        "freeze_sha256": "d978f1e53a284fa54f60253d3a3ecdcc62561a364973dbc05bda67876e4ee2d2",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "890ece4f568900aad111311a343a39544aec94c669568297b578a02101b9ed83": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/pauliarray/bin/python",
+        "requirement": "pauliarray==0.0.1",
+        "python_path": null,
+        "freeze_sha256": "dcea4f0dbf0fc9e36d3c16ca69b4d391385e3a207865bf9d7d88d9c650c36a6f",
+        "benchmark_build_commit": "7014edc2cf0785a6c3e7a96a1a64cb943c3bdb08"
+      },
+      "source": {
+        "repository": "algolab-quantique/pauliarray",
+        "requested": "main",
+        "commit": "e0e245aa8c9470324f3454c9624e3412018fb106",
+        "status": "ready"
+      },
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "6ef030f0e885d74b849d88d665b24914b442150d8361875cfb9820b0bdf326e6": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/symmer/bin/python",
+        "requirement": "symmer==0.0.10",
+        "python_path": null,
+        "freeze_sha256": "b0765061497d78a08c15f6448685adda3e2cf637014ec8f09b2a2ebc2d45031c",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "3a8225bac17c27552fc9f2a069302c77ad03c949c1c4d77e596a41d8435af736": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/openfermion/bin/python",
+        "requirement": "openfermion==1.8.1",
+        "python_path": null,
+        "freeze_sha256": "14d7032271bbcfc695d5c400428eb0cc95f5b1589a31f48b0a52783df00e3fb9",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "904d877ad3438da6e5acbc252737e214709c23974e9918d355e8320938a22317": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/pennylane/bin/python",
+        "requirement": "pennylane==0.42.3",
+        "python_path": null,
+        "freeze_sha256": "08b5412421da567d4bb130e809075c2ef2bc67b129a951acfad63449cb817269",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "cd54a9a88607aa85228d42f322a3e29ed2c846a9037f23363717ff27fa554106": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/cirq/bin/python",
+        "requirement": "cirq-core==1.5.0",
+        "python_path": null,
+        "freeze_sha256": "919a6c16cc596f3f11fdcf14581b276c4df29ea2d38802af207ca6cca8fefd66",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "76a0bf961787283ff608d5fecd74954fb6efc8948afa1aaf9835c2d21bc2b862": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/pytket/bin/python",
+        "requirement": "pytket==2.18.5",
+        "python_path": null,
+        "freeze_sha256": "eae871e5e90bfb958a2ec09b8b0f0666cd991f55485e1d133f9eadb8f709db14",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "adb1823ee14bf6971ca6d64f29b705c10c350fc7e42276ec5e0ba0c87a06414e": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261123-licca-weight4/envs/pauliengine/bin/python",
+        "version": "0.1.5.dev16",
+        "source_commit": "fac574879b3d67075fb91637a3605100370a4bf5",
+        "artifacts": {
+          "<cluster-work>/pauliengine-benchmarks/preparations/20261123-licca-weight4/envs/pauliengine/lib/python3.12/site-packages/pauliengine/_core.abi3.so": "c6b4bf26c09fde53e216c003e853a94d481a0558cb8708824d9df8232728a7d8"
+        },
+        "freeze_sha256": "98c827167a954b6fcfe0bbae85051c53e1fd33be15651c63cf6eb8584b3fe127",
+        "benchmark_build_commit": "19a34b7ec509387d730fe98025ee5416644c7852"
+      },
+      "source": {
+        "repository": "tequilahub/pauliengine",
+        "requested": "fac574879b3d67075fb91637a3605100370a4bf5",
+        "commit": "fac574879b3d67075fb91637a3605100370a4bf5",
+        "status": "ready"
+      },
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "3bd6f3ceaa815054d231d0da179bfffcb57095da42befc94c3cd6f2ac3a312ac": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261123-licca-commutator-recheck/envs/pauliengine/bin/python",
+        "version": "0.1.5.dev16",
+        "source_commit": "fac574879b3d67075fb91637a3605100370a4bf5",
+        "artifacts": {
+          "<cluster-work>/pauliengine-benchmarks/preparations/20261123-licca-commutator-recheck/envs/pauliengine/lib/python3.12/site-packages/pauliengine/_core.abi3.so": "c6b4bf26c09fde53e216c003e853a94d481a0558cb8708824d9df8232728a7d8"
+        },
+        "freeze_sha256": "129579de10e0a83109bfb7dca502b621eaa3dd67b586fe51895cbfc66df3db95",
+        "benchmark_build_commit": "88dfa3f9ac9c14824ed2c2b2ed85b96ee977a3fd"
+      },
+      "source": {
+        "repository": "tequilahub/pauliengine",
+        "requested": "fac574879b3d67075fb91637a3605100370a4bf5",
+        "commit": "fac574879b3d67075fb91637a3605100370a4bf5",
+        "status": "ready"
+      },
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "e6639fca9de924b699c09c5f1aeb7bdb7270e88fd6be453b6ee0671d356b98c2": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/cirq/bin/python",
+        "requirement": "cirq-core==1.5.0",
+        "python_path": null,
+        "freeze_sha256": "919a6c16cc596f3f11fdcf14581b276c4df29ea2d38802af207ca6cca8fefd66",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6",
+        "adapter_source_sha256": "567a4fa817e4a0184b75067f629f75e56e8510717d2670df3521b27cc31014a4"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "0bdaaee7c68a839c4e13926aa8708d340c4a6433778a4b0577acf0726b74d5c2": {
+      "entry": {
+        "status": "ready",
+        "python": "<cluster-work>/pauliengine-benchmarks/preparations/20261117-licca-v1/envs/pytket/bin/python",
+        "requirement": "pytket==2.18.5",
+        "python_path": null,
+        "freeze_sha256": "eae871e5e90bfb958a2ec09b8b0f0666cd991f55485e1d133f9eadb8f709db14",
+        "benchmark_build_commit": "efe28603aa988ad04ccccbc5d36bf3740cfae8d6",
+        "adapter_source_sha256": "6aaba1e66c59e719d630e3ffe53449674f23cf79c9216f5f400d450923c78812"
+      },
+      "source": null,
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    },
+    "7ae3bcd20f69a0c64dc58f9bb5b478c32f25869edd5b5bd96a640f999ce1ed67": {
+      "entry": {
+        "status": "ready",
+        "command": [
+          "<cluster-work>/pauliengine-benchmarks/preparations/20261130-licca-lowweight-products/bin/pauliengine-adaptive"
+        ],
+        "version": "92882dc",
+        "executable_sha256": "8c14a49929759164b5d6ad5a635d518e9d86d14c880f9c9d4b7ab46dc25ba14b",
+        "compiler": "GCC13.3 -std=c++20 -O3 -DNDEBUG -march=znver3 -fopenmp",
+        "adapter": "adaptive mean-weight public C++ sums; Python-equivalent default dispatch; dispatch and conversion timed",
+        "artifacts": {
+          "<cluster-work>/pauliengine-benchmarks/preparations/20261130-licca-lowweight-products/source-v2/benchmarks/related/native/cpp/pauliengine_adaptive.cpp": "70afcf8ed87e6b13dd709c664340d35accc82de8824d89ccf56ea3411f10ed83"
+        }
+      },
+      "source": {
+        "repository": "tequilahub/pauliengine",
+        "commit": "92882dcb78d9dfa504d23196f661fc230819cc96",
+        "requested": "92882dcb78d9dfa504d23196f661fc230819cc96",
+        "status": "ready"
+      },
+      "environment": {
+        "architecture": "znver3",
+        "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+        "platform": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39"
+      }
+    }
+  }
+}

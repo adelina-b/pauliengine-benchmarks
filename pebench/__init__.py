@@ -1,0 +1,1 @@
+"""Reproducible PauliEngine benchmark artifact."""

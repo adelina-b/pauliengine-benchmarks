@@ -1,0 +1,79 @@
+[
+  {
+    "figure": "figures/appendix/frontend-commutators-t64.pdf",
+    "width_mm": 178.0000000000147,
+    "height_mm": 98.00000000001722,
+    "embedded_palatino": true,
+    "vector_svg": true
+  },
+  {
+    "figure": "figures/appendix/frontend-multiplication-t64.pdf",
+    "width_mm": 178.0000000000147,
+    "height_mm": 98.00000000001722,
+    "embedded_palatino": true,
+    "vector_svg": true
+  },
+  {
+    "figure": "figures/appendix/frontend-runtime-factors-t1.pdf",
+    "width_mm": 178.0000000000147,
+    "height_mm": 88.99999999998971,
+    "embedded_palatino": true,
+    "vector_svg": true
+  },
+  {
+    "figure": "figures/appendix/native-commutators-t1.pdf",
+    "width_mm": 178.0000000000147,
+    "height_mm": 98.00000000001722,
+    "embedded_palatino": true,
+    "vector_svg": true
+  },
+  {
+    "figure": "figures/appendix/native-commutators-t64.pdf",
+    "width_mm": 178.0000000000147,
+    "height_mm": 98.00000000001722,
+    "embedded_palatino": true,
+    "vector_svg": true
+  },
+  {
+    "figure": "figures/appendix/native-multiplication-t1.pdf",
+    "width_mm": 178.0000000000147,
+    "height_mm": 98.00000000001722,
+    "embedded_palatino": true,
+    "vector_svg": true
+  },
+  {
+    "figure": "figures/appendix/native-multiplication-t64.pdf",
+    "width_mm": 178.0000000000147,
+    "height_mm": 98.00000000001722,
+    "embedded_palatino": true,
+    "vector_svg": true
+  },
+  {
+    "figure": "figures/appendix/native-runtime-factors-t1.pdf",
+    "width_mm": 178.0000000000147,
+    "height_mm": 70.00000000000222,
+    "embedded_palatino": true,
+    "vector_svg": true
+  },
+  {
+    "figure": "figures/appendix/single-string-products-t1.pdf",
+    "width_mm": 178.0000000000147,
+    "height_mm": 63.999999999983885,
+    "embedded_palatino": true,
+    "vector_svg": true
+  },
+  {
+    "figure": "figures/main/frontend-commutators-t1.pdf",
+    "width_mm": 178.0000000000147,
+    "height_mm": 113.99999999999555,
+    "embedded_palatino": true,
+    "vector_svg": true
+  },
+  {
+    "figure": "figures/main/frontend-multiplication-t1.pdf",
+    "width_mm": 178.0000000000147,
+    "height_mm": 113.99999999999555,
+    "embedded_palatino": true,
+    "vector_svg": true
+  }
+]

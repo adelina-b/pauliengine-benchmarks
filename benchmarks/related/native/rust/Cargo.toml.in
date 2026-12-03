@@ -1,0 +1,34 @@
+# native_build.py writes this as Cargo.toml in the work directory, with the Qiskit checkout
+# filled in, because the Rust core of Qiskit is not on crates.io.
+[package]
+name = "native_backends"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[[bin]]
+name = "zixy_backend"
+path = "src/bin/zixy_backend.rs"
+
+[[bin]]
+name = "struqture_backend"
+path = "src/bin/struqture_backend.rs"
+
+[[bin]]
+name = "qiskit_so_backend"
+path = "src/bin/qiskit_so_backend.rs"
+
+[lib]
+name = "harness"
+path = "src/harness.rs"
+
+[dependencies]
+zixy = "=0.4.3"
+struqture = "=2.6.0"
+qoqo_calculator = { version = ">=1.8", default-features = false }
+num-complex = "0.4"
+qiskit-quantum-info = { path = "@QISKIT@/crates/quantum_info" }
+
+[profile.release]
+lto = "fat"
+codegen-units = 1

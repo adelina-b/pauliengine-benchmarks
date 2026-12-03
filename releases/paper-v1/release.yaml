@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "release": "paper-v1",
+  "status": "local-private-review-candidate",
+  "scope": "ordinary arithmetic and supporting extended-qubit data",
+  "manuscript_snapshot": "author-supplied eleven figure filenames; final manuscript revision and citation pending",
+  "figures": "figures.yaml",
+  "tables": "tables.yaml",
+  "data": {
+    "ordinary": "data/ordinary",
+    "extension": "data/ordinary/extended-qubits"
+  },
+  "provenance": "provenance/selection.json",
+  "source_snapshots": "provenance/source-snapshots.json",
+  "checksums": "checksums.json",
+  "counts": {
+    "figures": 11,
+    "ordinary_timings": 414460,
+    "extension_timings": 2400,
+    "ordinary_complete_points": 4134,
+    "ordinary_incomplete_points": 668
+  },
+  "pending": [
+    "final manuscript citation and figure numbers",
+    "data license and author credit approval",
+    "private GitHub owner/name",
+    "full comparator/native rebuild on matching Linux system"
+  ]
+}

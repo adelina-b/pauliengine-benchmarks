@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pauliengine-benchmarks"
+version = "0.1.0"
+description = "Data and experiments for ordinary Pauli arithmetic benchmarks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.optional-dependencies]
+plots = ["matplotlib==3.11.2", "numpy==2.3.5", "Pillow==13.0.0", "fonttools==4.69.1", "pypdf==6.21.4"]
+smoke = ["pauliengine==0.1.4"]
+
+[tool.setuptools.packages.find]
+include = ["pebench*", "benchmarks*"]

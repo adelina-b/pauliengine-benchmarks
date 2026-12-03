@@ -1,0 +1,13 @@
+[
+  {
+    "id": "runtime-factors",
+    "path": "figures/runtime-factors.csv",
+    "renderer": "pebench.render",
+    "description": "Runtime factors for both interfaces"
+  },
+  {
+    "id": "validation-coverage",
+    "path": "reports/validation-coverage.json",
+    "description": "Selected task validation scope and maximum deviations"
+  }
+]

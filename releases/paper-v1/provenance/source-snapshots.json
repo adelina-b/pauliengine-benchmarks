@@ -1,0 +1,1464 @@
+{
+  "0e1cb3fa00f5061d5c0a38a6325a0f9a1f45b660": {
+    "manifest_origins": [
+      {
+        "run": "20261124-licca-weight4-qubits-v2-production",
+        "manifest": "base-base-manifest.json",
+        "manifest_hash": "c80c9c51aafafd746f62c24cea2eb8d204106e65cc6504d08bab01dcad7e062c"
+      },
+      {
+        "run": "20261124-licca-weight4-qubits-v2-production",
+        "manifest": "base-base-addition-manifest.json",
+        "manifest_hash": "420215a464a8e668a5e1b6c49fafacf83c2763b4dad567aac613d9f3e9f21809"
+      }
+    ],
+    "source_archive": "provenance/source-snapshots/0e1cb3fa00f5061d5c0a38a6325a0f9a1f45b660.tar.gz",
+    "files": {
+      "benchmarks/cluster/cli.py": {
+        "original_sha256": "e452ee41c0146135a954de0ce1c343904ba5510b430a93a17d65bbf5ac7ea73a",
+        "public_sha256": "39be3fcea0adf02fc21d91c9ab2c81123e00330a27029ca847ee151a1fa92cdf"
+      },
+      "benchmarks/cluster/model.py": {
+        "original_sha256": "7e825a86461647dd0e5c7b7c915f8e09b23ed556acee982187ba869e9c40fe4f",
+        "public_sha256": "7e825a86461647dd0e5c7b7c915f8e09b23ed556acee982187ba869e9c40fe4f"
+      },
+      "benchmarks/cluster/setup.py": {
+        "original_sha256": "ebe3ab329273e363040f7df75d533599ff7c11862346a6591d34663d3a1d8ad0",
+        "public_sha256": "2c2d6432c43bd9ea3164396a600119a23ecaf4e99f70f66c3e504daf75248338"
+      },
+      "benchmarks/cluster/worker.py": {
+        "original_sha256": "ebc980420dd8550ab2e0d83bbe2b20dd37a48941252bcca45013e1fd67345c6d",
+        "public_sha256": "ebc980420dd8550ab2e0d83bbe2b20dd37a48941252bcca45013e1fd67345c6d"
+      },
+      "benchmarks/related/__init__.py": {
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "benchmarks/related/native/README.md": {
+        "original_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7",
+        "public_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7"
+      },
+      "benchmarks/related/native/cpp/fast_pauli.cpp": {
+        "original_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83",
+        "public_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83"
+      },
+      "benchmarks/related/native/cpp/fastfermion.cpp": {
+        "original_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0",
+        "public_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0"
+      },
+      "benchmarks/related/native/cpp/harness.h": {
+        "original_sha256": "97303b81e28280e097f76524dde0a0b2978fcafe5954470836f7d3efea3e2ec5",
+        "public_sha256": "97303b81e28280e097f76524dde0a0b2978fcafe5954470836f7d3efea3e2ec5"
+      },
+      "benchmarks/related/native/cpp/paulib.cpp": {
+        "original_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400",
+        "public_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400"
+      },
+      "benchmarks/related/native/cpp/pauliengine.cpp": {
+        "original_sha256": "3d8540d284512f37c0b2e7785ce8d76b4d337b932e5a691f9b83928ebe309c0f",
+        "public_sha256": "3d8540d284512f37c0b2e7785ce8d76b4d337b932e5a691f9b83928ebe309c0f"
+      },
+      "benchmarks/related/native/cpp/qulacs.cpp": {
+        "original_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74",
+        "public_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74"
+      },
+      "benchmarks/related/native/cpp/stim.cpp": {
+        "original_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428",
+        "public_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428"
+      },
+      "benchmarks/related/native/cpp/tket.cpp": {
+        "original_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7",
+        "public_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7"
+      },
+      "benchmarks/related/native/julia/Manifest.toml": {
+        "original_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73",
+        "public_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73"
+      },
+      "benchmarks/related/native/julia/Project.toml": {
+        "original_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc",
+        "public_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc"
+      },
+      "benchmarks/related/native/julia/binsim.jl": {
+        "original_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff",
+        "public_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff"
+      },
+      "benchmarks/related/native/julia/harness.jl": {
+        "original_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4",
+        "public_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4"
+      },
+      "benchmarks/related/native/julia/paulistrings.jl": {
+        "original_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48",
+        "public_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48"
+      },
+      "benchmarks/related/native/julia/quantumclifford.jl": {
+        "original_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903",
+        "public_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903"
+      },
+      "benchmarks/related/native/rust/Cargo.toml.in": {
+        "original_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c",
+        "public_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c"
+      },
+      "benchmarks/related/native/rust/src/bin/qiskit_so_backend.rs": {
+        "original_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c",
+        "public_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c"
+      },
+      "benchmarks/related/native/rust/src/bin/struqture_backend.rs": {
+        "original_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563",
+        "public_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563"
+      },
+      "benchmarks/related/native/rust/src/bin/zixy_backend.rs": {
+        "original_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084",
+        "public_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084"
+      },
+      "benchmarks/related/native/rust/src/harness.rs": {
+        "original_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51",
+        "public_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51"
+      },
+      "benchmarks/related/native_backends.py": {
+        "original_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b",
+        "public_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b"
+      },
+      "benchmarks/related/native_build.py": {
+        "original_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462",
+        "public_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462"
+      },
+      "benchmarks/related/paulistring_comparison.py": {
+        "original_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1",
+        "public_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1"
+      },
+      "benchmarks/related/plot_frontends.py": {
+        "original_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667",
+        "public_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667"
+      },
+      "benchmarks/related/python_frontends.py": {
+        "original_sha256": "c8a610952872ac7982b6837d9e46fbc96504c309796214464d123c4e4e83369d",
+        "public_sha256": "c8a610952872ac7982b6837d9e46fbc96504c309796214464d123c4e4e83369d"
+      }
+    }
+  },
+  "19a34b7ec509387d730fe98025ee5416644c7852": {
+    "manifest_origins": [
+      {
+        "run": "20261124-licca-weight4-qubits-v2-production",
+        "manifest": "base-addition-manifest.json",
+        "manifest_hash": "a2b84e3fa98e02aa4d70f3bbdb9fe059e71f6bd8615f094d1f1ecf79fe63f2ba"
+      },
+      {
+        "run": "20261124-licca-weight4-qubits-v2-production",
+        "manifest": "base-manifest.json",
+        "manifest_hash": "0d466aae94d2b444deffb2f9de9fd90ddb9499ff4ad3c0aae98dfa3ab8eaebd0"
+      }
+    ],
+    "source_archive": "provenance/source-snapshots/19a34b7ec509387d730fe98025ee5416644c7852.tar.gz",
+    "files": {
+      "benchmarks/cluster/cli.py": {
+        "original_sha256": "e452ee41c0146135a954de0ce1c343904ba5510b430a93a17d65bbf5ac7ea73a",
+        "public_sha256": "39be3fcea0adf02fc21d91c9ab2c81123e00330a27029ca847ee151a1fa92cdf"
+      },
+      "benchmarks/cluster/model.py": {
+        "original_sha256": "323e10c76c8541bf26d5e76407d3011ac235e90eca91098a38962f6ff12b16d8",
+        "public_sha256": "323e10c76c8541bf26d5e76407d3011ac235e90eca91098a38962f6ff12b16d8"
+      },
+      "benchmarks/cluster/setup.py": {
+        "original_sha256": "ebe3ab329273e363040f7df75d533599ff7c11862346a6591d34663d3a1d8ad0",
+        "public_sha256": "2c2d6432c43bd9ea3164396a600119a23ecaf4e99f70f66c3e504daf75248338"
+      },
+      "benchmarks/cluster/weight4.py": {
+        "original_sha256": "05a6d468956168e7ee795dabadd5d6b1bf1ebb51eba48116b170300173d9bc3b",
+        "public_sha256": "a1e3e8b1325981622152b3b9d77ab68edecbe16f393f934654ab3238e1a76e25"
+      },
+      "benchmarks/cluster/worker.py": {
+        "original_sha256": "ebc980420dd8550ab2e0d83bbe2b20dd37a48941252bcca45013e1fd67345c6d",
+        "public_sha256": "ebc980420dd8550ab2e0d83bbe2b20dd37a48941252bcca45013e1fd67345c6d"
+      },
+      "benchmarks/related/__init__.py": {
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "benchmarks/related/native/README.md": {
+        "original_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7",
+        "public_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7"
+      },
+      "benchmarks/related/native/cpp/fast_pauli.cpp": {
+        "original_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83",
+        "public_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83"
+      },
+      "benchmarks/related/native/cpp/fastfermion.cpp": {
+        "original_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0",
+        "public_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0"
+      },
+      "benchmarks/related/native/cpp/harness.h": {
+        "original_sha256": "97303b81e28280e097f76524dde0a0b2978fcafe5954470836f7d3efea3e2ec5",
+        "public_sha256": "97303b81e28280e097f76524dde0a0b2978fcafe5954470836f7d3efea3e2ec5"
+      },
+      "benchmarks/related/native/cpp/paulib.cpp": {
+        "original_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400",
+        "public_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400"
+      },
+      "benchmarks/related/native/cpp/pauliengine.cpp": {
+        "original_sha256": "3d8540d284512f37c0b2e7785ce8d76b4d337b932e5a691f9b83928ebe309c0f",
+        "public_sha256": "3d8540d284512f37c0b2e7785ce8d76b4d337b932e5a691f9b83928ebe309c0f"
+      },
+      "benchmarks/related/native/cpp/qulacs.cpp": {
+        "original_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74",
+        "public_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74"
+      },
+      "benchmarks/related/native/cpp/stim.cpp": {
+        "original_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428",
+        "public_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428"
+      },
+      "benchmarks/related/native/cpp/tket.cpp": {
+        "original_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7",
+        "public_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7"
+      },
+      "benchmarks/related/native/julia/Manifest.toml": {
+        "original_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73",
+        "public_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73"
+      },
+      "benchmarks/related/native/julia/Project.toml": {
+        "original_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc",
+        "public_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc"
+      },
+      "benchmarks/related/native/julia/binsim.jl": {
+        "original_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff",
+        "public_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff"
+      },
+      "benchmarks/related/native/julia/harness.jl": {
+        "original_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4",
+        "public_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4"
+      },
+      "benchmarks/related/native/julia/paulistrings.jl": {
+        "original_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48",
+        "public_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48"
+      },
+      "benchmarks/related/native/julia/quantumclifford.jl": {
+        "original_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903",
+        "public_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903"
+      },
+      "benchmarks/related/native/rust/Cargo.toml.in": {
+        "original_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c",
+        "public_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c"
+      },
+      "benchmarks/related/native/rust/src/bin/qiskit_so_backend.rs": {
+        "original_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c",
+        "public_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c"
+      },
+      "benchmarks/related/native/rust/src/bin/struqture_backend.rs": {
+        "original_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563",
+        "public_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563"
+      },
+      "benchmarks/related/native/rust/src/bin/zixy_backend.rs": {
+        "original_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084",
+        "public_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084"
+      },
+      "benchmarks/related/native/rust/src/harness.rs": {
+        "original_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51",
+        "public_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51"
+      },
+      "benchmarks/related/native_backends.py": {
+        "original_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b",
+        "public_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b"
+      },
+      "benchmarks/related/native_build.py": {
+        "original_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462",
+        "public_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462"
+      },
+      "benchmarks/related/paulistring_comparison.py": {
+        "original_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1",
+        "public_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1"
+      },
+      "benchmarks/related/plot_frontends.py": {
+        "original_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667",
+        "public_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667"
+      },
+      "benchmarks/related/python_frontends.py": {
+        "original_sha256": "c8a610952872ac7982b6837d9e46fbc96504c309796214464d123c4e4e83369d",
+        "public_sha256": "c8a610952872ac7982b6837d9e46fbc96504c309796214464d123c4e4e83369d"
+      }
+    }
+  },
+  "1eb6be35194e4a0043c21daf56014246385848fa": {
+    "manifest_origins": [
+      {
+        "run": "20261124-licca-weight4-qubits-v2-production",
+        "manifest": "base-base-base-manifest.json",
+        "manifest_hash": "f6a04b8c016f82f569a2a41bfb6320ead92abec48985188c2f5ff51c8890c6f6"
+      }
+    ],
+    "source_archive": "provenance/source-snapshots/1eb6be35194e4a0043c21daf56014246385848fa.tar.gz",
+    "files": {
+      "benchmarks/cluster/cli.py": {
+        "original_sha256": "fb7c7630b26dbfdf92e9e2fe8c49dc7711e89eafecff229bc64beeb820ea8f71",
+        "public_sha256": "d0a837301166b90aa91c59ee7519dd346d9c8ea62161dcfe00bf4bb0370a72c4"
+      },
+      "benchmarks/cluster/model.py": {
+        "original_sha256": "a767317f2582e70fb25ee0e1f4b5da59da25b2f612cf2a81526c7c86f8d408d4",
+        "public_sha256": "a767317f2582e70fb25ee0e1f4b5da59da25b2f612cf2a81526c7c86f8d408d4"
+      },
+      "benchmarks/cluster/setup.py": {
+        "original_sha256": "ebe3ab329273e363040f7df75d533599ff7c11862346a6591d34663d3a1d8ad0",
+        "public_sha256": "2c2d6432c43bd9ea3164396a600119a23ecaf4e99f70f66c3e504daf75248338"
+      },
+      "benchmarks/cluster/worker.py": {
+        "original_sha256": "15d94e89acfa07eeed942da5e003b1a6ae250ebcaaaec625c0d1378545525cd7",
+        "public_sha256": "15d94e89acfa07eeed942da5e003b1a6ae250ebcaaaec625c0d1378545525cd7"
+      },
+      "benchmarks/related/__init__.py": {
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "benchmarks/related/native/README.md": {
+        "original_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7",
+        "public_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7"
+      },
+      "benchmarks/related/native/cpp/fast_pauli.cpp": {
+        "original_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83",
+        "public_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83"
+      },
+      "benchmarks/related/native/cpp/fastfermion.cpp": {
+        "original_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0",
+        "public_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0"
+      },
+      "benchmarks/related/native/cpp/harness.h": {
+        "original_sha256": "b9ac1c7b8e610805d58a8553178a7a2d66b5a4e5a168c0846910644f597e19e5",
+        "public_sha256": "b9ac1c7b8e610805d58a8553178a7a2d66b5a4e5a168c0846910644f597e19e5"
+      },
+      "benchmarks/related/native/cpp/paulib.cpp": {
+        "original_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400",
+        "public_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400"
+      },
+      "benchmarks/related/native/cpp/pauliengine.cpp": {
+        "original_sha256": "c3ffe5d540a193a8cc04d41d8d5532db00c208505d14e414d142bdc098e781c3",
+        "public_sha256": "c3ffe5d540a193a8cc04d41d8d5532db00c208505d14e414d142bdc098e781c3"
+      },
+      "benchmarks/related/native/cpp/qulacs.cpp": {
+        "original_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74",
+        "public_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74"
+      },
+      "benchmarks/related/native/cpp/stim.cpp": {
+        "original_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428",
+        "public_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428"
+      },
+      "benchmarks/related/native/cpp/tket.cpp": {
+        "original_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7",
+        "public_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7"
+      },
+      "benchmarks/related/native/julia/Manifest.toml": {
+        "original_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73",
+        "public_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73"
+      },
+      "benchmarks/related/native/julia/Project.toml": {
+        "original_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc",
+        "public_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc"
+      },
+      "benchmarks/related/native/julia/binsim.jl": {
+        "original_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff",
+        "public_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff"
+      },
+      "benchmarks/related/native/julia/harness.jl": {
+        "original_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4",
+        "public_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4"
+      },
+      "benchmarks/related/native/julia/paulistrings.jl": {
+        "original_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48",
+        "public_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48"
+      },
+      "benchmarks/related/native/julia/quantumclifford.jl": {
+        "original_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903",
+        "public_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903"
+      },
+      "benchmarks/related/native/rust/Cargo.toml.in": {
+        "original_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c",
+        "public_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c"
+      },
+      "benchmarks/related/native/rust/src/bin/qiskit_so_backend.rs": {
+        "original_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c",
+        "public_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c"
+      },
+      "benchmarks/related/native/rust/src/bin/struqture_backend.rs": {
+        "original_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563",
+        "public_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563"
+      },
+      "benchmarks/related/native/rust/src/bin/zixy_backend.rs": {
+        "original_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084",
+        "public_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084"
+      },
+      "benchmarks/related/native/rust/src/harness.rs": {
+        "original_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51",
+        "public_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51"
+      },
+      "benchmarks/related/native_backends.py": {
+        "original_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b",
+        "public_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b"
+      },
+      "benchmarks/related/native_build.py": {
+        "original_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462",
+        "public_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462"
+      },
+      "benchmarks/related/paulistring_comparison.py": {
+        "original_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1",
+        "public_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1"
+      },
+      "benchmarks/related/plot_frontends.py": {
+        "original_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667",
+        "public_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667"
+      },
+      "benchmarks/related/python_frontends.py": {
+        "original_sha256": "c8a610952872ac7982b6837d9e46fbc96504c309796214464d123c4e4e83369d",
+        "public_sha256": "c8a610952872ac7982b6837d9e46fbc96504c309796214464d123c4e4e83369d"
+      }
+    }
+  },
+  "250ef293c714ec12ab54cd681cde6273804e40bb": {
+    "manifest_origins": [
+      {
+        "run": "20261130-licca-sparse-qubits-production",
+        "manifest": "base-manifest.json",
+        "manifest_hash": "48f22896a45e8ead25722284c2c05c7adef620f67ee0828d727ee57fac26459c"
+      }
+    ],
+    "source_archive": "provenance/source-snapshots/250ef293c714ec12ab54cd681cde6273804e40bb.tar.gz",
+    "files": {
+      "benchmarks/cluster/cli.py": {
+        "original_sha256": "5bbe3a776f458a7542dbf50d05d6298f42dd4773343390ee72dcf7fd7614392b",
+        "public_sha256": "ea2f1ffb162a50e603e677a0922dcb44f0444b6686d8909244f3f3f75ab5afca"
+      },
+      "benchmarks/cluster/model.py": {
+        "original_sha256": "b7bae998bf1e925fde0899a20735b5c1240fe214b043730f15aa27b781127e6c",
+        "public_sha256": "b7bae998bf1e925fde0899a20735b5c1240fe214b043730f15aa27b781127e6c"
+      },
+      "benchmarks/cluster/qubits_local.py": {
+        "original_sha256": "6c8ad88a5b45192a8b0637406ffba7aa752695e71404c37f388b3ed7c33c9826",
+        "public_sha256": "4298913cf16a9da112cc2bccf29d1650ca3fe7549191cabcde8ba48eb5453686"
+      },
+      "benchmarks/cluster/setup.py": {
+        "original_sha256": "ebe3ab329273e363040f7df75d533599ff7c11862346a6591d34663d3a1d8ad0",
+        "public_sha256": "2c2d6432c43bd9ea3164396a600119a23ecaf4e99f70f66c3e504daf75248338"
+      },
+      "benchmarks/cluster/sparse_refresh.py": {
+        "original_sha256": "b3cf3e62479f671b34a48f368a54a4dc9441049b18591548a34d563d834c6629",
+        "public_sha256": "e986d87f699120ab5d0b914d3abdd86cf6870a37339b36525dd6479f876f46a7"
+      },
+      "benchmarks/cluster/weight4.py": {
+        "original_sha256": "c743a91f5a12c417eb9eac5f29472971059c12264e523d98b515d083386a462c",
+        "public_sha256": "bcc01799ad760aacaaf863f8d83c49b8708b546d0a7e208f554435206ba9aa38"
+      },
+      "benchmarks/cluster/worker.py": {
+        "original_sha256": "aca8c020e58e813ceeaa4a225edd5bb40178d5b64e8cae38e2c3003c5441f725",
+        "public_sha256": "aca8c020e58e813ceeaa4a225edd5bb40178d5b64e8cae38e2c3003c5441f725"
+      },
+      "benchmarks/related/__init__.py": {
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "benchmarks/related/native/README.md": {
+        "original_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7",
+        "public_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7"
+      },
+      "benchmarks/related/native/cpp/fast_pauli.cpp": {
+        "original_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83",
+        "public_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83"
+      },
+      "benchmarks/related/native/cpp/fastfermion.cpp": {
+        "original_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0",
+        "public_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0"
+      },
+      "benchmarks/related/native/cpp/harness.h": {
+        "original_sha256": "97303b81e28280e097f76524dde0a0b2978fcafe5954470836f7d3efea3e2ec5",
+        "public_sha256": "97303b81e28280e097f76524dde0a0b2978fcafe5954470836f7d3efea3e2ec5"
+      },
+      "benchmarks/related/native/cpp/overlap_diagnostic.cpp": {
+        "original_sha256": "78cea681cd171bfe4afee9a9c189550db213304de1a8a61d0df3b250a013a12b",
+        "public_sha256": "78cea681cd171bfe4afee9a9c189550db213304de1a8a61d0df3b250a013a12b"
+      },
+      "benchmarks/related/native/cpp/paulib.cpp": {
+        "original_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400",
+        "public_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400"
+      },
+      "benchmarks/related/native/cpp/pauliengine.cpp": {
+        "original_sha256": "3d8540d284512f37c0b2e7785ce8d76b4d337b932e5a691f9b83928ebe309c0f",
+        "public_sha256": "3d8540d284512f37c0b2e7785ce8d76b4d337b932e5a691f9b83928ebe309c0f"
+      },
+      "benchmarks/related/native/cpp/qulacs.cpp": {
+        "original_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74",
+        "public_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74"
+      },
+      "benchmarks/related/native/cpp/stim.cpp": {
+        "original_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428",
+        "public_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428"
+      },
+      "benchmarks/related/native/cpp/tket.cpp": {
+        "original_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7",
+        "public_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7"
+      },
+      "benchmarks/related/native/julia/Manifest.toml": {
+        "original_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73",
+        "public_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73"
+      },
+      "benchmarks/related/native/julia/Project.toml": {
+        "original_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc",
+        "public_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc"
+      },
+      "benchmarks/related/native/julia/binsim.jl": {
+        "original_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff",
+        "public_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff"
+      },
+      "benchmarks/related/native/julia/harness.jl": {
+        "original_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4",
+        "public_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4"
+      },
+      "benchmarks/related/native/julia/paulistrings.jl": {
+        "original_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48",
+        "public_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48"
+      },
+      "benchmarks/related/native/julia/quantumclifford.jl": {
+        "original_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903",
+        "public_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903"
+      },
+      "benchmarks/related/native/rust/Cargo.toml.in": {
+        "original_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c",
+        "public_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c"
+      },
+      "benchmarks/related/native/rust/src/bin/qiskit_so_backend.rs": {
+        "original_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c",
+        "public_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c"
+      },
+      "benchmarks/related/native/rust/src/bin/struqture_backend.rs": {
+        "original_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563",
+        "public_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563"
+      },
+      "benchmarks/related/native/rust/src/bin/zixy_backend.rs": {
+        "original_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084",
+        "public_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084"
+      },
+      "benchmarks/related/native/rust/src/harness.rs": {
+        "original_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51",
+        "public_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51"
+      },
+      "benchmarks/related/native_backends.py": {
+        "original_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b",
+        "public_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b"
+      },
+      "benchmarks/related/native_build.py": {
+        "original_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462",
+        "public_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462"
+      },
+      "benchmarks/related/paulistring_comparison.py": {
+        "original_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1",
+        "public_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1"
+      },
+      "benchmarks/related/plot_frontends.py": {
+        "original_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667",
+        "public_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667"
+      },
+      "benchmarks/related/python_frontends.py": {
+        "original_sha256": "7d6f7e8b123508576b3c86e99d75a344152ac0fe1784ae45751c4670c5f7474b",
+        "public_sha256": "7d6f7e8b123508576b3c86e99d75a344152ac0fe1784ae45751c4670c5f7474b"
+      }
+    }
+  },
+  "5eb14d01f3d76d681558c16b9118737c3a3ed739": {
+    "manifest_origins": [
+      {
+        "run": "20261130-licca-lowweight-commutators-production",
+        "manifest": "manifest.json",
+        "manifest_hash": "615d49d776a11cc7eb37170bd9112bfc16c7a7739ef66ee42656536baefc1ba8"
+      }
+    ],
+    "source_archive": "provenance/source-snapshots/5eb14d01f3d76d681558c16b9118737c3a3ed739.tar.gz",
+    "files": {
+      "benchmarks/cluster/cli.py": {
+        "original_sha256": "5bbe3a776f458a7542dbf50d05d6298f42dd4773343390ee72dcf7fd7614392b",
+        "public_sha256": "ea2f1ffb162a50e603e677a0922dcb44f0444b6686d8909244f3f3f75ab5afca"
+      },
+      "benchmarks/cluster/lowweight_completion.py": {
+        "original_sha256": "565d673b9a1e685cb678034dd1e08c4bd80a57367fd0d2414bc7cd21414a6843",
+        "public_sha256": "d2c6ce59c7cf7a1cd9a8e770bc4f6dc6fcb9200da7e35fab5e891c7220132610"
+      },
+      "benchmarks/cluster/model.py": {
+        "original_sha256": "b7bae998bf1e925fde0899a20735b5c1240fe214b043730f15aa27b781127e6c",
+        "public_sha256": "b7bae998bf1e925fde0899a20735b5c1240fe214b043730f15aa27b781127e6c"
+      },
+      "benchmarks/cluster/qubits_local.py": {
+        "original_sha256": "6c8ad88a5b45192a8b0637406ffba7aa752695e71404c37f388b3ed7c33c9826",
+        "public_sha256": "4298913cf16a9da112cc2bccf29d1650ca3fe7549191cabcde8ba48eb5453686"
+      },
+      "benchmarks/cluster/setup.py": {
+        "original_sha256": "ebe3ab329273e363040f7df75d533599ff7c11862346a6591d34663d3a1d8ad0",
+        "public_sha256": "2c2d6432c43bd9ea3164396a600119a23ecaf4e99f70f66c3e504daf75248338"
+      },
+      "benchmarks/cluster/sparse_refresh.py": {
+        "original_sha256": "fe16ab8e5592bb58932ff212db3267f53fe46d618b7cf37de27ec158c57a3cca",
+        "public_sha256": "c37ded297c85bb8969968e094db9b69c6c42acffeff3ada96b93e147f0d52687"
+      },
+      "benchmarks/cluster/weight4.py": {
+        "original_sha256": "c743a91f5a12c417eb9eac5f29472971059c12264e523d98b515d083386a462c",
+        "public_sha256": "bcc01799ad760aacaaf863f8d83c49b8708b546d0a7e208f554435206ba9aa38"
+      },
+      "benchmarks/cluster/worker.py": {
+        "original_sha256": "dc67b77e68549202595fcc2276189a0b6e10e7d85e07349fcf431130b00f543b",
+        "public_sha256": "dc67b77e68549202595fcc2276189a0b6e10e7d85e07349fcf431130b00f543b"
+      },
+      "benchmarks/related/__init__.py": {
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "benchmarks/related/native/README.md": {
+        "original_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7",
+        "public_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7"
+      },
+      "benchmarks/related/native/cpp/fast_pauli.cpp": {
+        "original_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83",
+        "public_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83"
+      },
+      "benchmarks/related/native/cpp/fastfermion.cpp": {
+        "original_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0",
+        "public_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0"
+      },
+      "benchmarks/related/native/cpp/harness.h": {
+        "original_sha256": "97303b81e28280e097f76524dde0a0b2978fcafe5954470836f7d3efea3e2ec5",
+        "public_sha256": "97303b81e28280e097f76524dde0a0b2978fcafe5954470836f7d3efea3e2ec5"
+      },
+      "benchmarks/related/native/cpp/overlap_diagnostic.cpp": {
+        "original_sha256": "78cea681cd171bfe4afee9a9c189550db213304de1a8a61d0df3b250a013a12b",
+        "public_sha256": "78cea681cd171bfe4afee9a9c189550db213304de1a8a61d0df3b250a013a12b"
+      },
+      "benchmarks/related/native/cpp/paulib.cpp": {
+        "original_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400",
+        "public_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400"
+      },
+      "benchmarks/related/native/cpp/pauliengine.cpp": {
+        "original_sha256": "3d8540d284512f37c0b2e7785ce8d76b4d337b932e5a691f9b83928ebe309c0f",
+        "public_sha256": "3d8540d284512f37c0b2e7785ce8d76b4d337b932e5a691f9b83928ebe309c0f"
+      },
+      "benchmarks/related/native/cpp/pauliengine_adaptive.cpp": {
+        "original_sha256": "70afcf8ed87e6b13dd709c664340d35accc82de8824d89ccf56ea3411f10ed83",
+        "public_sha256": "70afcf8ed87e6b13dd709c664340d35accc82de8824d89ccf56ea3411f10ed83"
+      },
+      "benchmarks/related/native/cpp/qulacs.cpp": {
+        "original_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74",
+        "public_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74"
+      },
+      "benchmarks/related/native/cpp/stim.cpp": {
+        "original_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428",
+        "public_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428"
+      },
+      "benchmarks/related/native/cpp/tket.cpp": {
+        "original_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7",
+        "public_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7"
+      },
+      "benchmarks/related/native/julia/Manifest.toml": {
+        "original_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73",
+        "public_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73"
+      },
+      "benchmarks/related/native/julia/Project.toml": {
+        "original_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc",
+        "public_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc"
+      },
+      "benchmarks/related/native/julia/binsim.jl": {
+        "original_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff",
+        "public_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff"
+      },
+      "benchmarks/related/native/julia/harness.jl": {
+        "original_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4",
+        "public_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4"
+      },
+      "benchmarks/related/native/julia/paulistrings.jl": {
+        "original_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48",
+        "public_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48"
+      },
+      "benchmarks/related/native/julia/quantumclifford.jl": {
+        "original_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903",
+        "public_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903"
+      },
+      "benchmarks/related/native/rust/Cargo.toml.in": {
+        "original_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c",
+        "public_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c"
+      },
+      "benchmarks/related/native/rust/src/bin/qiskit_so_backend.rs": {
+        "original_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c",
+        "public_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c"
+      },
+      "benchmarks/related/native/rust/src/bin/struqture_backend.rs": {
+        "original_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563",
+        "public_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563"
+      },
+      "benchmarks/related/native/rust/src/bin/zixy_backend.rs": {
+        "original_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084",
+        "public_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084"
+      },
+      "benchmarks/related/native/rust/src/harness.rs": {
+        "original_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51",
+        "public_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51"
+      },
+      "benchmarks/related/native_backends.py": {
+        "original_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b",
+        "public_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b"
+      },
+      "benchmarks/related/native_build.py": {
+        "original_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462",
+        "public_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462"
+      },
+      "benchmarks/related/paulistring_comparison.py": {
+        "original_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1",
+        "public_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1"
+      },
+      "benchmarks/related/plot_frontends.py": {
+        "original_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667",
+        "public_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667"
+      },
+      "benchmarks/related/python_frontends.py": {
+        "original_sha256": "7d6f7e8b123508576b3c86e99d75a344152ac0fe1784ae45751c4670c5f7474b",
+        "public_sha256": "7d6f7e8b123508576b3c86e99d75a344152ac0fe1784ae45751c4670c5f7474b"
+      }
+    }
+  },
+  "77aba6fdd01f429accdc3f9dd22d708870a8c771": {
+    "manifest_origins": [
+      {
+        "run": "20261130-licca-lowweight-products-production",
+        "manifest": "manifest.json",
+        "manifest_hash": "17a9a888e77cfdf656ee0397dd3ee1c5eaca44b54a615aea74c77fd9b6154ef0"
+      }
+    ],
+    "source_archive": "provenance/source-snapshots/77aba6fdd01f429accdc3f9dd22d708870a8c771.tar.gz",
+    "files": {
+      "benchmarks/cluster/cli.py": {
+        "original_sha256": "5bbe3a776f458a7542dbf50d05d6298f42dd4773343390ee72dcf7fd7614392b",
+        "public_sha256": "ea2f1ffb162a50e603e677a0922dcb44f0444b6686d8909244f3f3f75ab5afca"
+      },
+      "benchmarks/cluster/lowweight_completion.py": {
+        "original_sha256": "b9721dd68fb325168630b26c274b1048d50c0e62957321f49027c64ba8242e89",
+        "public_sha256": "f5cb9ec6aa6240103c6740e2cd39b7d6b7f877c49e274336b40f00b3c4a7a0f4"
+      },
+      "benchmarks/cluster/model.py": {
+        "original_sha256": "b7bae998bf1e925fde0899a20735b5c1240fe214b043730f15aa27b781127e6c",
+        "public_sha256": "b7bae998bf1e925fde0899a20735b5c1240fe214b043730f15aa27b781127e6c"
+      },
+      "benchmarks/cluster/qubits_local.py": {
+        "original_sha256": "6c8ad88a5b45192a8b0637406ffba7aa752695e71404c37f388b3ed7c33c9826",
+        "public_sha256": "4298913cf16a9da112cc2bccf29d1650ca3fe7549191cabcde8ba48eb5453686"
+      },
+      "benchmarks/cluster/setup.py": {
+        "original_sha256": "ebe3ab329273e363040f7df75d533599ff7c11862346a6591d34663d3a1d8ad0",
+        "public_sha256": "2c2d6432c43bd9ea3164396a600119a23ecaf4e99f70f66c3e504daf75248338"
+      },
+      "benchmarks/cluster/sparse_refresh.py": {
+        "original_sha256": "fe16ab8e5592bb58932ff212db3267f53fe46d618b7cf37de27ec158c57a3cca",
+        "public_sha256": "c37ded297c85bb8969968e094db9b69c6c42acffeff3ada96b93e147f0d52687"
+      },
+      "benchmarks/cluster/weight4.py": {
+        "original_sha256": "c743a91f5a12c417eb9eac5f29472971059c12264e523d98b515d083386a462c",
+        "public_sha256": "bcc01799ad760aacaaf863f8d83c49b8708b546d0a7e208f554435206ba9aa38"
+      },
+      "benchmarks/cluster/worker.py": {
+        "original_sha256": "f678cd8badbcb4dd495174a8d4d5e3b09377ee9b30449e0cd854cc979cefd9cf",
+        "public_sha256": "f678cd8badbcb4dd495174a8d4d5e3b09377ee9b30449e0cd854cc979cefd9cf"
+      },
+      "benchmarks/related/__init__.py": {
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "benchmarks/related/native/README.md": {
+        "original_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7",
+        "public_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7"
+      },
+      "benchmarks/related/native/cpp/fast_pauli.cpp": {
+        "original_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83",
+        "public_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83"
+      },
+      "benchmarks/related/native/cpp/fastfermion.cpp": {
+        "original_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0",
+        "public_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0"
+      },
+      "benchmarks/related/native/cpp/harness.h": {
+        "original_sha256": "97303b81e28280e097f76524dde0a0b2978fcafe5954470836f7d3efea3e2ec5",
+        "public_sha256": "97303b81e28280e097f76524dde0a0b2978fcafe5954470836f7d3efea3e2ec5"
+      },
+      "benchmarks/related/native/cpp/overlap_diagnostic.cpp": {
+        "original_sha256": "78cea681cd171bfe4afee9a9c189550db213304de1a8a61d0df3b250a013a12b",
+        "public_sha256": "78cea681cd171bfe4afee9a9c189550db213304de1a8a61d0df3b250a013a12b"
+      },
+      "benchmarks/related/native/cpp/paulib.cpp": {
+        "original_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400",
+        "public_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400"
+      },
+      "benchmarks/related/native/cpp/pauliengine.cpp": {
+        "original_sha256": "3d8540d284512f37c0b2e7785ce8d76b4d337b932e5a691f9b83928ebe309c0f",
+        "public_sha256": "3d8540d284512f37c0b2e7785ce8d76b4d337b932e5a691f9b83928ebe309c0f"
+      },
+      "benchmarks/related/native/cpp/pauliengine_adaptive.cpp": {
+        "original_sha256": "70afcf8ed87e6b13dd709c664340d35accc82de8824d89ccf56ea3411f10ed83",
+        "public_sha256": "70afcf8ed87e6b13dd709c664340d35accc82de8824d89ccf56ea3411f10ed83"
+      },
+      "benchmarks/related/native/cpp/qulacs.cpp": {
+        "original_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74",
+        "public_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74"
+      },
+      "benchmarks/related/native/cpp/stim.cpp": {
+        "original_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428",
+        "public_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428"
+      },
+      "benchmarks/related/native/cpp/tket.cpp": {
+        "original_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7",
+        "public_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7"
+      },
+      "benchmarks/related/native/julia/Manifest.toml": {
+        "original_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73",
+        "public_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73"
+      },
+      "benchmarks/related/native/julia/Project.toml": {
+        "original_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc",
+        "public_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc"
+      },
+      "benchmarks/related/native/julia/binsim.jl": {
+        "original_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff",
+        "public_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff"
+      },
+      "benchmarks/related/native/julia/harness.jl": {
+        "original_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4",
+        "public_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4"
+      },
+      "benchmarks/related/native/julia/paulistrings.jl": {
+        "original_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48",
+        "public_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48"
+      },
+      "benchmarks/related/native/julia/quantumclifford.jl": {
+        "original_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903",
+        "public_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903"
+      },
+      "benchmarks/related/native/rust/Cargo.toml.in": {
+        "original_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c",
+        "public_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c"
+      },
+      "benchmarks/related/native/rust/src/bin/qiskit_so_backend.rs": {
+        "original_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c",
+        "public_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c"
+      },
+      "benchmarks/related/native/rust/src/bin/struqture_backend.rs": {
+        "original_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563",
+        "public_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563"
+      },
+      "benchmarks/related/native/rust/src/bin/zixy_backend.rs": {
+        "original_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084",
+        "public_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084"
+      },
+      "benchmarks/related/native/rust/src/harness.rs": {
+        "original_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51",
+        "public_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51"
+      },
+      "benchmarks/related/native_backends.py": {
+        "original_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b",
+        "public_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b"
+      },
+      "benchmarks/related/native_build.py": {
+        "original_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462",
+        "public_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462"
+      },
+      "benchmarks/related/paulistring_comparison.py": {
+        "original_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1",
+        "public_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1"
+      },
+      "benchmarks/related/plot_frontends.py": {
+        "original_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667",
+        "public_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667"
+      },
+      "benchmarks/related/python_frontends.py": {
+        "original_sha256": "7d6f7e8b123508576b3c86e99d75a344152ac0fe1784ae45751c4670c5f7474b",
+        "public_sha256": "7d6f7e8b123508576b3c86e99d75a344152ac0fe1784ae45751c4670c5f7474b"
+      }
+    }
+  },
+  "88dfa3f9ac9c14824ed2c2b2ed85b96ee977a3fd": {
+    "manifest_origins": [
+      {
+        "run": "20261124-licca-weight4-qubits-v2-production",
+        "manifest": "addition-manifest.json",
+        "manifest_hash": "0a871fab34f0a18e36530f72da4f79521133ca44c9881985c1de4e0166af25df"
+      }
+    ],
+    "source_archive": "provenance/source-snapshots/88dfa3f9ac9c14824ed2c2b2ed85b96ee977a3fd.tar.gz",
+    "files": {
+      "benchmarks/cluster/cli.py": {
+        "original_sha256": "a66ca98c576e6340dd1eab323a9f443a915ef9e2c35031f04e1d3b74bd19dc95",
+        "public_sha256": "f59cf65e077bdfde8898f59a58111924a4f8cba3de5d09b83d01f7064b7eae76"
+      },
+      "benchmarks/cluster/model.py": {
+        "original_sha256": "323e10c76c8541bf26d5e76407d3011ac235e90eca91098a38962f6ff12b16d8",
+        "public_sha256": "323e10c76c8541bf26d5e76407d3011ac235e90eca91098a38962f6ff12b16d8"
+      },
+      "benchmarks/cluster/setup.py": {
+        "original_sha256": "ebe3ab329273e363040f7df75d533599ff7c11862346a6591d34663d3a1d8ad0",
+        "public_sha256": "2c2d6432c43bd9ea3164396a600119a23ecaf4e99f70f66c3e504daf75248338"
+      },
+      "benchmarks/cluster/weight4.py": {
+        "original_sha256": "2171b0702bc3061fa24a47c6a5f653c18caecb730b26027ea7d1db4c83604c5b",
+        "public_sha256": "b373020edc14e8cd1c0878eb3d3178bf647414a8960188199bd1b2ddba3e1429"
+      },
+      "benchmarks/cluster/worker.py": {
+        "original_sha256": "ebc980420dd8550ab2e0d83bbe2b20dd37a48941252bcca45013e1fd67345c6d",
+        "public_sha256": "ebc980420dd8550ab2e0d83bbe2b20dd37a48941252bcca45013e1fd67345c6d"
+      },
+      "benchmarks/related/__init__.py": {
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "benchmarks/related/native/README.md": {
+        "original_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7",
+        "public_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7"
+      },
+      "benchmarks/related/native/cpp/fast_pauli.cpp": {
+        "original_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83",
+        "public_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83"
+      },
+      "benchmarks/related/native/cpp/fastfermion.cpp": {
+        "original_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0",
+        "public_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0"
+      },
+      "benchmarks/related/native/cpp/harness.h": {
+        "original_sha256": "97303b81e28280e097f76524dde0a0b2978fcafe5954470836f7d3efea3e2ec5",
+        "public_sha256": "97303b81e28280e097f76524dde0a0b2978fcafe5954470836f7d3efea3e2ec5"
+      },
+      "benchmarks/related/native/cpp/overlap_diagnostic.cpp": {
+        "original_sha256": "78cea681cd171bfe4afee9a9c189550db213304de1a8a61d0df3b250a013a12b",
+        "public_sha256": "78cea681cd171bfe4afee9a9c189550db213304de1a8a61d0df3b250a013a12b"
+      },
+      "benchmarks/related/native/cpp/paulib.cpp": {
+        "original_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400",
+        "public_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400"
+      },
+      "benchmarks/related/native/cpp/pauliengine.cpp": {
+        "original_sha256": "3d8540d284512f37c0b2e7785ce8d76b4d337b932e5a691f9b83928ebe309c0f",
+        "public_sha256": "3d8540d284512f37c0b2e7785ce8d76b4d337b932e5a691f9b83928ebe309c0f"
+      },
+      "benchmarks/related/native/cpp/qulacs.cpp": {
+        "original_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74",
+        "public_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74"
+      },
+      "benchmarks/related/native/cpp/stim.cpp": {
+        "original_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428",
+        "public_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428"
+      },
+      "benchmarks/related/native/cpp/tket.cpp": {
+        "original_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7",
+        "public_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7"
+      },
+      "benchmarks/related/native/julia/Manifest.toml": {
+        "original_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73",
+        "public_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73"
+      },
+      "benchmarks/related/native/julia/Project.toml": {
+        "original_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc",
+        "public_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc"
+      },
+      "benchmarks/related/native/julia/binsim.jl": {
+        "original_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff",
+        "public_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff"
+      },
+      "benchmarks/related/native/julia/harness.jl": {
+        "original_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4",
+        "public_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4"
+      },
+      "benchmarks/related/native/julia/paulistrings.jl": {
+        "original_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48",
+        "public_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48"
+      },
+      "benchmarks/related/native/julia/quantumclifford.jl": {
+        "original_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903",
+        "public_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903"
+      },
+      "benchmarks/related/native/rust/Cargo.toml.in": {
+        "original_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c",
+        "public_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c"
+      },
+      "benchmarks/related/native/rust/src/bin/qiskit_so_backend.rs": {
+        "original_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c",
+        "public_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c"
+      },
+      "benchmarks/related/native/rust/src/bin/struqture_backend.rs": {
+        "original_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563",
+        "public_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563"
+      },
+      "benchmarks/related/native/rust/src/bin/zixy_backend.rs": {
+        "original_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084",
+        "public_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084"
+      },
+      "benchmarks/related/native/rust/src/harness.rs": {
+        "original_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51",
+        "public_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51"
+      },
+      "benchmarks/related/native_backends.py": {
+        "original_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b",
+        "public_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b"
+      },
+      "benchmarks/related/native_build.py": {
+        "original_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462",
+        "public_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462"
+      },
+      "benchmarks/related/paulistring_comparison.py": {
+        "original_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1",
+        "public_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1"
+      },
+      "benchmarks/related/plot_frontends.py": {
+        "original_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667",
+        "public_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667"
+      },
+      "benchmarks/related/python_frontends.py": {
+        "original_sha256": "c8a610952872ac7982b6837d9e46fbc96504c309796214464d123c4e4e83369d",
+        "public_sha256": "c8a610952872ac7982b6837d9e46fbc96504c309796214464d123c4e4e83369d"
+      }
+    }
+  },
+  "9388fedc5cce5301c08a6ad2a87836d8ec693dbf": {
+    "manifest_origins": [
+      {
+        "run": "20261130-licca-ratio-extension-v2-production",
+        "manifest": "manifest.json",
+        "manifest_hash": "d66f2d0c97a4493c72891aeb23c5e10e9d205d0b96ec4c568be14ce435d18cb7"
+      }
+    ],
+    "source_archive": "provenance/source-snapshots/9388fedc5cce5301c08a6ad2a87836d8ec693dbf.tar.gz",
+    "files": {
+      "benchmarks/cluster/cli.py": {
+        "original_sha256": "5bbe3a776f458a7542dbf50d05d6298f42dd4773343390ee72dcf7fd7614392b",
+        "public_sha256": "ea2f1ffb162a50e603e677a0922dcb44f0444b6686d8909244f3f3f75ab5afca"
+      },
+      "benchmarks/cluster/lowweight_completion.py": {
+        "original_sha256": "565d673b9a1e685cb678034dd1e08c4bd80a57367fd0d2414bc7cd21414a6843",
+        "public_sha256": "d2c6ce59c7cf7a1cd9a8e770bc4f6dc6fcb9200da7e35fab5e891c7220132610"
+      },
+      "benchmarks/cluster/model.py": {
+        "original_sha256": "b7bae998bf1e925fde0899a20735b5c1240fe214b043730f15aa27b781127e6c",
+        "public_sha256": "b7bae998bf1e925fde0899a20735b5c1240fe214b043730f15aa27b781127e6c"
+      },
+      "benchmarks/cluster/qubits_local.py": {
+        "original_sha256": "6c8ad88a5b45192a8b0637406ffba7aa752695e71404c37f388b3ed7c33c9826",
+        "public_sha256": "4298913cf16a9da112cc2bccf29d1650ca3fe7549191cabcde8ba48eb5453686"
+      },
+      "benchmarks/cluster/ratio_extension.py": {
+        "original_sha256": "5aba4919637c7cbb9e17f1b60ad322d3e7f7f77e465bc51d436991c1382b0e15",
+        "public_sha256": "798a54a4f186226a605ab7dabec1978e1d92be24e7b336add175d32beebc7ca4"
+      },
+      "benchmarks/cluster/setup.py": {
+        "original_sha256": "ebe3ab329273e363040f7df75d533599ff7c11862346a6591d34663d3a1d8ad0",
+        "public_sha256": "2c2d6432c43bd9ea3164396a600119a23ecaf4e99f70f66c3e504daf75248338"
+      },
+      "benchmarks/cluster/sparse_refresh.py": {
+        "original_sha256": "fe16ab8e5592bb58932ff212db3267f53fe46d618b7cf37de27ec158c57a3cca",
+        "public_sha256": "c37ded297c85bb8969968e094db9b69c6c42acffeff3ada96b93e147f0d52687"
+      },
+      "benchmarks/cluster/weight4.py": {
+        "original_sha256": "c743a91f5a12c417eb9eac5f29472971059c12264e523d98b515d083386a462c",
+        "public_sha256": "bcc01799ad760aacaaf863f8d83c49b8708b546d0a7e208f554435206ba9aa38"
+      },
+      "benchmarks/cluster/worker.py": {
+        "original_sha256": "7f1982365c3c1f9540e1e74766d85fe38391eeef2377119d6b2a2fd401fe5b9c",
+        "public_sha256": "7f1982365c3c1f9540e1e74766d85fe38391eeef2377119d6b2a2fd401fe5b9c"
+      },
+      "benchmarks/related/__init__.py": {
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "benchmarks/related/native/README.md": {
+        "original_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7",
+        "public_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7"
+      },
+      "benchmarks/related/native/cpp/fast_pauli.cpp": {
+        "original_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83",
+        "public_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83"
+      },
+      "benchmarks/related/native/cpp/fastfermion.cpp": {
+        "original_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0",
+        "public_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0"
+      },
+      "benchmarks/related/native/cpp/harness.h": {
+        "original_sha256": "97303b81e28280e097f76524dde0a0b2978fcafe5954470836f7d3efea3e2ec5",
+        "public_sha256": "97303b81e28280e097f76524dde0a0b2978fcafe5954470836f7d3efea3e2ec5"
+      },
+      "benchmarks/related/native/cpp/overlap_diagnostic.cpp": {
+        "original_sha256": "78cea681cd171bfe4afee9a9c189550db213304de1a8a61d0df3b250a013a12b",
+        "public_sha256": "78cea681cd171bfe4afee9a9c189550db213304de1a8a61d0df3b250a013a12b"
+      },
+      "benchmarks/related/native/cpp/paulib.cpp": {
+        "original_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400",
+        "public_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400"
+      },
+      "benchmarks/related/native/cpp/pauliengine.cpp": {
+        "original_sha256": "3d8540d284512f37c0b2e7785ce8d76b4d337b932e5a691f9b83928ebe309c0f",
+        "public_sha256": "3d8540d284512f37c0b2e7785ce8d76b4d337b932e5a691f9b83928ebe309c0f"
+      },
+      "benchmarks/related/native/cpp/pauliengine_adaptive.cpp": {
+        "original_sha256": "70afcf8ed87e6b13dd709c664340d35accc82de8824d89ccf56ea3411f10ed83",
+        "public_sha256": "70afcf8ed87e6b13dd709c664340d35accc82de8824d89ccf56ea3411f10ed83"
+      },
+      "benchmarks/related/native/cpp/qulacs.cpp": {
+        "original_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74",
+        "public_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74"
+      },
+      "benchmarks/related/native/cpp/stim.cpp": {
+        "original_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428",
+        "public_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428"
+      },
+      "benchmarks/related/native/cpp/tket.cpp": {
+        "original_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7",
+        "public_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7"
+      },
+      "benchmarks/related/native/julia/Manifest.toml": {
+        "original_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73",
+        "public_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73"
+      },
+      "benchmarks/related/native/julia/Project.toml": {
+        "original_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc",
+        "public_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc"
+      },
+      "benchmarks/related/native/julia/binsim.jl": {
+        "original_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff",
+        "public_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff"
+      },
+      "benchmarks/related/native/julia/harness.jl": {
+        "original_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4",
+        "public_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4"
+      },
+      "benchmarks/related/native/julia/paulistrings.jl": {
+        "original_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48",
+        "public_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48"
+      },
+      "benchmarks/related/native/julia/quantumclifford.jl": {
+        "original_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903",
+        "public_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903"
+      },
+      "benchmarks/related/native/rust/Cargo.toml.in": {
+        "original_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c",
+        "public_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c"
+      },
+      "benchmarks/related/native/rust/src/bin/qiskit_so_backend.rs": {
+        "original_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c",
+        "public_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c"
+      },
+      "benchmarks/related/native/rust/src/bin/struqture_backend.rs": {
+        "original_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563",
+        "public_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563"
+      },
+      "benchmarks/related/native/rust/src/bin/zixy_backend.rs": {
+        "original_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084",
+        "public_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084"
+      },
+      "benchmarks/related/native/rust/src/harness.rs": {
+        "original_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51",
+        "public_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51"
+      },
+      "benchmarks/related/native_backends.py": {
+        "original_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b",
+        "public_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b"
+      },
+      "benchmarks/related/native_build.py": {
+        "original_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462",
+        "public_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462"
+      },
+      "benchmarks/related/paulistring_comparison.py": {
+        "original_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1",
+        "public_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1"
+      },
+      "benchmarks/related/plot_frontends.py": {
+        "original_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667",
+        "public_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667"
+      },
+      "benchmarks/related/python_frontends.py": {
+        "original_sha256": "7d6f7e8b123508576b3c86e99d75a344152ac0fe1784ae45751c4670c5f7474b",
+        "public_sha256": "7d6f7e8b123508576b3c86e99d75a344152ac0fe1784ae45751c4670c5f7474b"
+      }
+    }
+  },
+  "a32a825a50e3f4e416b6e41dcc322916e55ef6e4": {
+    "manifest_origins": [
+      {
+        "run": "20261124-licca-weight4-qubits-v2-production",
+        "manifest": "manifest.json",
+        "manifest_hash": "cbcbc9ed2e8b4d457ce24d98a19b8ba868dcbb5087787232f9a75b2e5ff4dcaf"
+      }
+    ],
+    "source_archive": "provenance/source-snapshots/a32a825a50e3f4e416b6e41dcc322916e55ef6e4.tar.gz",
+    "files": {
+      "benchmarks/cluster/cli.py": {
+        "original_sha256": "5bbe3a776f458a7542dbf50d05d6298f42dd4773343390ee72dcf7fd7614392b",
+        "public_sha256": "ea2f1ffb162a50e603e677a0922dcb44f0444b6686d8909244f3f3f75ab5afca"
+      },
+      "benchmarks/cluster/model.py": {
+        "original_sha256": "b7bae998bf1e925fde0899a20735b5c1240fe214b043730f15aa27b781127e6c",
+        "public_sha256": "b7bae998bf1e925fde0899a20735b5c1240fe214b043730f15aa27b781127e6c"
+      },
+      "benchmarks/cluster/qubits_local.py": {
+        "original_sha256": "a3e530c5f4c6c6e97b2c9b1311407676978ae2ce4081c008ca16caa0562c7ffb",
+        "public_sha256": "46f1d73a1a233b58b789b51426c314eb745cd167e888a80411c400c4b7804c30"
+      },
+      "benchmarks/cluster/setup.py": {
+        "original_sha256": "ebe3ab329273e363040f7df75d533599ff7c11862346a6591d34663d3a1d8ad0",
+        "public_sha256": "2c2d6432c43bd9ea3164396a600119a23ecaf4e99f70f66c3e504daf75248338"
+      },
+      "benchmarks/cluster/weight4.py": {
+        "original_sha256": "c743a91f5a12c417eb9eac5f29472971059c12264e523d98b515d083386a462c",
+        "public_sha256": "bcc01799ad760aacaaf863f8d83c49b8708b546d0a7e208f554435206ba9aa38"
+      },
+      "benchmarks/cluster/worker.py": {
+        "original_sha256": "d97cf4cfc4c6e0a37e5ee346196dbad46f868aee709f3aefda5dc6cf009f6332",
+        "public_sha256": "d97cf4cfc4c6e0a37e5ee346196dbad46f868aee709f3aefda5dc6cf009f6332"
+      },
+      "benchmarks/related/__init__.py": {
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "benchmarks/related/native/README.md": {
+        "original_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7",
+        "public_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7"
+      },
+      "benchmarks/related/native/cpp/fast_pauli.cpp": {
+        "original_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83",
+        "public_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83"
+      },
+      "benchmarks/related/native/cpp/fastfermion.cpp": {
+        "original_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0",
+        "public_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0"
+      },
+      "benchmarks/related/native/cpp/harness.h": {
+        "original_sha256": "97303b81e28280e097f76524dde0a0b2978fcafe5954470836f7d3efea3e2ec5",
+        "public_sha256": "97303b81e28280e097f76524dde0a0b2978fcafe5954470836f7d3efea3e2ec5"
+      },
+      "benchmarks/related/native/cpp/overlap_diagnostic.cpp": {
+        "original_sha256": "78cea681cd171bfe4afee9a9c189550db213304de1a8a61d0df3b250a013a12b",
+        "public_sha256": "78cea681cd171bfe4afee9a9c189550db213304de1a8a61d0df3b250a013a12b"
+      },
+      "benchmarks/related/native/cpp/paulib.cpp": {
+        "original_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400",
+        "public_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400"
+      },
+      "benchmarks/related/native/cpp/pauliengine.cpp": {
+        "original_sha256": "3d8540d284512f37c0b2e7785ce8d76b4d337b932e5a691f9b83928ebe309c0f",
+        "public_sha256": "3d8540d284512f37c0b2e7785ce8d76b4d337b932e5a691f9b83928ebe309c0f"
+      },
+      "benchmarks/related/native/cpp/qulacs.cpp": {
+        "original_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74",
+        "public_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74"
+      },
+      "benchmarks/related/native/cpp/stim.cpp": {
+        "original_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428",
+        "public_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428"
+      },
+      "benchmarks/related/native/cpp/tket.cpp": {
+        "original_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7",
+        "public_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7"
+      },
+      "benchmarks/related/native/julia/Manifest.toml": {
+        "original_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73",
+        "public_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73"
+      },
+      "benchmarks/related/native/julia/Project.toml": {
+        "original_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc",
+        "public_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc"
+      },
+      "benchmarks/related/native/julia/binsim.jl": {
+        "original_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff",
+        "public_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff"
+      },
+      "benchmarks/related/native/julia/harness.jl": {
+        "original_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4",
+        "public_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4"
+      },
+      "benchmarks/related/native/julia/paulistrings.jl": {
+        "original_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48",
+        "public_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48"
+      },
+      "benchmarks/related/native/julia/quantumclifford.jl": {
+        "original_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903",
+        "public_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903"
+      },
+      "benchmarks/related/native/rust/Cargo.toml.in": {
+        "original_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c",
+        "public_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c"
+      },
+      "benchmarks/related/native/rust/src/bin/qiskit_so_backend.rs": {
+        "original_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c",
+        "public_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c"
+      },
+      "benchmarks/related/native/rust/src/bin/struqture_backend.rs": {
+        "original_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563",
+        "public_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563"
+      },
+      "benchmarks/related/native/rust/src/bin/zixy_backend.rs": {
+        "original_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084",
+        "public_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084"
+      },
+      "benchmarks/related/native/rust/src/harness.rs": {
+        "original_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51",
+        "public_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51"
+      },
+      "benchmarks/related/native_backends.py": {
+        "original_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b",
+        "public_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b"
+      },
+      "benchmarks/related/native_build.py": {
+        "original_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462",
+        "public_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462"
+      },
+      "benchmarks/related/paulistring_comparison.py": {
+        "original_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1",
+        "public_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1"
+      },
+      "benchmarks/related/plot_frontends.py": {
+        "original_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667",
+        "public_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667"
+      },
+      "benchmarks/related/python_frontends.py": {
+        "original_sha256": "7d6f7e8b123508576b3c86e99d75a344152ac0fe1784ae45751c4670c5f7474b",
+        "public_sha256": "7d6f7e8b123508576b3c86e99d75a344152ac0fe1784ae45751c4670c5f7474b"
+      }
+    }
+  },
+  "b4589da07df5c80a28f8c243b785458e5ef32be9": {
+    "manifest_origins": [
+      {
+        "run": "20261130-licca-sparse-qubits-production",
+        "manifest": "manifest.json",
+        "manifest_hash": "ade932ea2f49857a5c23455b25429a8fa1d8d6e2ebecfdd1c5154bc5275f5a43"
+      }
+    ],
+    "source_archive": "provenance/source-snapshots/b4589da07df5c80a28f8c243b785458e5ef32be9.tar.gz",
+    "files": {
+      "benchmarks/cluster/cli.py": {
+        "original_sha256": "5bbe3a776f458a7542dbf50d05d6298f42dd4773343390ee72dcf7fd7614392b",
+        "public_sha256": "ea2f1ffb162a50e603e677a0922dcb44f0444b6686d8909244f3f3f75ab5afca"
+      },
+      "benchmarks/cluster/model.py": {
+        "original_sha256": "b7bae998bf1e925fde0899a20735b5c1240fe214b043730f15aa27b781127e6c",
+        "public_sha256": "b7bae998bf1e925fde0899a20735b5c1240fe214b043730f15aa27b781127e6c"
+      },
+      "benchmarks/cluster/qubits_local.py": {
+        "original_sha256": "6c8ad88a5b45192a8b0637406ffba7aa752695e71404c37f388b3ed7c33c9826",
+        "public_sha256": "4298913cf16a9da112cc2bccf29d1650ca3fe7549191cabcde8ba48eb5453686"
+      },
+      "benchmarks/cluster/setup.py": {
+        "original_sha256": "ebe3ab329273e363040f7df75d533599ff7c11862346a6591d34663d3a1d8ad0",
+        "public_sha256": "2c2d6432c43bd9ea3164396a600119a23ecaf4e99f70f66c3e504daf75248338"
+      },
+      "benchmarks/cluster/sparse_refresh.py": {
+        "original_sha256": "fe16ab8e5592bb58932ff212db3267f53fe46d618b7cf37de27ec158c57a3cca",
+        "public_sha256": "c37ded297c85bb8969968e094db9b69c6c42acffeff3ada96b93e147f0d52687"
+      },
+      "benchmarks/cluster/weight4.py": {
+        "original_sha256": "c743a91f5a12c417eb9eac5f29472971059c12264e523d98b515d083386a462c",
+        "public_sha256": "bcc01799ad760aacaaf863f8d83c49b8708b546d0a7e208f554435206ba9aa38"
+      },
+      "benchmarks/cluster/worker.py": {
+        "original_sha256": "69dd2752a2ea947c9705a192c89aaa8adc418d379276dcbe83348a5c93844475",
+        "public_sha256": "69dd2752a2ea947c9705a192c89aaa8adc418d379276dcbe83348a5c93844475"
+      },
+      "benchmarks/related/__init__.py": {
+        "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "benchmarks/related/native/README.md": {
+        "original_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7",
+        "public_sha256": "da7987001ff412bd0f46eafe0daad5001da668581a3e0e515cd5daa15cbdbdc7"
+      },
+      "benchmarks/related/native/cpp/fast_pauli.cpp": {
+        "original_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83",
+        "public_sha256": "5d2a08cc78eb0f09e8e57cf18e53fba124e324a931cb04a33af6aff44a733a83"
+      },
+      "benchmarks/related/native/cpp/fastfermion.cpp": {
+        "original_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0",
+        "public_sha256": "29c857cf2e23a5756b6fd3a16fce39cbdd43649d3a36488e7699dddbeaa444e0"
+      },
+      "benchmarks/related/native/cpp/harness.h": {
+        "original_sha256": "97303b81e28280e097f76524dde0a0b2978fcafe5954470836f7d3efea3e2ec5",
+        "public_sha256": "97303b81e28280e097f76524dde0a0b2978fcafe5954470836f7d3efea3e2ec5"
+      },
+      "benchmarks/related/native/cpp/overlap_diagnostic.cpp": {
+        "original_sha256": "78cea681cd171bfe4afee9a9c189550db213304de1a8a61d0df3b250a013a12b",
+        "public_sha256": "78cea681cd171bfe4afee9a9c189550db213304de1a8a61d0df3b250a013a12b"
+      },
+      "benchmarks/related/native/cpp/paulib.cpp": {
+        "original_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400",
+        "public_sha256": "61fa3caf6d7d40001fd344f8ed21407738baa16c9fc7456c6b691854290c9400"
+      },
+      "benchmarks/related/native/cpp/pauliengine.cpp": {
+        "original_sha256": "3d8540d284512f37c0b2e7785ce8d76b4d337b932e5a691f9b83928ebe309c0f",
+        "public_sha256": "3d8540d284512f37c0b2e7785ce8d76b4d337b932e5a691f9b83928ebe309c0f"
+      },
+      "benchmarks/related/native/cpp/qulacs.cpp": {
+        "original_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74",
+        "public_sha256": "324c8a3513f7fdbd6b802dd200d3fca0eadc61b15b4da0605dc8f64f9a15aa74"
+      },
+      "benchmarks/related/native/cpp/stim.cpp": {
+        "original_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428",
+        "public_sha256": "281f673ee6b2c243ca42c0f0cc7182b4534f0328f8fa4c80c78295091b14e428"
+      },
+      "benchmarks/related/native/cpp/tket.cpp": {
+        "original_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7",
+        "public_sha256": "824522e813f85dfd26419d378a9a287bc7d51118c7e5c7019ca4c64664706bb7"
+      },
+      "benchmarks/related/native/julia/Manifest.toml": {
+        "original_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73",
+        "public_sha256": "79bc90f20b9d320f5ce38137ccfd7aaf7ec6f6f9414446fe344e729321a69a73"
+      },
+      "benchmarks/related/native/julia/Project.toml": {
+        "original_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc",
+        "public_sha256": "5587a528d0de59232cc2ccc8eb6e3379bb715c83fcb8963c4ac3f61ecf315cdc"
+      },
+      "benchmarks/related/native/julia/binsim.jl": {
+        "original_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff",
+        "public_sha256": "1b1c647d4c1d5a0cd728bd5f4cbb257d7bccbb58fb96e2aaf8d7fda93c2163ff"
+      },
+      "benchmarks/related/native/julia/harness.jl": {
+        "original_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4",
+        "public_sha256": "32b589a32c2d11ce330df19088def623e25b6a4ff2812425ad4dc2363daa18e4"
+      },
+      "benchmarks/related/native/julia/paulistrings.jl": {
+        "original_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48",
+        "public_sha256": "18a1fa5593784f87f4517f687055e1473f8c80dd3f2bcd4a99ac37b3a4dbaa48"
+      },
+      "benchmarks/related/native/julia/quantumclifford.jl": {
+        "original_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903",
+        "public_sha256": "578d33445f5ebb05b96dd44109ba0e4bbe8e229e4c47c87f50843c0d4edf7903"
+      },
+      "benchmarks/related/native/rust/Cargo.toml.in": {
+        "original_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c",
+        "public_sha256": "07bfc5a6f4e8ccb73890e76aa384971f9c3ff004f22ab9ebf674918d8a1b359c"
+      },
+      "benchmarks/related/native/rust/src/bin/qiskit_so_backend.rs": {
+        "original_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c",
+        "public_sha256": "24a6f0cb1d929f63c7bdc9d014aed9e49b94d47673faa8d4b2a7c81fe96c419c"
+      },
+      "benchmarks/related/native/rust/src/bin/struqture_backend.rs": {
+        "original_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563",
+        "public_sha256": "1545942b2ae5cae14905802b49c920d3575977063b5cf0b3e04f44ed2ccce563"
+      },
+      "benchmarks/related/native/rust/src/bin/zixy_backend.rs": {
+        "original_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084",
+        "public_sha256": "8f5c644ed09b0e735604c84e63b229e5a38ca9569d7ae1b083d723d728f06084"
+      },
+      "benchmarks/related/native/rust/src/harness.rs": {
+        "original_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51",
+        "public_sha256": "184c9ee824470739132da7deb780e8d4d9f835d806db106ffb93c3fb2e00af51"
+      },
+      "benchmarks/related/native_backends.py": {
+        "original_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b",
+        "public_sha256": "1dab9e3d2f0f4d3e6a71f26b8c44a6bfe458df89f84f8697509375cc39f04d1b"
+      },
+      "benchmarks/related/native_build.py": {
+        "original_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462",
+        "public_sha256": "5e73eb578c5f5fdb0fbc9fadfc8ef0e63f0fc6e4876268320b216e43b5c9f462"
+      },
+      "benchmarks/related/paulistring_comparison.py": {
+        "original_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1",
+        "public_sha256": "de1ab7896a377fe46cb3fd9befdf2e6084dfee6437be60bdad2cc6fb39ad51a1"
+      },
+      "benchmarks/related/plot_frontends.py": {
+        "original_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667",
+        "public_sha256": "8b828a598c724ba8dac93a5770d6adbd6d45afb28f5e5daae973bd877832e667"
+      },
+      "benchmarks/related/python_frontends.py": {
+        "original_sha256": "7d6f7e8b123508576b3c86e99d75a344152ac0fe1784ae45751c4670c5f7474b",
+        "public_sha256": "7d6f7e8b123508576b3c86e99d75a344152ac0fe1784ae45751c4670c5f7474b"
+      }
+    }
+  }
+}

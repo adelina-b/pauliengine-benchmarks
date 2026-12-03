@@ -1,0 +1,5746 @@
+{
+  "fonts": {
+    "family": "Palatino",
+    "source": "locally installed TrueType collection; PDF embeds subsets"
+  },
+  "source_sha256": "07cff26c98fa39c8375012564ab0bcc18c643422b6d576e03eb157499a09b15b",
+  "outputs": [
+    {
+      "kind": "runtime",
+      "interface": "frontend",
+      "threads": 1,
+      "operation": "product",
+      "panels": [
+        {
+          "scan": "terms_dense",
+          "op": "product",
+          "threads": 1,
+          "interface": "frontend",
+          "complete_points": 94,
+          "plotted_methods": [
+            "cirq",
+            "openfermion",
+            "paulie",
+            "pennylane",
+            "pytket",
+            "qiskit_so",
+            "qiskit_spo",
+            "qulacs",
+            "stim",
+            "struqture",
+            "symmer",
+            "fast_pauli",
+            "fastfermion",
+            "pauliarray",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [],
+          "full_grid": [
+            10,
+            32,
+            100,
+            316,
+            1000,
+            3162
+          ],
+          "y_limits": [
+            2.7032168572632814e-06,
+            56.44752409287391
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "cirq": "#A2A2A2",
+            "openfermion": "#A2A2A2",
+            "paulie": "#A2A2A2",
+            "pennylane": "#A2A2A2",
+            "pytket": "#A2A2A2",
+            "qiskit_so": "#A2A2A2",
+            "qiskit_spo": "#A2A2A2",
+            "qulacs": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "symmer": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "pauliarray": "#36A6A0",
+            "paulib": "#007E37",
+            "paulistrings": "#8DB660",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "pauliarray",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "guide": "candidate-pair reference; not a fit",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.46430580478161576
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 1.935760052744299
+            },
+            {
+              "library": "pytket",
+              "endpoint_x": 100,
+              "endpoint_mean_s": 3.0248459572158755
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 3.5311074066255244
+            },
+            {
+              "library": "qiskit_spo",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 3.565244037695229
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 3.6561464152392
+            },
+            {
+              "library": "symmer",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 3.910776147171855
+            },
+            {
+              "library": "qulacs",
+              "endpoint_x": 100,
+              "endpoint_mean_s": 4.6250925795175135
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 4.994268813543021
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 7.231110637262463
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 7.470368442870677
+            },
+            {
+              "library": "paulistrings",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 7.656258254274726
+            },
+            {
+              "library": "paulie",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 8.465553359147162
+            },
+            {
+              "library": "pauliarray",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 12.076609271392226
+            },
+            {
+              "library": "cirq",
+              "endpoint_x": 316,
+              "endpoint_mean_s": 18.87076861448586
+            },
+            {
+              "library": "openfermion",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 20.394660283140837
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 24.28908535933122
+            },
+            {
+              "library": "pennylane",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 24.414531436339022
+            }
+          ],
+          "data_axes_width_mm": 66.01457424352083,
+          "label_gutter_width_mm": 13.970000000000024
+        },
+        {
+          "scan": "terms_local",
+          "op": "product",
+          "threads": 1,
+          "interface": "frontend",
+          "complete_points": 96,
+          "plotted_methods": [
+            "cirq",
+            "openfermion",
+            "paulie",
+            "pennylane",
+            "pytket",
+            "qiskit_so",
+            "qiskit_spo",
+            "qulacs",
+            "stim",
+            "struqture",
+            "symmer",
+            "fast_pauli",
+            "fastfermion",
+            "pauliarray",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [],
+          "full_grid": [
+            10,
+            32,
+            100,
+            316,
+            1000,
+            3162
+          ],
+          "y_limits": [
+            2.7032168572632814e-06,
+            56.44752409287391
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "cirq": "#A2A2A2",
+            "openfermion": "#A2A2A2",
+            "paulie": "#A2A2A2",
+            "pennylane": "#A2A2A2",
+            "pytket": "#A2A2A2",
+            "qiskit_so": "#A2A2A2",
+            "qiskit_spo": "#A2A2A2",
+            "qulacs": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "symmer": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "pauliarray": "#36A6A0",
+            "paulib": "#007E37",
+            "paulistrings": "#8DB660",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "pauliarray",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "guide": "candidate-pair reference; not a fit",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.8925587358698249
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 1.332016176674515
+            },
+            {
+              "library": "openfermion",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 2.666785559132695
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 3.0951335667725655
+            },
+            {
+              "library": "qiskit_spo",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 3.586553407963365
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 3.63478111573495
+            },
+            {
+              "library": "cirq",
+              "endpoint_x": 316,
+              "endpoint_mean_s": 3.6499287143722174
+            },
+            {
+              "library": "qulacs",
+              "endpoint_x": 100,
+              "endpoint_mean_s": 3.7184489986673
+            },
+            {
+              "library": "symmer",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 3.812762783449143
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 4.9889453138038515
+            },
+            {
+              "library": "pennylane",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 4.9932020109333095
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 7.356324367467314
+            },
+            {
+              "library": "paulistrings",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 7.648737330436706
+            },
+            {
+              "library": "paulie",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 7.779533305484802
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 7.789506950713694
+            },
+            {
+              "library": "pauliarray",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 12.213277471438051
+            },
+            {
+              "library": "pytket",
+              "endpoint_x": 316,
+              "endpoint_mean_s": 13.863376628234983
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 16.18300984170288
+            }
+          ],
+          "data_axes_width_mm": 66.01457424352081,
+          "label_gutter_width_mm": 13.97
+        },
+        {
+          "scan": "qubits_dense",
+          "op": "product",
+          "threads": 1,
+          "interface": "frontend",
+          "complete_points": 114,
+          "plotted_methods": [
+            "cirq",
+            "openfermion",
+            "paulie",
+            "pennylane",
+            "qiskit_so",
+            "qiskit_spo",
+            "stim",
+            "struqture",
+            "symmer",
+            "fast_pauli",
+            "fastfermion",
+            "pauliarray",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [
+            "qulacs",
+            "pytket"
+          ],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [],
+          "full_grid": [
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024
+          ],
+          "y_limits": [
+            9.329947501976597e-05,
+            42.62628123751689
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "cirq": "#A2A2A2",
+            "openfermion": "#A2A2A2",
+            "paulie": "#A2A2A2",
+            "pennylane": "#A2A2A2",
+            "qiskit_so": "#A2A2A2",
+            "qiskit_spo": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "symmer": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "pauliarray": "#36A6A0",
+            "paulib": "#007E37",
+            "paulistrings": "#8DB660",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "pauliarray",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.00947144566103816
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 128,
+              "endpoint_mean_s": 0.019494303241372107
+            },
+            {
+              "library": "paulistrings",
+              "endpoint_x": 64,
+              "endpoint_mean_s": 0.020834038313478232
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.05027658788487315
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.07830856955610216
+            },
+            {
+              "library": "qiskit_spo",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.2507807272672653
+            },
+            {
+              "library": "symmer",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.32122622409835455
+            },
+            {
+              "library": "pauliarray",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.6127629209682346
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 1.1900499413348735
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 2.437355176117271
+            },
+            {
+              "library": "paulie",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 4.062634978983551
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 4.552049856418744
+            },
+            {
+              "library": "openfermion",
+              "endpoint_x": 512,
+              "endpoint_mean_s": 14.792880897615104
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 512,
+              "endpoint_mean_s": 16.946805710829793
+            },
+            {
+              "library": "cirq",
+              "endpoint_x": 64,
+              "endpoint_mean_s": 18.94939376687631
+            },
+            {
+              "library": "pennylane",
+              "endpoint_x": 512,
+              "endpoint_mean_s": 20.52634602965787
+            }
+          ],
+          "data_axes_width_mm": 66.01457424352083,
+          "label_gutter_width_mm": 13.970000000000024
+        },
+        {
+          "scan": "qubits_local",
+          "op": "product",
+          "threads": 1,
+          "interface": "frontend",
+          "complete_points": 155,
+          "plotted_methods": [
+            "cirq",
+            "openfermion",
+            "paulie",
+            "pennylane",
+            "pytket",
+            "qiskit_so",
+            "qiskit_spo",
+            "stim",
+            "struqture",
+            "symmer",
+            "fast_pauli",
+            "fastfermion",
+            "pauliarray",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [
+            "qulacs"
+          ],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [],
+          "full_grid": [
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "y_limits": [
+            9.329947501976597e-05,
+            42.62628123751689
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "cirq": "#A2A2A2",
+            "openfermion": "#A2A2A2",
+            "paulie": "#A2A2A2",
+            "pennylane": "#A2A2A2",
+            "pytket": "#A2A2A2",
+            "qiskit_so": "#A2A2A2",
+            "qiskit_spo": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "symmer": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "pauliarray": "#36A6A0",
+            "paulib": "#007E37",
+            "paulistrings": "#8DB660",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "pauliarray",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.012438180129975081
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 128,
+              "endpoint_mean_s": 0.023784299790859224
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.04180408918298781
+            },
+            {
+              "library": "paulistrings",
+              "endpoint_x": 64,
+              "endpoint_mean_s": 0.04900349175557494
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.0822912995889783
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.12936215027235448
+            },
+            {
+              "library": "openfermion",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.3120445377379656
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.3499140416551381
+            },
+            {
+              "library": "pennylane",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.6144451081752778
+            },
+            {
+              "library": "qiskit_spo",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 1.4655272462498397
+            },
+            {
+              "library": "symmer",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 1.7735997347719967
+            },
+            {
+              "library": "pauliarray",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 4.3014042536448684
+            },
+            {
+              "library": "cirq",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 4.305957784615457
+            },
+            {
+              "library": "paulie",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 8.857114412542433
+            },
+            {
+              "library": "pytket",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 9.073426422867923
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 9.701837006276474
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 16.970903898980467
+            }
+          ],
+          "data_axes_width_mm": 66.01457424352081,
+          "label_gutter_width_mm": 13.97
+        }
+      ],
+      "serial_packages_unavailable": [],
+      "no_surrounding_text": true,
+      "figure": "main/frontend-multiplication-t1",
+      "width_mm": 178.0,
+      "height_mm": 114.0,
+      "minimum_explicit_font_pt": 5.5,
+      "overlapping_endpoint_labels": [],
+      "out_of_bounds_explicit_text": [],
+      "files": [
+        {
+          "path": "main/frontend-multiplication-t1.pdf",
+          "sha256": "8f7b277273687732e7a8d1e740b2af1a126d02e22743c44371331c9b39ffd27e",
+          "bytes": 96913
+        },
+        {
+          "path": "main/frontend-multiplication-t1.svg",
+          "sha256": "b8ee84114d5653d2ee22242fa4713043de31a4ddba447c61d4845d267907ee13",
+          "bytes": 526383
+        },
+        {
+          "path": "main/frontend-multiplication-t1.png",
+          "sha256": "e44675e59420909e364a34c59531f78f08726fc735d968dcb9cdd27ee4f859f0",
+          "bytes": 481858
+        }
+      ],
+      "centered_titles": [
+        {
+          "text": "(a) Dense",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(b) Weight 4",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(c) Dense",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(d) Weight 4",
+          "ha": "center",
+          "x_axes": 0.5
+        }
+      ],
+      "overall_title_count": 0,
+      "height_to_width": 0.6404494382022472,
+      "layout": "matplotlib Figure.tight_layout",
+      "method_font_pt": 5.5,
+      "axis_font_pt": 7,
+      "tick_font_pt": 6
+    },
+    {
+      "kind": "runtime",
+      "interface": "frontend",
+      "threads": 1,
+      "operation": "commutator",
+      "panels": [
+        {
+          "scan": "terms_dense",
+          "op": "commutator",
+          "threads": 1,
+          "interface": "frontend",
+          "complete_points": 90,
+          "plotted_methods": [
+            "cirq",
+            "openfermion",
+            "paulie",
+            "pennylane",
+            "pytket",
+            "qiskit_so",
+            "qiskit_spo",
+            "qulacs",
+            "stim",
+            "struqture",
+            "symmer",
+            "fast_pauli",
+            "fastfermion",
+            "pauliarray",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [],
+          "full_grid": [
+            10,
+            32,
+            100,
+            316,
+            1000,
+            3162
+          ],
+          "y_limits": [
+            1.317578514506192e-06,
+            66.49360455335427
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "cirq": "#A2A2A2",
+            "openfermion": "#A2A2A2",
+            "paulie": "#A2A2A2",
+            "pennylane": "#A2A2A2",
+            "pytket": "#A2A2A2",
+            "qiskit_so": "#A2A2A2",
+            "qiskit_spo": "#A2A2A2",
+            "qulacs": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "symmer": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "pauliarray": "#36A6A0",
+            "paulib": "#007E37",
+            "paulistrings": "#8DB660",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "pauliarray",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "guide": "candidate-pair reference; not a fit",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.27242239566519855
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 1.2180271265283227
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 2.7021882214210926
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 2.847006314191967
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 3.7561247171182184
+            },
+            {
+              "library": "cirq",
+              "endpoint_x": 100,
+              "endpoint_mean_s": 4.018086598869413
+            },
+            {
+              "library": "openfermion",
+              "endpoint_x": 316,
+              "endpoint_mean_s": 4.151263933572918
+            },
+            {
+              "library": "pauliarray",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 6.538996733874082
+            },
+            {
+              "library": "qiskit_spo",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 6.625488171633333
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 7.457711489917711
+            },
+            {
+              "library": "paulistrings",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 7.581589708738029
+            },
+            {
+              "library": "pytket",
+              "endpoint_x": 100,
+              "endpoint_mean_s": 10.356678654439747
+            },
+            {
+              "library": "symmer",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 14.060163814295084
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 14.101652142656967
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 316,
+              "endpoint_mean_s": 16.5243031828478
+            },
+            {
+              "library": "paulie",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 17.32688020432368
+            },
+            {
+              "library": "pennylane",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 20.649057880751787
+            },
+            {
+              "library": "qulacs",
+              "endpoint_x": 100,
+              "endpoint_mean_s": 27.476750780362636
+            }
+          ],
+          "data_axes_width_mm": 66.01457424352083,
+          "label_gutter_width_mm": 13.970000000000024
+        },
+        {
+          "scan": "terms_local",
+          "op": "commutator",
+          "threads": 1,
+          "interface": "frontend",
+          "complete_points": 95,
+          "plotted_methods": [
+            "cirq",
+            "openfermion",
+            "paulie",
+            "pennylane",
+            "pytket",
+            "qiskit_so",
+            "qiskit_spo",
+            "qulacs",
+            "stim",
+            "struqture",
+            "symmer",
+            "fast_pauli",
+            "fastfermion",
+            "pauliarray",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [],
+          "full_grid": [
+            10,
+            32,
+            100,
+            316,
+            1000,
+            3162
+          ],
+          "y_limits": [
+            1.317578514506192e-06,
+            66.49360455335427
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "cirq": "#A2A2A2",
+            "openfermion": "#A2A2A2",
+            "paulie": "#A2A2A2",
+            "pennylane": "#A2A2A2",
+            "pytket": "#A2A2A2",
+            "qiskit_so": "#A2A2A2",
+            "qiskit_spo": "#A2A2A2",
+            "qulacs": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "symmer": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "pauliarray": "#36A6A0",
+            "paulib": "#007E37",
+            "paulistrings": "#8DB660",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "pauliarray",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "guide": "candidate-pair reference; not a fit",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.22845693672075867
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.25479625418782237
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.6849376314692199
+            },
+            {
+              "library": "pauliarray",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 2.4972193269990384
+            },
+            {
+              "library": "pytket",
+              "endpoint_x": 100,
+              "endpoint_mean_s": 3.5516588167101144
+            },
+            {
+              "library": "openfermion",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 5.36395852657035
+            },
+            {
+              "library": "qiskit_spo",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 6.408497444074601
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 6.594647647617385
+            },
+            {
+              "library": "paulistrings",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 7.5094512287899855
+            },
+            {
+              "library": "cirq",
+              "endpoint_x": 316,
+              "endpoint_mean_s": 7.925887246374041
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 11.355713118761777
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 13.118454211726785
+            },
+            {
+              "library": "symmer",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 13.668770630136132
+            },
+            {
+              "library": "paulie",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 14.867330235037953
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 15.382607141137123
+            },
+            {
+              "library": "pennylane",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 19.079253520090134
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 316,
+              "endpoint_mean_s": 20.383921911753713
+            },
+            {
+              "library": "qulacs",
+              "endpoint_x": 100,
+              "endpoint_mean_s": 22.12158589411527
+            }
+          ],
+          "data_axes_width_mm": 66.01457424352081,
+          "label_gutter_width_mm": 13.97
+        },
+        {
+          "scan": "qubits_dense",
+          "op": "commutator",
+          "threads": 1,
+          "interface": "frontend",
+          "complete_points": 111,
+          "plotted_methods": [
+            "cirq",
+            "openfermion",
+            "paulie",
+            "pennylane",
+            "qiskit_so",
+            "qiskit_spo",
+            "stim",
+            "struqture",
+            "symmer",
+            "fast_pauli",
+            "fastfermion",
+            "pauliarray",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [
+            "qulacs",
+            "pytket"
+          ],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [],
+          "full_grid": [
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024
+          ],
+          "y_limits": [
+            0.00010999233319369793,
+            50.56314209207232
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "cirq": "#A2A2A2",
+            "openfermion": "#A2A2A2",
+            "paulie": "#A2A2A2",
+            "pennylane": "#A2A2A2",
+            "qiskit_so": "#A2A2A2",
+            "qiskit_spo": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "symmer": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "pauliarray": "#36A6A0",
+            "paulib": "#007E37",
+            "paulistrings": "#8DB660",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "pauliarray",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "fastfermion",
+              "endpoint_x": 128,
+              "endpoint_mean_s": 0.008152060844004154
+            },
+            {
+              "library": "pauliengine",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.012992530055344105
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.015018638782203197
+            },
+            {
+              "library": "paulistrings",
+              "endpoint_x": 64,
+              "endpoint_mean_s": 0.0208728483133018
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.29160751519724726
+            },
+            {
+              "library": "pauliarray",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.4159849955327809
+            },
+            {
+              "library": "qiskit_spo",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.44993368789553645
+            },
+            {
+              "library": "symmer",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 1.0185066040977835
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 1.2537227926030754
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 2.417287924392149
+            },
+            {
+              "library": "paulie",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 8.382116585802287
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 9.264873876767233
+            },
+            {
+              "library": "openfermion",
+              "endpoint_x": 256,
+              "endpoint_mean_s": 15.441400002501904
+            },
+            {
+              "library": "pennylane",
+              "endpoint_x": 512,
+              "endpoint_mean_s": 16.893319003880023
+            },
+            {
+              "library": "cirq",
+              "endpoint_x": 32,
+              "endpoint_mean_s": 22.492331712152808
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 256,
+              "endpoint_mean_s": 25.89999257661402
+            }
+          ],
+          "data_axes_width_mm": 66.01457424352083,
+          "label_gutter_width_mm": 13.970000000000024
+        },
+        {
+          "scan": "qubits_local",
+          "op": "commutator",
+          "threads": 1,
+          "interface": "frontend",
+          "complete_points": 146,
+          "plotted_methods": [
+            "cirq",
+            "openfermion",
+            "paulie",
+            "pennylane",
+            "qiskit_so",
+            "qiskit_spo",
+            "stim",
+            "struqture",
+            "symmer",
+            "fast_pauli",
+            "fastfermion",
+            "pauliarray",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [
+            "qulacs",
+            "pytket"
+          ],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [],
+          "full_grid": [
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "y_limits": [
+            0.00010999233319369793,
+            50.56314209207232
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "cirq": "#A2A2A2",
+            "openfermion": "#A2A2A2",
+            "paulie": "#A2A2A2",
+            "pennylane": "#A2A2A2",
+            "qiskit_so": "#A2A2A2",
+            "qiskit_spo": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "symmer": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "pauliarray": "#36A6A0",
+            "paulib": "#007E37",
+            "paulistrings": "#8DB660",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "pauliarray",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.0002678343467414379
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.0015115486457943916
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 128,
+              "endpoint_mean_s": 0.002336583035066724
+            },
+            {
+              "library": "paulistrings",
+              "endpoint_x": 64,
+              "endpoint_mean_s": 0.0406172657571733
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.07261654232628643
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.07767296361736953
+            },
+            {
+              "library": "pennylane",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.11431667109020055
+            },
+            {
+              "library": "pauliarray",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.49939057958312333
+            },
+            {
+              "library": "openfermion",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.6706319568771869
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 1.2361259101517499
+            },
+            {
+              "library": "qiskit_spo",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 2.386514528086409
+            },
+            {
+              "library": "symmer",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 5.554426582194865
+            },
+            {
+              "library": "cirq",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 10.026561100762338
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 2048,
+              "endpoint_mean_s": 17.53734298704192
+            },
+            {
+              "library": "paulie",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 18.97396019410342
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 25.692427932471038
+            }
+          ],
+          "data_axes_width_mm": 66.01457424352081,
+          "label_gutter_width_mm": 13.97
+        }
+      ],
+      "serial_packages_unavailable": [],
+      "no_surrounding_text": true,
+      "figure": "main/frontend-commutators-t1",
+      "width_mm": 178.0,
+      "height_mm": 114.0,
+      "minimum_explicit_font_pt": 5.5,
+      "overlapping_endpoint_labels": [],
+      "out_of_bounds_explicit_text": [],
+      "files": [
+        {
+          "path": "main/frontend-commutators-t1.pdf",
+          "sha256": "8b491bc77394896436ab0d37c26b017d52e94bbd9087164a41ee74da62d39532",
+          "bytes": 94729
+        },
+        {
+          "path": "main/frontend-commutators-t1.svg",
+          "sha256": "63f6e063b2dce03d21f9f6dbd895c8a0cce2954400e3a2ee3bce4c7ab5c417dd",
+          "bytes": 520445
+        },
+        {
+          "path": "main/frontend-commutators-t1.png",
+          "sha256": "0d8ae41484c6a6bc60221e06db1f41b541762a791d41ffd423fe6deaef285de0",
+          "bytes": 467536
+        }
+      ],
+      "centered_titles": [
+        {
+          "text": "(a) Dense",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(b) Weight 4",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(c) Dense",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(d) Weight 4",
+          "ha": "center",
+          "x_axes": 0.5
+        }
+      ],
+      "overall_title_count": 0,
+      "height_to_width": 0.6404494382022472,
+      "layout": "matplotlib Figure.tight_layout",
+      "method_font_pt": 5.5,
+      "axis_font_pt": 7,
+      "tick_font_pt": 6
+    },
+    {
+      "kind": "runtime",
+      "interface": "frontend",
+      "threads": 64,
+      "operation": "product",
+      "panels": [
+        {
+          "scan": "terms_dense",
+          "op": "product",
+          "threads": 64,
+          "interface": "frontend",
+          "complete_points": 61,
+          "plotted_methods": [
+            "qiskit_so",
+            "qiskit_spo",
+            "qulacs",
+            "stim",
+            "struqture",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [
+            "paulie",
+            "pauliarray",
+            "symmer",
+            "openfermion",
+            "pennylane",
+            "cirq",
+            "pytket"
+          ],
+          "full_grid": [
+            10,
+            32,
+            100,
+            316,
+            1000,
+            3162
+          ],
+          "y_limits": [
+            2.7032168572632814e-06,
+            56.44752409287391
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "qiskit_spo": "#A2A2A2",
+            "qulacs": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "paulistrings": "#8DB660",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "guide": "candidate-pair reference; not a fit",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.057568692341446875
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.8970713007822633
+            },
+            {
+              "library": "qiskit_spo",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 3.5616710383072494
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 3.672527699461207
+            },
+            {
+              "library": "qulacs",
+              "endpoint_x": 100,
+              "endpoint_mean_s": 4.615042820107192
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 4.732267954898998
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 4.956962719177827
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 7.183756523579359
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 7.6600406911689785
+            },
+            {
+              "library": "paulistrings",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 7.966997072547674
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 24.358863497786224
+            }
+          ],
+          "data_axes_width_mm": 66.01457424352083,
+          "label_gutter_width_mm": 13.970000000000024
+        },
+        {
+          "scan": "terms_local",
+          "op": "product",
+          "threads": 64,
+          "interface": "frontend",
+          "complete_points": 62,
+          "plotted_methods": [
+            "qiskit_so",
+            "qiskit_spo",
+            "qulacs",
+            "stim",
+            "struqture",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [
+            "paulie",
+            "pauliarray",
+            "symmer",
+            "openfermion",
+            "pennylane",
+            "cirq",
+            "pytket"
+          ],
+          "full_grid": [
+            10,
+            32,
+            100,
+            316,
+            1000,
+            3162
+          ],
+          "y_limits": [
+            2.7032168572632814e-06,
+            56.44752409287391
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "qiskit_spo": "#A2A2A2",
+            "qulacs": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "paulistrings": "#8DB660",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "guide": "candidate-pair reference; not a fit",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.10576468454673886
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.8612301693111658
+            },
+            {
+              "library": "qiskit_spo",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 3.6058671140298246
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 3.647773183295503
+            },
+            {
+              "library": "qulacs",
+              "endpoint_x": 100,
+              "endpoint_mean_s": 3.728684457382187
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 4.7044978058338165
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 4.918989342041313
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 7.549814432729035
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 7.8452912510745225
+            },
+            {
+              "library": "paulistrings",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 7.965351696517319
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 16.166977712279184
+            }
+          ],
+          "data_axes_width_mm": 66.01457424352081,
+          "label_gutter_width_mm": 13.97
+        },
+        {
+          "scan": "qubits_dense",
+          "op": "product",
+          "threads": 64,
+          "interface": "frontend",
+          "complete_points": 72,
+          "plotted_methods": [
+            "qiskit_so",
+            "qiskit_spo",
+            "stim",
+            "struqture",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [
+            "qulacs"
+          ],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [
+            "paulie",
+            "pauliarray",
+            "symmer",
+            "openfermion",
+            "pennylane",
+            "cirq",
+            "pytket"
+          ],
+          "full_grid": [
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024
+          ],
+          "y_limits": [
+            9.329947501976597e-05,
+            42.62628123751689
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "qiskit_spo": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "paulistrings": "#8DB660",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.0006859575212001801
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 128,
+              "endpoint_mean_s": 0.019779408536851405
+            },
+            {
+              "library": "paulistrings",
+              "endpoint_x": 64,
+              "endpoint_mean_s": 0.022235709242522717
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.038434657510370014
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.07828888724558056
+            },
+            {
+              "library": "qiskit_spo",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.2538803707994521
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.3431641235202551
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 1.1890014003403484
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 2.431053086882457
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 512,
+              "endpoint_mean_s": 16.967145121619104
+            }
+          ],
+          "data_axes_width_mm": 66.01457424352083,
+          "label_gutter_width_mm": 13.970000000000024
+        },
+        {
+          "scan": "qubits_local",
+          "op": "product",
+          "threads": 64,
+          "interface": "frontend",
+          "complete_points": 87,
+          "plotted_methods": [
+            "qiskit_so",
+            "qiskit_spo",
+            "stim",
+            "struqture",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [
+            "qulacs"
+          ],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [
+            "paulie",
+            "pauliarray",
+            "symmer",
+            "openfermion",
+            "pennylane",
+            "cirq",
+            "pytket"
+          ],
+          "full_grid": [
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "y_limits": [
+            9.329947501976597e-05,
+            42.62628123751689
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "qiskit_spo": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "paulistrings": "#8DB660",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.0024243994615972043
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 128,
+              "endpoint_mean_s": 0.018029978331178427
+            },
+            {
+              "library": "paulistrings",
+              "endpoint_x": 64,
+              "endpoint_mean_s": 0.02224717415869236
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.026940025761723517
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.048846422620117666
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.08883528253063559
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.2774679131433368
+            },
+            {
+              "library": "qiskit_spo",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.910938843227923
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 1.2409445602633058
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 8.609115084894002
+            }
+          ],
+          "data_axes_width_mm": 66.01457424352081,
+          "label_gutter_width_mm": 13.97
+        }
+      ],
+      "serial_packages_unavailable": [
+        "PauLie",
+        "PauliArray",
+        "symmer",
+        "OpenFermion",
+        "PennyLane",
+        "Cirq",
+        "pytket"
+      ],
+      "no_surrounding_text": true,
+      "figure": "appendix/frontend-multiplication-t64",
+      "width_mm": 178.0,
+      "height_mm": 98.0,
+      "minimum_explicit_font_pt": 5.5,
+      "overlapping_endpoint_labels": [],
+      "out_of_bounds_explicit_text": [],
+      "files": [
+        {
+          "path": "appendix/frontend-multiplication-t64.pdf",
+          "sha256": "29876b0281569301ca79ef02195f0aee73c9c25eb5f84847f460e27a66a740e2",
+          "bytes": 69931
+        },
+        {
+          "path": "appendix/frontend-multiplication-t64.svg",
+          "sha256": "2944823e7188fbf18180325a151bd7ef6c9971b153d414c83ca87d0360819385",
+          "bytes": 382879
+        },
+        {
+          "path": "appendix/frontend-multiplication-t64.png",
+          "sha256": "3d32f46f461996079f1472cc20f90cbfdc7a82ee96696bb2e8e82b28034b7d7f",
+          "bytes": 314193
+        }
+      ],
+      "centered_titles": [
+        {
+          "text": "(a) Dense",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(b) Weight 4",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(c) Dense",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(d) Weight 4",
+          "ha": "center",
+          "x_axes": 0.5
+        }
+      ],
+      "overall_title_count": 0,
+      "height_to_width": 0.550561797752809,
+      "layout": "matplotlib Figure.tight_layout",
+      "method_font_pt": 5.5,
+      "axis_font_pt": 7,
+      "tick_font_pt": 6
+    },
+    {
+      "kind": "runtime",
+      "interface": "frontend",
+      "threads": 64,
+      "operation": "commutator",
+      "panels": [
+        {
+          "scan": "terms_dense",
+          "op": "commutator",
+          "threads": 64,
+          "interface": "frontend",
+          "complete_points": 59,
+          "plotted_methods": [
+            "qiskit_so",
+            "qiskit_spo",
+            "qulacs",
+            "stim",
+            "struqture",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [
+            "paulie",
+            "pauliarray",
+            "symmer",
+            "openfermion",
+            "pennylane",
+            "cirq",
+            "pytket"
+          ],
+          "full_grid": [
+            10,
+            32,
+            100,
+            316,
+            1000,
+            3162
+          ],
+          "y_limits": [
+            1.317578514506192e-06,
+            66.49360455335427
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "qiskit_spo": "#A2A2A2",
+            "qulacs": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "paulistrings": "#8DB660",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "guide": "candidate-pair reference; not a fit",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.055708137676119804
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.5718157168477773
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 2.7557361998595296
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 2.812774797482416
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 3.7610928788408637
+            },
+            {
+              "library": "qiskit_spo",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 6.616281742267311
+            },
+            {
+              "library": "paulistrings",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 7.959618196301162
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 13.933205934539437
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 14.125032865013928
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 316,
+              "endpoint_mean_s": 16.537736471984534
+            },
+            {
+              "library": "qulacs",
+              "endpoint_x": 100,
+              "endpoint_mean_s": 27.528212724635377
+            }
+          ],
+          "data_axes_width_mm": 66.01457424352083,
+          "label_gutter_width_mm": 13.970000000000024
+        },
+        {
+          "scan": "terms_local",
+          "op": "commutator",
+          "threads": 64,
+          "interface": "frontend",
+          "complete_points": 61,
+          "plotted_methods": [
+            "qiskit_so",
+            "qiskit_spo",
+            "qulacs",
+            "stim",
+            "struqture",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [
+            "paulie",
+            "pauliarray",
+            "symmer",
+            "openfermion",
+            "pennylane",
+            "cirq",
+            "pytket"
+          ],
+          "full_grid": [
+            10,
+            32,
+            100,
+            316,
+            1000,
+            3162
+          ],
+          "y_limits": [
+            1.317578514506192e-06,
+            66.49360455335427
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "qiskit_spo": "#A2A2A2",
+            "qulacs": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "paulistrings": "#8DB660",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "guide": "candidate-pair reference; not a fit",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.023877150416374206
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.15608046943321824
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.7005675694160164
+            },
+            {
+              "library": "qiskit_spo",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 6.406259868294001
+            },
+            {
+              "library": "paulistrings",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 7.813218539208174
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 11.266372746471315
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 13.109394939998165
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 13.85217610532418
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 15.48583900237456
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 316,
+              "endpoint_mean_s": 20.39490662384778
+            },
+            {
+              "library": "qulacs",
+              "endpoint_x": 100,
+              "endpoint_mean_s": 22.19290584843606
+            }
+          ],
+          "data_axes_width_mm": 66.01457424352081,
+          "label_gutter_width_mm": 13.97
+        },
+        {
+          "scan": "qubits_dense",
+          "op": "commutator",
+          "threads": 64,
+          "interface": "frontend",
+          "complete_points": 71,
+          "plotted_methods": [
+            "qiskit_so",
+            "qiskit_spo",
+            "stim",
+            "struqture",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [
+            "qulacs"
+          ],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [
+            "paulie",
+            "pauliarray",
+            "symmer",
+            "openfermion",
+            "pennylane",
+            "cirq",
+            "pytket"
+          ],
+          "full_grid": [
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024
+          ],
+          "y_limits": [
+            0.00010999233319369793,
+            50.56314209207232
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "qiskit_spo": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "paulistrings": "#8DB660",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.006900714207440615
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 128,
+              "endpoint_mean_s": 0.008324029659852385
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.018702230267226696
+            },
+            {
+              "library": "paulistrings",
+              "endpoint_x": 64,
+              "endpoint_mean_s": 0.022249414874240755
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.29131976229138673
+            },
+            {
+              "library": "qiskit_spo",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.4513133810274303
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.8479383600968867
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 1.250404527336359
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 2.419137529358268
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 256,
+              "endpoint_mean_s": 26.003124844133854
+            }
+          ],
+          "data_axes_width_mm": 66.01457424352083,
+          "label_gutter_width_mm": 13.970000000000024
+        },
+        {
+          "scan": "qubits_local",
+          "op": "commutator",
+          "threads": 64,
+          "interface": "frontend",
+          "complete_points": 87,
+          "plotted_methods": [
+            "qiskit_so",
+            "qiskit_spo",
+            "stim",
+            "struqture",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [
+            "qulacs"
+          ],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [
+            "paulie",
+            "pauliarray",
+            "symmer",
+            "openfermion",
+            "pennylane",
+            "cirq",
+            "pytket"
+          ],
+          "full_grid": [
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "y_limits": [
+            0.00010999233319369793,
+            50.56314209207232
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "qiskit_spo": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "paulistrings": "#8DB660",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.00036616232246160506
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.0008974102698266506
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 128,
+              "endpoint_mean_s": 0.0020250905118882655
+            },
+            {
+              "library": "paulistrings",
+              "endpoint_x": 64,
+              "endpoint_mean_s": 0.021636751871556045
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.051447854712605476
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.06246988775208592
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.9473278681747616
+            },
+            {
+              "library": "qiskit_spo",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 1.4605671875737607
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 3.606124028004706
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 21.14323261393234
+            }
+          ],
+          "data_axes_width_mm": 66.01457424352081,
+          "label_gutter_width_mm": 13.97
+        }
+      ],
+      "serial_packages_unavailable": [
+        "PauLie",
+        "PauliArray",
+        "symmer",
+        "OpenFermion",
+        "PennyLane",
+        "Cirq",
+        "pytket"
+      ],
+      "no_surrounding_text": true,
+      "figure": "appendix/frontend-commutators-t64",
+      "width_mm": 178.0,
+      "height_mm": 98.0,
+      "minimum_explicit_font_pt": 5.5,
+      "overlapping_endpoint_labels": [],
+      "out_of_bounds_explicit_text": [],
+      "files": [
+        {
+          "path": "appendix/frontend-commutators-t64.pdf",
+          "sha256": "cba26f079337ff3268c326880d8c5660c6892e49212be985091a288f79d94d0f",
+          "bytes": 69812
+        },
+        {
+          "path": "appendix/frontend-commutators-t64.svg",
+          "sha256": "0c8a0643b614fb117ec5dfaffe3b3d9b60f662705818b137d00e851cb66f2719",
+          "bytes": 385536
+        },
+        {
+          "path": "appendix/frontend-commutators-t64.png",
+          "sha256": "d59db9117ff4ede45eb3d2533dddea9c31261cdf6aa915803391b1846bc17b79",
+          "bytes": 319802
+        }
+      ],
+      "centered_titles": [
+        {
+          "text": "(a) Dense",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(b) Weight 4",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(c) Dense",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(d) Weight 4",
+          "ha": "center",
+          "x_axes": 0.5
+        }
+      ],
+      "overall_title_count": 0,
+      "height_to_width": 0.550561797752809,
+      "layout": "matplotlib Figure.tight_layout",
+      "method_font_pt": 5.5,
+      "axis_font_pt": 7,
+      "tick_font_pt": 6
+    },
+    {
+      "kind": "runtime",
+      "interface": "native",
+      "threads": 1,
+      "operation": "product",
+      "panels": [
+        {
+          "scan": "terms_dense",
+          "op": "product",
+          "threads": 1,
+          "interface": "native",
+          "complete_points": 72,
+          "plotted_methods": [
+            "qiskit_so",
+            "quantumclifford",
+            "qulacs",
+            "stim",
+            "struqture",
+            "tket",
+            "binsim",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings_jl",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [],
+          "full_grid": [
+            10,
+            32,
+            100,
+            316,
+            1000,
+            3162
+          ],
+          "y_limits": [
+            2.257301019458514e-06,
+            65.78302638702743
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "quantumclifford": "#A2A2A2",
+            "qulacs": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "tket": "#A2A2A2",
+            "binsim": "#D994BC",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "paulistrings_jl": "#64A5D4",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "binsim",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings_jl",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "guide": "candidate-pair reference; not a fit",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.46891509615
+            },
+            {
+              "library": "binsim",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 1.91241188109
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 1.9803283983
+            },
+            {
+              "library": "tket",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 2.44760045876
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 3.14948011619
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 3.52367508487
+            },
+            {
+              "library": "paulistrings_jl",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 4.06075634412
+            },
+            {
+              "library": "qulacs",
+              "endpoint_x": 100,
+              "endpoint_mean_s": 5.08918185777
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 6.86922110816
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 7.62501207401
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 10.6291793829
+            },
+            {
+              "library": "quantumclifford",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 11.13605228099
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 21.04420875292
+            }
+          ],
+          "data_axes_width_mm": 62.69405341018749,
+          "label_gutter_width_mm": 17.290520833333357
+        },
+        {
+          "scan": "terms_local",
+          "op": "product",
+          "threads": 1,
+          "interface": "native",
+          "complete_points": 74,
+          "plotted_methods": [
+            "qiskit_so",
+            "quantumclifford",
+            "qulacs",
+            "stim",
+            "struqture",
+            "tket",
+            "binsim",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings_jl",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [],
+          "full_grid": [
+            10,
+            32,
+            100,
+            316,
+            1000,
+            3162
+          ],
+          "y_limits": [
+            2.257301019458514e-06,
+            65.78302638702743
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "quantumclifford": "#A2A2A2",
+            "qulacs": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "tket": "#A2A2A2",
+            "binsim": "#D994BC",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "paulistrings_jl": "#64A5D4",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "binsim",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings_jl",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "guide": "candidate-pair reference; not a fit",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.90608666326
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 1.36963678151
+            },
+            {
+              "library": "binsim",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 1.78045629499
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 3.08288529325
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 3.10594564929
+            },
+            {
+              "library": "qulacs",
+              "endpoint_x": 100,
+              "endpoint_mean_s": 4.07366858643
+            },
+            {
+              "library": "paulistrings_jl",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 4.08952920526
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 6.74898480127
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 7.52745474726
+            },
+            {
+              "library": "quantumclifford",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 10.98378363905
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 11.0693770017
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 17.53378075413
+            },
+            {
+              "library": "tket",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 28.0262147088
+            }
+          ],
+          "data_axes_width_mm": 62.69405341018748,
+          "label_gutter_width_mm": 17.290520833333357
+        },
+        {
+          "scan": "qubits_dense",
+          "op": "product",
+          "threads": 1,
+          "interface": "native",
+          "complete_points": 90,
+          "plotted_methods": [
+            "qiskit_so",
+            "quantumclifford",
+            "stim",
+            "struqture",
+            "tket",
+            "binsim",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings_jl",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [
+            "qulacs"
+          ],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [],
+          "full_grid": [
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024
+          ],
+          "y_limits": [
+            0.00011191029018546336,
+            31.957352908510018
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "quantumclifford": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "tket": "#A2A2A2",
+            "binsim": "#D994BC",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "paulistrings_jl": "#64A5D4",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "binsim",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings_jl",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.0076708279400000004
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 128,
+              "endpoint_mean_s": 0.0320943533
+            },
+            {
+              "library": "binsim",
+              "endpoint_x": 256,
+              "endpoint_mean_s": 0.04275341468
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.05559496396
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.07448883168999999
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.07619527183
+            },
+            {
+              "library": "quantumclifford",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.1299980176
+            },
+            {
+              "library": "paulistrings_jl",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.22814767044
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 1.90658489816
+            },
+            {
+              "library": "tket",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 2.64841722259
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 4.53709955854
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 512,
+              "endpoint_mean_s": 17.10582834962
+            }
+          ],
+          "data_axes_width_mm": 62.69405341018749,
+          "label_gutter_width_mm": 17.290520833333357
+        },
+        {
+          "scan": "qubits_local",
+          "op": "product",
+          "threads": 1,
+          "interface": "native",
+          "complete_points": 109,
+          "plotted_methods": [
+            "qiskit_so",
+            "quantumclifford",
+            "stim",
+            "struqture",
+            "tket",
+            "binsim",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings_jl",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [
+            "qulacs"
+          ],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [],
+          "full_grid": [
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "y_limits": [
+            0.00011191029018546336,
+            31.957352908510018
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "quantumclifford": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "tket": "#A2A2A2",
+            "binsim": "#D994BC",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "paulistrings_jl": "#64A5D4",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "binsim",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings_jl",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.01982169222
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 128,
+              "endpoint_mean_s": 0.03295722976
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.04612303337
+            },
+            {
+              "library": "binsim",
+              "endpoint_x": 256,
+              "endpoint_mean_s": 0.04797830918
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.09679472932
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.17898625931
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.32128522856
+            },
+            {
+              "library": "quantumclifford",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.33390861554
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.35923832358
+            },
+            {
+              "library": "paulistrings_jl",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 2.21297697375
+            },
+            {
+              "library": "tket",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 7.146682535
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 16.5460447419
+            }
+          ],
+          "data_axes_width_mm": 62.69405341018748,
+          "label_gutter_width_mm": 17.290520833333357
+        }
+      ],
+      "serial_packages_unavailable": [],
+      "no_surrounding_text": true,
+      "figure": "appendix/native-multiplication-t1",
+      "width_mm": 178.0,
+      "height_mm": 98.0,
+      "minimum_explicit_font_pt": 5.5,
+      "overlapping_endpoint_labels": [],
+      "out_of_bounds_explicit_text": [],
+      "files": [
+        {
+          "path": "appendix/native-multiplication-t1.pdf",
+          "sha256": "d023b2b85a1b90a59ac39e9dde6df77f90a1056e2148cbcef6187b6a0e73f8d4",
+          "bytes": 79694
+        },
+        {
+          "path": "appendix/native-multiplication-t1.svg",
+          "sha256": "9e592ce26337fe641e47fe9a28eed33c11b217e09a196ff04f933d6767bead84",
+          "bytes": 438591
+        },
+        {
+          "path": "appendix/native-multiplication-t1.png",
+          "sha256": "63c780675aa274a806f455d27e5a134a0cb8486589a1fea33bed76515f762842",
+          "bytes": 364986
+        }
+      ],
+      "centered_titles": [
+        {
+          "text": "(a) Dense",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(b) Weight 4",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(c) Dense",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(d) Weight 4",
+          "ha": "center",
+          "x_axes": 0.5
+        }
+      ],
+      "overall_title_count": 0,
+      "height_to_width": 0.550561797752809,
+      "layout": "matplotlib Figure.tight_layout",
+      "method_font_pt": 5.5,
+      "axis_font_pt": 7,
+      "tick_font_pt": 6
+    },
+    {
+      "kind": "runtime",
+      "interface": "native",
+      "threads": 1,
+      "operation": "commutator",
+      "panels": [
+        {
+          "scan": "terms_dense",
+          "op": "commutator",
+          "threads": 1,
+          "interface": "native",
+          "complete_points": 70,
+          "plotted_methods": [
+            "qiskit_so",
+            "quantumclifford",
+            "qulacs",
+            "stim",
+            "struqture",
+            "tket",
+            "binsim",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings_jl",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [],
+          "full_grid": [
+            10,
+            32,
+            100,
+            316,
+            1000,
+            3162
+          ],
+          "y_limits": [
+            4.2471945207965856e-07,
+            67.43194177670682
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "quantumclifford": "#A2A2A2",
+            "qulacs": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "tket": "#A2A2A2",
+            "binsim": "#D994BC",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "paulistrings_jl": "#64A5D4",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "binsim",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings_jl",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "guide": "candidate-pair reference; not a fit",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "qulacs",
+              "endpoint_x": 32,
+              "endpoint_mean_s": 0.32218692551
+            },
+            {
+              "library": "pauliengine",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.39843743567
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 1.2360435843
+            },
+            {
+              "library": "paulistrings_jl",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 1.9056275466200001
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 2.25514058953
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 3.10249998078
+            },
+            {
+              "library": "quantumclifford",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 5.03877828067
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 5.22992341386
+            },
+            {
+              "library": "binsim",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 6.95988700586
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 6.9936630616
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 10.19660569823
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 316,
+              "endpoint_mean_s": 15.93785860332
+            },
+            {
+              "library": "tket",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 26.421539849
+            }
+          ],
+          "data_axes_width_mm": 62.69405341018749,
+          "label_gutter_width_mm": 17.290520833333357
+        },
+        {
+          "scan": "terms_local",
+          "op": "commutator",
+          "threads": 1,
+          "interface": "native",
+          "complete_points": 72,
+          "plotted_methods": [
+            "qiskit_so",
+            "quantumclifford",
+            "qulacs",
+            "stim",
+            "struqture",
+            "tket",
+            "binsim",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings_jl",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [],
+          "full_grid": [
+            10,
+            32,
+            100,
+            316,
+            1000,
+            3162
+          ],
+          "y_limits": [
+            4.2471945207965856e-07,
+            67.43194177670682
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "quantumclifford": "#A2A2A2",
+            "qulacs": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "tket": "#A2A2A2",
+            "binsim": "#D994BC",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "paulistrings_jl": "#64A5D4",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "binsim",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings_jl",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "guide": "candidate-pair reference; not a fit",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.19206068746
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.25862544564
+            },
+            {
+              "library": "paulistrings_jl",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.43679381833
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.51499433735
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 1.46548387318
+            },
+            {
+              "library": "quantumclifford",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 1.63041604002
+            },
+            {
+              "library": "tket",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 4.32870331494
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 6.10884804846
+            },
+            {
+              "library": "binsim",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 6.75731391571
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 8.93791274239
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 11.27727135597
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 316,
+              "endpoint_mean_s": 19.41713282916
+            },
+            {
+              "library": "qulacs",
+              "endpoint_x": 100,
+              "endpoint_mean_s": 24.5197057204
+            }
+          ],
+          "data_axes_width_mm": 62.69405341018748,
+          "label_gutter_width_mm": 17.290520833333357
+        },
+        {
+          "scan": "qubits_dense",
+          "op": "commutator",
+          "threads": 1,
+          "interface": "native",
+          "complete_points": 89,
+          "plotted_methods": [
+            "qiskit_so",
+            "quantumclifford",
+            "stim",
+            "struqture",
+            "tket",
+            "binsim",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings_jl",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [
+            "qulacs"
+          ],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [],
+          "full_grid": [
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024
+          ],
+          "y_limits": [
+            0.00018421913818084888,
+            46.36492356818293
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "quantumclifford": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "tket": "#A2A2A2",
+            "binsim": "#D994BC",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "paulistrings_jl": "#64A5D4",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "binsim",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings_jl",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "fastfermion",
+              "endpoint_x": 128,
+              "endpoint_mean_s": 0.01238382308
+            },
+            {
+              "library": "pauliengine",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.01406168784
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.03304576633
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.03314416671
+            },
+            {
+              "library": "quantumclifford",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.070849036
+            },
+            {
+              "library": "paulistrings_jl",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.09215716105
+            },
+            {
+              "library": "binsim",
+              "endpoint_x": 256,
+              "endpoint_mean_s": 0.14520356465
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.21104543025
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 3.68979824379
+            },
+            {
+              "library": "tket",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 4.67706028637
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 9.06679990303
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 256,
+              "endpoint_mean_s": 24.7972639317
+            }
+          ],
+          "data_axes_width_mm": 62.69405341018749,
+          "label_gutter_width_mm": 17.290520833333357
+        },
+        {
+          "scan": "qubits_local",
+          "op": "commutator",
+          "threads": 1,
+          "interface": "native",
+          "complete_points": 108,
+          "plotted_methods": [
+            "qiskit_so",
+            "quantumclifford",
+            "stim",
+            "struqture",
+            "tket",
+            "binsim",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings_jl",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [
+            "qulacs"
+          ],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [],
+          "full_grid": [
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "y_limits": [
+            0.00018421913818084888,
+            46.36492356818293
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "quantumclifford": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "tket": "#A2A2A2",
+            "binsim": "#D994BC",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "paulistrings_jl": "#64A5D4",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "binsim",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings_jl",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.00035389979
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.00148981855
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 128,
+              "endpoint_mean_s": 0.0019460931
+            },
+            {
+              "library": "quantumclifford",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.00290327159
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.00295197321
+            },
+            {
+              "library": "paulistrings_jl",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.01986676381
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.06145634833
+            },
+            {
+              "library": "binsim",
+              "endpoint_x": 256,
+              "endpoint_mean_s": 0.16341269829
+            },
+            {
+              "library": "tket",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.70949206235
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 1.0407204294
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 2048,
+              "endpoint_mean_s": 16.5226680486
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 23.76617159553
+            }
+          ],
+          "data_axes_width_mm": 62.69405341018748,
+          "label_gutter_width_mm": 17.290520833333357
+        }
+      ],
+      "serial_packages_unavailable": [],
+      "no_surrounding_text": true,
+      "figure": "appendix/native-commutators-t1",
+      "width_mm": 178.0,
+      "height_mm": 98.0,
+      "minimum_explicit_font_pt": 5.5,
+      "overlapping_endpoint_labels": [],
+      "out_of_bounds_explicit_text": [],
+      "files": [
+        {
+          "path": "appendix/native-commutators-t1.pdf",
+          "sha256": "1acd7422b116c33788b550ea9382f0850d8df01548b719eccc83f359e3eb0edb",
+          "bytes": 79327
+        },
+        {
+          "path": "appendix/native-commutators-t1.svg",
+          "sha256": "9c61bf5def8232f7629bb6d7d36f9d7f110e0f036f9296234074590e1bd5cba2",
+          "bytes": 438151
+        },
+        {
+          "path": "appendix/native-commutators-t1.png",
+          "sha256": "bbc34718132a6708f103301262f74fe2924d9f9af6372ca6e625c27f5e43cbd6",
+          "bytes": 356775
+        }
+      ],
+      "centered_titles": [
+        {
+          "text": "(a) Dense",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(b) Weight 4",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(c) Dense",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(d) Weight 4",
+          "ha": "center",
+          "x_axes": 0.5
+        }
+      ],
+      "overall_title_count": 0,
+      "height_to_width": 0.550561797752809,
+      "layout": "matplotlib Figure.tight_layout",
+      "method_font_pt": 5.5,
+      "axis_font_pt": 7,
+      "tick_font_pt": 6
+    },
+    {
+      "kind": "runtime",
+      "interface": "native",
+      "threads": 64,
+      "operation": "product",
+      "panels": [
+        {
+          "scan": "terms_dense",
+          "op": "product",
+          "threads": 64,
+          "interface": "native",
+          "complete_points": 44,
+          "plotted_methods": [
+            "qiskit_so",
+            "qulacs",
+            "struqture",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [
+            "stim",
+            "tket",
+            "paulistrings_jl",
+            "quantumclifford",
+            "binsim"
+          ],
+          "full_grid": [
+            10,
+            32,
+            100,
+            316,
+            1000,
+            3162
+          ],
+          "y_limits": [
+            2.257301019458514e-06,
+            65.78302638702743
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "qulacs": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "guide": "candidate-pair reference; not a fit",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.05970806367
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.93710975878
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 3.14463501149
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 4.72972442386
+            },
+            {
+              "library": "qulacs",
+              "endpoint_x": 100,
+              "endpoint_mean_s": 5.10343097797
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 6.99783092643
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 7.72181679846
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 15.48598471565
+            }
+          ],
+          "data_axes_width_mm": 67.70790757685415,
+          "label_gutter_width_mm": 12.27666666666669
+        },
+        {
+          "scan": "terms_local",
+          "op": "product",
+          "threads": 64,
+          "interface": "native",
+          "complete_points": 45,
+          "plotted_methods": [
+            "qiskit_so",
+            "qulacs",
+            "struqture",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [
+            "stim",
+            "tket",
+            "paulistrings_jl",
+            "quantumclifford",
+            "binsim"
+          ],
+          "full_grid": [
+            10,
+            32,
+            100,
+            316,
+            1000,
+            3162
+          ],
+          "y_limits": [
+            2.257301019458514e-06,
+            65.78302638702743
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "qulacs": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "guide": "candidate-pair reference; not a fit",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.09405704791
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.89470461501
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 3.10868549963
+            },
+            {
+              "library": "qulacs",
+              "endpoint_x": 100,
+              "endpoint_mean_s": 4.10151423553
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 4.66379234787
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 5.08683443192
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 6.86706204912
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 17.78551061935
+            }
+          ],
+          "data_axes_width_mm": 67.70790757685414,
+          "label_gutter_width_mm": 12.276666666666666
+        },
+        {
+          "scan": "qubits_dense",
+          "op": "product",
+          "threads": 64,
+          "interface": "native",
+          "complete_points": 52,
+          "plotted_methods": [
+            "qiskit_so",
+            "struqture",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [
+            "qulacs"
+          ],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [
+            "stim",
+            "tket",
+            "paulistrings_jl",
+            "quantumclifford",
+            "binsim"
+          ],
+          "full_grid": [
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024
+          ],
+          "y_limits": [
+            0.00011191029018546336,
+            31.957352908510018
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.00057072676
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 128,
+              "endpoint_mean_s": 0.03200430732
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.04389056062
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.07635230015
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.33713335143
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 1.93485900954
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 512,
+              "endpoint_mean_s": 17.13531260057
+            }
+          ],
+          "data_axes_width_mm": 67.70790757685415,
+          "label_gutter_width_mm": 12.27666666666669
+        },
+        {
+          "scan": "qubits_local",
+          "op": "product",
+          "threads": 64,
+          "interface": "native",
+          "complete_points": 63,
+          "plotted_methods": [
+            "qiskit_so",
+            "struqture",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [
+            "qulacs"
+          ],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [
+            "stim",
+            "tket",
+            "paulistrings_jl",
+            "quantumclifford",
+            "binsim"
+          ],
+          "full_grid": [
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "y_limits": [
+            0.00011191029018546336,
+            31.957352908510018
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.00365068211
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.03034053275
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 128,
+              "endpoint_mean_s": 0.03109163387
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.0617666963
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.13958530959
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.24201198708
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 1.37438097941
+            }
+          ],
+          "data_axes_width_mm": 67.70790757685414,
+          "label_gutter_width_mm": 12.276666666666666
+        }
+      ],
+      "serial_packages_unavailable": [
+        "Stim",
+        "tket",
+        "PauliStrings.jl",
+        "QuantumClifford.jl",
+        "BinSim"
+      ],
+      "no_surrounding_text": true,
+      "figure": "appendix/native-multiplication-t64",
+      "width_mm": 178.0,
+      "height_mm": 98.0,
+      "minimum_explicit_font_pt": 5.5,
+      "overlapping_endpoint_labels": [],
+      "out_of_bounds_explicit_text": [],
+      "files": [
+        {
+          "path": "appendix/native-multiplication-t64.pdf",
+          "sha256": "1f8071e16e0863d98a6eafcb653e7618ae836b703df333f2245cdf7fbb88e9c5",
+          "bytes": 58449
+        },
+        {
+          "path": "appendix/native-multiplication-t64.svg",
+          "sha256": "4cca3012c8b40b0553de03ee8a25c1ef2ef033ec299aa23d2549b63a6af2e984",
+          "bytes": 320986
+        },
+        {
+          "path": "appendix/native-multiplication-t64.png",
+          "sha256": "c86192581f64563a6cdf3ed8394a3dab6cc7de6ed96846b971bc0524b05e033f",
+          "bytes": 263334
+        }
+      ],
+      "centered_titles": [
+        {
+          "text": "(a) Dense",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(b) Weight 4",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(c) Dense",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(d) Weight 4",
+          "ha": "center",
+          "x_axes": 0.5
+        }
+      ],
+      "overall_title_count": 0,
+      "height_to_width": 0.550561797752809,
+      "layout": "matplotlib Figure.tight_layout",
+      "method_font_pt": 5.5,
+      "axis_font_pt": 7,
+      "tick_font_pt": 6
+    },
+    {
+      "kind": "runtime",
+      "interface": "native",
+      "threads": 64,
+      "operation": "commutator",
+      "panels": [
+        {
+          "scan": "terms_dense",
+          "op": "commutator",
+          "threads": 64,
+          "interface": "native",
+          "complete_points": 41,
+          "plotted_methods": [
+            "qiskit_so",
+            "qulacs",
+            "struqture",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [
+            "stim",
+            "tket",
+            "paulistrings_jl",
+            "quantumclifford",
+            "binsim"
+          ],
+          "full_grid": [
+            10,
+            32,
+            100,
+            316,
+            1000,
+            3162
+          ],
+          "y_limits": [
+            4.2471945207965856e-07,
+            67.43194177670682
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "qulacs": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "guide": "candidate-pair reference; not a fit",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.05942848476
+            },
+            {
+              "library": "qulacs",
+              "endpoint_x": 32,
+              "endpoint_mean_s": 0.32122852843
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.58560815781
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 2.29357017786
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 1000,
+              "endpoint_mean_s": 3.01219944932
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 10.329135064799999
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 11.6616264597
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 316,
+              "endpoint_mean_s": 16.04192578387
+            }
+          ],
+          "data_axes_width_mm": 67.70790757685415,
+          "label_gutter_width_mm": 12.27666666666669
+        },
+        {
+          "scan": "terms_local",
+          "op": "commutator",
+          "threads": 64,
+          "interface": "native",
+          "complete_points": 43,
+          "plotted_methods": [
+            "qiskit_so",
+            "qulacs",
+            "struqture",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [
+            "stim",
+            "tket",
+            "paulistrings_jl",
+            "quantumclifford",
+            "binsim"
+          ],
+          "full_grid": [
+            10,
+            32,
+            100,
+            316,
+            1000,
+            3162
+          ],
+          "y_limits": [
+            4.2471945207965856e-07,
+            67.43194177670682
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "qulacs": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "guide": "candidate-pair reference; not a fit",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.04167836416
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.16022678223
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 0.52347537312
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 8.82850691861
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 11.32055420673
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 3162,
+              "endpoint_mean_s": 11.5679416262
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 316,
+              "endpoint_mean_s": 19.46813606649
+            },
+            {
+              "library": "qulacs",
+              "endpoint_x": 100,
+              "endpoint_mean_s": 24.5821931602
+            }
+          ],
+          "data_axes_width_mm": 67.70790757685414,
+          "label_gutter_width_mm": 12.276666666666666
+        },
+        {
+          "scan": "qubits_dense",
+          "op": "commutator",
+          "threads": 64,
+          "interface": "native",
+          "complete_points": 51,
+          "plotted_methods": [
+            "qiskit_so",
+            "struqture",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [
+            "qulacs"
+          ],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [
+            "stim",
+            "tket",
+            "paulistrings_jl",
+            "quantumclifford",
+            "binsim"
+          ],
+          "full_grid": [
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024
+          ],
+          "y_limits": [
+            0.00018421913818084888,
+            46.36492356818293
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.00693830216
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 128,
+              "endpoint_mean_s": 0.01237467632
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.03579626972
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.21332654543000001
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.71602638454
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 3.73703199709
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 256,
+              "endpoint_mean_s": 24.95994833077
+            }
+          ],
+          "data_axes_width_mm": 67.70790757685415,
+          "label_gutter_width_mm": 12.27666666666669
+        },
+        {
+          "scan": "qubits_local",
+          "op": "commutator",
+          "threads": 64,
+          "interface": "native",
+          "complete_points": 63,
+          "plotted_methods": [
+            "qiskit_so",
+            "struqture",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [
+            "qulacs"
+          ],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [
+            "stim",
+            "tket",
+            "paulistrings_jl",
+            "quantumclifford",
+            "binsim"
+          ],
+          "full_grid": [
+            8,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            2048,
+            4096
+          ],
+          "y_limits": [
+            0.00018421913818084888,
+            46.36492356818293
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.00036068371
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.00158150527
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 128,
+              "endpoint_mean_s": 0.00192372517
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.04814913374
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 0.73716534714
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 2.75621933245
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 4096,
+              "endpoint_mean_s": 20.06482865141
+            }
+          ],
+          "data_axes_width_mm": 67.70790757685414,
+          "label_gutter_width_mm": 12.276666666666666
+        }
+      ],
+      "serial_packages_unavailable": [
+        "Stim",
+        "tket",
+        "PauliStrings.jl",
+        "QuantumClifford.jl",
+        "BinSim"
+      ],
+      "no_surrounding_text": true,
+      "figure": "appendix/native-commutators-t64",
+      "width_mm": 178.0,
+      "height_mm": 98.0,
+      "minimum_explicit_font_pt": 5.5,
+      "overlapping_endpoint_labels": [],
+      "out_of_bounds_explicit_text": [],
+      "files": [
+        {
+          "path": "appendix/native-commutators-t64.pdf",
+          "sha256": "2ccd4f3ca9d919508d5b9f5a11eeb526510083c944f7d21a2bff14c14a582f85",
+          "bytes": 57927
+        },
+        {
+          "path": "appendix/native-commutators-t64.svg",
+          "sha256": "7eedcda6b6cb07a5b27777eba658394930ce9137760aa6c9bdde764a636cd73b",
+          "bytes": 320601
+        },
+        {
+          "path": "appendix/native-commutators-t64.png",
+          "sha256": "e1e0167719da33f93bda8c1e65628e7438985a838e3de92c90ab57678f98b42a",
+          "bytes": 253904
+        }
+      ],
+      "centered_titles": [
+        {
+          "text": "(a) Dense",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(b) Weight 4",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(c) Dense",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(d) Weight 4",
+          "ha": "center",
+          "x_axes": 0.5
+        }
+      ],
+      "overall_title_count": 0,
+      "height_to_width": 0.550561797752809,
+      "layout": "matplotlib Figure.tight_layout",
+      "method_font_pt": 5.5,
+      "axis_font_pt": 7,
+      "tick_font_pt": 6
+    },
+    {
+      "kind": "single_string",
+      "panels": [
+        {
+          "scan": "string",
+          "op": "string",
+          "threads": 1,
+          "interface": "frontend",
+          "complete_points": 101,
+          "plotted_methods": [
+            "cirq",
+            "openfermion",
+            "paulie",
+            "pennylane",
+            "pytket",
+            "qiskit_so",
+            "qiskit_spo",
+            "qulacs",
+            "stim",
+            "struqture",
+            "symmer",
+            "fast_pauli",
+            "fastfermion",
+            "pauliarray",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [],
+          "full_grid": [
+            8,
+            64,
+            128,
+            256,
+            512,
+            1024
+          ],
+          "y_limits": [
+            9.554975230489745e-10,
+            0.005665349683531868
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "cirq": "#A2A2A2",
+            "openfermion": "#A2A2A2",
+            "paulie": "#A2A2A2",
+            "pennylane": "#A2A2A2",
+            "pytket": "#A2A2A2",
+            "qiskit_so": "#A2A2A2",
+            "qiskit_spo": "#A2A2A2",
+            "qulacs": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "symmer": "#A2A2A2",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "pauliarray": "#36A6A0",
+            "paulib": "#007E37",
+            "paulistrings": "#8DB660",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "fast_pauli",
+            "fastfermion",
+            "pauliarray",
+            "paulib",
+            "paulistrings",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "pauliengine",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 2.856457422240055e-07
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 5.378948890211178e-07
+            },
+            {
+              "library": "fastfermion",
+              "endpoint_x": 128,
+              "endpoint_mean_s": 9.366205313199316e-07
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 9.81083035185293e-07
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 5.045693287684117e-06
+            },
+            {
+              "library": "paulie",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 5.1761647046078e-06
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 5.255745745671447e-06
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 5.8101128888665696e-06
+            },
+            {
+              "library": "qulacs",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 1.197800214868039e-05
+            },
+            {
+              "library": "qiskit_spo",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 1.2695195109699853e-05
+            },
+            {
+              "library": "paulistrings",
+              "endpoint_x": 64,
+              "endpoint_mean_s": 1.3688706894754432e-05
+            },
+            {
+              "library": "pauliarray",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 3.965330222854391e-05
+            },
+            {
+              "library": "symmer",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 4.6762439887970685e-05
+            },
+            {
+              "library": "pennylane",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.00021757887909188868
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.0005816656863316894
+            },
+            {
+              "library": "openfermion",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.0012471711821854115
+            },
+            {
+              "library": "cirq",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.0018767495267093181
+            },
+            {
+              "library": "pytket",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.0026063887029886246
+            }
+          ],
+          "data_axes_width_mm": 66.01457424352083,
+          "label_gutter_width_mm": 13.970000000000024
+        },
+        {
+          "scan": "string",
+          "op": "string",
+          "threads": 1,
+          "interface": "native",
+          "complete_points": 73,
+          "plotted_methods": [
+            "qiskit_so",
+            "quantumclifford",
+            "qulacs",
+            "stim",
+            "struqture",
+            "tket",
+            "binsim",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings_jl",
+            "zixy",
+            "pauliengine"
+          ],
+          "no_complete_point": [],
+          "nonpositive_lower_sem": [],
+          "serial_unavailable": [],
+          "full_grid": [
+            8,
+            64,
+            128,
+            256,
+            512,
+            1024
+          ],
+          "y_limits": [
+            9.554975230489745e-10,
+            0.005665349683531868
+          ],
+          "label_columns": 1,
+          "method_colors": {
+            "qiskit_so": "#A2A2A2",
+            "quantumclifford": "#A2A2A2",
+            "qulacs": "#A2A2A2",
+            "stim": "#A2A2A2",
+            "struqture": "#A2A2A2",
+            "tket": "#A2A2A2",
+            "binsim": "#D994BC",
+            "fast_pauli": "#E08366",
+            "fastfermion": "#A891CD",
+            "paulib": "#007E37",
+            "paulistrings_jl": "#64A5D4",
+            "zixy": "#E5A43B",
+            "pauliengine": "#3C2673"
+          },
+          "panel_title_centered": true,
+          "sem_band_methods": [
+            "binsim",
+            "fast_pauli",
+            "fastfermion",
+            "paulib",
+            "paulistrings_jl",
+            "zixy",
+            "pauliengine"
+          ],
+          "sem_band_alpha": 0.1,
+          "sem_band_interval": "mean +/- 1 input-level SEM",
+          "label_order": "rightmost complete runtime, fastest at bottom",
+          "bottom_to_top": [
+            {
+              "library": "fastfermion",
+              "endpoint_x": 128,
+              "endpoint_mean_s": 9.77130371095e-09
+            },
+            {
+              "library": "paulib",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 3.29198391723e-08
+            },
+            {
+              "library": "stim",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 5.38030088803e-08
+            },
+            {
+              "library": "pauliengine",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 8.8926026001e-08
+            },
+            {
+              "library": "zixy",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 8.972741638183593e-08
+            },
+            {
+              "library": "binsim",
+              "endpoint_x": 256,
+              "endpoint_mean_s": 8.18105898442e-07
+            },
+            {
+              "library": "quantumclifford",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 1.8297752490317e-06
+            },
+            {
+              "library": "paulistrings_jl",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 2.2413724316608e-06
+            },
+            {
+              "library": "qiskit_so",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 4.713101640625e-06
+            },
+            {
+              "library": "fast_pauli",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 5.24063691408e-06
+            },
+            {
+              "library": "tket",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 1.010509035181e-05
+            },
+            {
+              "library": "qulacs",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 1.06964359375e-05
+            },
+            {
+              "library": "struqture",
+              "endpoint_x": 1024,
+              "endpoint_mean_s": 0.0005494206225
+            }
+          ],
+          "data_axes_width_mm": 62.69405341018748,
+          "label_gutter_width_mm": 17.290520833333357
+        }
+      ],
+      "no_surrounding_text": true,
+      "one_term_substitutes": {
+        "frontend": [
+          "openfermion",
+          "paulistrings",
+          "pytket",
+          "qiskit_so",
+          "struqture",
+          "symmer"
+        ],
+        "native": [
+          "binsim",
+          "qiskit_so",
+          "struqture"
+        ]
+      },
+      "figure": "appendix/single-string-products-t1",
+      "width_mm": 178.0,
+      "height_mm": 63.99999999999999,
+      "minimum_explicit_font_pt": 5.5,
+      "overlapping_endpoint_labels": [],
+      "out_of_bounds_explicit_text": [],
+      "files": [
+        {
+          "path": "appendix/single-string-products-t1.pdf",
+          "sha256": "977b45e19b221cb9efd90ddbb4c7faf5ab4b865528c0682005ad576604121dcd",
+          "bytes": 50590
+        },
+        {
+          "path": "appendix/single-string-products-t1.svg",
+          "sha256": "d1daa2772de8ec5923e2448f81d61341bc718ce2c7cfb906f1bb5a475220710f",
+          "bytes": 254524
+        },
+        {
+          "path": "appendix/single-string-products-t1.png",
+          "sha256": "7f39806def6c3ed5dd540bb455090ff2d7fb409f1f1c8bc5f5100b1a08910d6c",
+          "bytes": 164718
+        }
+      ],
+      "centered_titles": [
+        {
+          "text": "(a) Python frontends",
+          "ha": "center",
+          "x_axes": 0.5
+        },
+        {
+          "text": "(b) Native backends",
+          "ha": "center",
+          "x_axes": 0.5
+        }
+      ],
+      "overall_title_count": 0,
+      "height_to_width": 0.3595505617977528,
+      "layout": "matplotlib Figure.tight_layout",
+      "method_font_pt": 5.5,
+      "axis_font_pt": 7,
+      "tick_font_pt": 6
+    },
+    {
+      "kind": "runtime_factors",
+      "interface": "frontend",
+      "methods": 18,
+      "columns": [
+        {
+          "scan": "terms_dense",
+          "heading": "Dense: terms",
+          "op": "product",
+          "value": 100,
+          "axis": "n_terms"
+        },
+        {
+          "scan": "terms_dense",
+          "heading": "Dense: terms",
+          "op": "product",
+          "value": 3162,
+          "axis": "n_terms"
+        },
+        {
+          "scan": "terms_dense",
+          "heading": "Dense: terms",
+          "op": "commutator",
+          "value": 100,
+          "axis": "n_terms"
+        },
+        {
+          "scan": "terms_dense",
+          "heading": "Dense: terms",
+          "op": "commutator",
+          "value": 3162,
+          "axis": "n_terms"
+        },
+        {
+          "scan": "terms_local",
+          "heading": "Weight 4: terms",
+          "op": "product",
+          "value": 100,
+          "axis": "n_terms"
+        },
+        {
+          "scan": "terms_local",
+          "heading": "Weight 4: terms",
+          "op": "product",
+          "value": 3162,
+          "axis": "n_terms"
+        },
+        {
+          "scan": "terms_local",
+          "heading": "Weight 4: terms",
+          "op": "commutator",
+          "value": 100,
+          "axis": "n_terms"
+        },
+        {
+          "scan": "terms_local",
+          "heading": "Weight 4: terms",
+          "op": "commutator",
+          "value": 3162,
+          "axis": "n_terms"
+        },
+        {
+          "scan": "qubits_dense",
+          "heading": "Dense: qubits",
+          "op": "product",
+          "value": 64,
+          "axis": "n_qubits"
+        },
+        {
+          "scan": "qubits_dense",
+          "heading": "Dense: qubits",
+          "op": "product",
+          "value": 1024,
+          "axis": "n_qubits"
+        },
+        {
+          "scan": "qubits_dense",
+          "heading": "Dense: qubits",
+          "op": "commutator",
+          "value": 64,
+          "axis": "n_qubits"
+        },
+        {
+          "scan": "qubits_dense",
+          "heading": "Dense: qubits",
+          "op": "commutator",
+          "value": 1024,
+          "axis": "n_qubits"
+        },
+        {
+          "scan": "qubits_local",
+          "heading": "Weight 4: qubits",
+          "op": "product",
+          "value": 64,
+          "axis": "n_qubits"
+        },
+        {
+          "scan": "qubits_local",
+          "heading": "Weight 4: qubits",
+          "op": "product",
+          "value": 4096,
+          "axis": "n_qubits"
+        },
+        {
+          "scan": "qubits_local",
+          "heading": "Weight 4: qubits",
+          "op": "commutator",
+          "value": 64,
+          "axis": "n_qubits"
+        },
+        {
+          "scan": "qubits_local",
+          "heading": "Weight 4: qubits",
+          "op": "commutator",
+          "value": 4096,
+          "axis": "n_qubits"
+        }
+      ],
+      "cells": 288,
+      "row_order": [
+        "pauliengine",
+        "paulib",
+        "fastfermion",
+        "paulistrings",
+        "zixy",
+        "qiskit_spo",
+        "pauliarray",
+        "symmer",
+        "qiskit_so",
+        "stim",
+        "pennylane",
+        "fast_pauli",
+        "openfermion",
+        "struqture",
+        "paulie",
+        "cirq",
+        "pytket",
+        "qulacs"
+      ],
+      "ranking": [
+        {
+          "rank": 1,
+          "library": "pauliengine",
+          "geometric_mean_factor": 1.0,
+          "complete_cells": 16,
+          "total_cells": 16
+        },
+        {
+          "rank": 2,
+          "library": "paulib",
+          "geometric_mean_factor": 1.9660421464310545,
+          "complete_cells": 14,
+          "total_cells": 16
+        },
+        {
+          "rank": 3,
+          "library": "fastfermion",
+          "geometric_mean_factor": 5.354644130076035,
+          "complete_cells": 12,
+          "total_cells": 16
+        },
+        {
+          "rank": 4,
+          "library": "paulistrings",
+          "geometric_mean_factor": 12.25188874379887,
+          "complete_cells": 12,
+          "total_cells": 16
+        },
+        {
+          "rank": 5,
+          "library": "zixy",
+          "geometric_mean_factor": 25.266520569765888,
+          "complete_cells": 16,
+          "total_cells": 16
+        },
+        {
+          "rank": 6,
+          "library": "qiskit_spo",
+          "geometric_mean_factor": 30.42279239228866,
+          "complete_cells": 16,
+          "total_cells": 16
+        },
+        {
+          "rank": 7,
+          "library": "pauliarray",
+          "geometric_mean_factor": 35.43199227527825,
+          "complete_cells": 16,
+          "total_cells": 16
+        },
+        {
+          "rank": 8,
+          "library": "symmer",
+          "geometric_mean_factor": 41.090349331889406,
+          "complete_cells": 16,
+          "total_cells": 16
+        },
+        {
+          "rank": 9,
+          "library": "qiskit_so",
+          "geometric_mean_factor": 42.36813109583883,
+          "complete_cells": 15,
+          "total_cells": 16
+        },
+        {
+          "rank": 10,
+          "library": "stim",
+          "geometric_mean_factor": 151.22397116484086,
+          "complete_cells": 13,
+          "total_cells": 16
+        },
+        {
+          "rank": 11,
+          "library": "pennylane",
+          "geometric_mean_factor": 274.8988918842912,
+          "complete_cells": 11,
+          "total_cells": 16
+        },
+        {
+          "rank": 12,
+          "library": "fast_pauli",
+          "geometric_mean_factor": 291.1727004469293,
+          "complete_cells": 11,
+          "total_cells": 16
+        },
+        {
+          "rank": 13,
+          "library": "openfermion",
+          "geometric_mean_factor": 414.4002929096011,
+          "complete_cells": 10,
+          "total_cells": 16
+        },
+        {
+          "rank": 14,
+          "library": "struqture",
+          "geometric_mean_factor": 483.07572350542955,
+          "complete_cells": 11,
+          "total_cells": 16
+        },
+        {
+          "rank": 15,
+          "library": "paulie",
+          "geometric_mean_factor": 786.1159174740878,
+          "complete_cells": 12,
+          "total_cells": 16
+        },
+        {
+          "rank": 16,
+          "library": "cirq",
+          "geometric_mean_factor": 4308.451341319985,
+          "complete_cells": 9,
+          "total_cells": 16
+        },
+        {
+          "rank": 17,
+          "library": "pytket",
+          "geometric_mean_factor": 7545.654922677435,
+          "complete_cells": 6,
+          "total_cells": 16
+        },
+        {
+          "rank": 18,
+          "library": "qulacs",
+          "geometric_mean_factor": 46501.300407307746,
+          "complete_cells": 4,
+          "total_cells": 16
+        }
+      ],
+      "ranking_rule": "reference first; geometric mean of available numeric factors, ascending",
+      "missing_facecolor": "#3F3F3F",
+      "missing_textcolor": "#FFFFFF",
+      "missing_cells": 68,
+      "colour_scale": "green-white-red, two-slope logarithmic with white at factor 1",
+      "log10_min": -0.30875157116743274,
+      "log10_center": 0,
+      "log10_max": 5.351962791055862,
+      "colourbar": false,
+      "no_surrounding_text": true,
+      "matrix_axes_bounds": [
+        0.12243527621722847,
+        0.009513108614232269,
+        0.8728081694756554,
+        0.8348670655820848
+      ],
+      "package_label_left_margin_mm": 0.6072811718749989,
+      "faster_cells": 3,
+      "figure": "appendix/frontend-runtime-factors-t1",
+      "width_mm": 178.0,
+      "height_mm": 89.0,
+      "minimum_explicit_font_pt": 7.5,
+      "overlapping_endpoint_labels": [],
+      "out_of_bounds_explicit_text": [],
+      "files": [
+        {
+          "path": "appendix/frontend-runtime-factors-t1.pdf",
+          "sha256": "eefe1e957049ae15617509920d97e40ac545be3e701d135d1a05f167657806e3",
+          "bytes": 33099
+        },
+        {
+          "path": "appendix/frontend-runtime-factors-t1.svg",
+          "sha256": "6a748e197834cce2bb28651593725a81364262f6517ad7e6513f1852725a7869",
+          "bytes": 246281
+        },
+        {
+          "path": "appendix/frontend-runtime-factors-t1.png",
+          "sha256": "caa63d3b0f25b165724e4fb7fbbebbadbbaaccb2c12526095f7e530362ac50dc",
+          "bytes": 293220
+        }
+      ],
+      "centered_titles": [],
+      "overall_title_count": 0,
+      "height_to_width": 0.5,
+      "layout": "matplotlib Figure.tight_layout",
+      "method_font_pt": 7.5,
+      "axis_font_pt": 7,
+      "tick_font_pt": 6
+    },
+    {
+      "kind": "runtime_factors",
+      "interface": "native",
+      "methods": 13,
+      "columns": [
+        {
+          "scan": "terms_dense",
+          "heading": "Dense: terms",
+          "op": "product",
+          "value": 100,
+          "axis": "n_terms"
+        },
+        {
+          "scan": "terms_dense",
+          "heading": "Dense: terms",
+          "op": "product",
+          "value": 3162,
+          "axis": "n_terms"
+        },
+        {
+          "scan": "terms_dense",
+          "heading": "Dense: terms",
+          "op": "commutator",
+          "value": 100,
+          "axis": "n_terms"
+        },
+        {
+          "scan": "terms_dense",
+          "heading": "Dense: terms",
+          "op": "commutator",
+          "value": 3162,
+          "axis": "n_terms"
+        },
+        {
+          "scan": "terms_local",
+          "heading": "Weight 4: terms",
+          "op": "product",
+          "value": 100,
+          "axis": "n_terms"
+        },
+        {
+          "scan": "terms_local",
+          "heading": "Weight 4: terms",
+          "op": "product",
+          "value": 3162,
+          "axis": "n_terms"
+        },
+        {
+          "scan": "terms_local",
+          "heading": "Weight 4: terms",
+          "op": "commutator",
+          "value": 100,
+          "axis": "n_terms"
+        },
+        {
+          "scan": "terms_local",
+          "heading": "Weight 4: terms",
+          "op": "commutator",
+          "value": 3162,
+          "axis": "n_terms"
+        },
+        {
+          "scan": "qubits_dense",
+          "heading": "Dense: qubits",
+          "op": "product",
+          "value": 64,
+          "axis": "n_qubits"
+        },
+        {
+          "scan": "qubits_dense",
+          "heading": "Dense: qubits",
+          "op": "product",
+          "value": 1024,
+          "axis": "n_qubits"
+        },
+        {
+          "scan": "qubits_dense",
+          "heading": "Dense: qubits",
+          "op": "commutator",
+          "value": 64,
+          "axis": "n_qubits"
+        },
+        {
+          "scan": "qubits_dense",
+          "heading": "Dense: qubits",
+          "op": "commutator",
+          "value": 1024,
+          "axis": "n_qubits"
+        },
+        {
+          "scan": "qubits_local",
+          "heading": "Weight 4: qubits",
+          "op": "product",
+          "value": 64,
+          "axis": "n_qubits"
+        },
+        {
+          "scan": "qubits_local",
+          "heading": "Weight 4: qubits",
+          "op": "product",
+          "value": 4096,
+          "axis": "n_qubits"
+        },
+        {
+          "scan": "qubits_local",
+          "heading": "Weight 4: qubits",
+          "op": "commutator",
+          "value": 64,
+          "axis": "n_qubits"
+        },
+        {
+          "scan": "qubits_local",
+          "heading": "Weight 4: qubits",
+          "op": "commutator",
+          "value": 4096,
+          "axis": "n_qubits"
+        }
+      ],
+      "cells": 208,
+      "row_order": [
+        "pauliengine",
+        "paulib",
+        "fastfermion",
+        "paulistrings_jl",
+        "binsim",
+        "stim",
+        "quantumclifford",
+        "zixy",
+        "qiskit_so",
+        "tket",
+        "fast_pauli",
+        "struqture",
+        "qulacs"
+      ],
+      "ranking": [
+        {
+          "rank": 1,
+          "library": "pauliengine",
+          "geometric_mean_factor": 1.0,
+          "complete_cells": 16,
+          "total_cells": 16
+        },
+        {
+          "rank": 2,
+          "library": "paulib",
+          "geometric_mean_factor": 1.9216275114320385,
+          "complete_cells": 14,
+          "total_cells": 16
+        },
+        {
+          "rank": 3,
+          "library": "fastfermion",
+          "geometric_mean_factor": 4.419711614119667,
+          "complete_cells": 12,
+          "total_cells": 16
+        },
+        {
+          "rank": 4,
+          "library": "paulistrings_jl",
+          "geometric_mean_factor": 5.734738567798926,
+          "complete_cells": 16,
+          "total_cells": 16
+        },
+        {
+          "rank": 5,
+          "library": "binsim",
+          "geometric_mean_factor": 7.714290643073243,
+          "complete_cells": 12,
+          "total_cells": 16
+        },
+        {
+          "rank": 6,
+          "library": "stim",
+          "geometric_mean_factor": 9.779241902161818,
+          "complete_cells": 16,
+          "total_cells": 16
+        },
+        {
+          "rank": 7,
+          "library": "quantumclifford",
+          "geometric_mean_factor": 10.699067305359224,
+          "complete_cells": 16,
+          "total_cells": 16
+        },
+        {
+          "rank": 8,
+          "library": "zixy",
+          "geometric_mean_factor": 15.680043230976324,
+          "complete_cells": 16,
+          "total_cells": 16
+        },
+        {
+          "rank": 9,
+          "library": "qiskit_so",
+          "geometric_mean_factor": 33.37185156220922,
+          "complete_cells": 15,
+          "total_cells": 16
+        },
+        {
+          "rank": 10,
+          "library": "tket",
+          "geometric_mean_factor": 70.28577432830276,
+          "complete_cells": 15,
+          "total_cells": 16
+        },
+        {
+          "rank": 11,
+          "library": "fast_pauli",
+          "geometric_mean_factor": 191.288106889428,
+          "complete_cells": 11,
+          "total_cells": 16
+        },
+        {
+          "rank": 12,
+          "library": "struqture",
+          "geometric_mean_factor": 338.96004516152783,
+          "complete_cells": 11,
+          "total_cells": 16
+        },
+        {
+          "rank": 13,
+          "library": "qulacs",
+          "geometric_mean_factor": 22230.30898018072,
+          "complete_cells": 3,
+          "total_cells": 16
+        }
+      ],
+      "ranking_rule": "reference first; geometric mean of available numeric factors, ascending",
+      "missing_facecolor": "#3F3F3F",
+      "missing_textcolor": "#FFFFFF",
+      "missing_cells": 35,
+      "colour_scale": "green-white-red, two-slope logarithmic with white at factor 1",
+      "log10_min": -0.30875157116743274,
+      "log10_center": 0,
+      "log10_max": 5.351962791055862,
+      "colourbar": false,
+      "no_surrounding_text": true,
+      "matrix_axes_bounds": [
+        0.14688693820224719,
+        0.012095238095238048,
+        0.8483565074906367,
+        0.7774563802083335
+      ],
+      "package_label_left_margin_mm": 0.6671266145833329,
+      "faster_cells": 2,
+      "figure": "appendix/native-runtime-factors-t1",
+      "width_mm": 178.0,
+      "height_mm": 70.0,
+      "minimum_explicit_font_pt": 7.5,
+      "overlapping_endpoint_labels": [],
+      "out_of_bounds_explicit_text": [],
+      "files": [
+        {
+          "path": "appendix/native-runtime-factors-t1.pdf",
+          "sha256": "4d282840f7ed23569b79b78e8b3ad7458a3113930b60dfce3e82d7a81a84b140",
+          "bytes": 30038
+        },
+        {
+          "path": "appendix/native-runtime-factors-t1.svg",
+          "sha256": "6da5c37ba50a345661ce98d80bb76a7018b3f0a4a2b1e24576fc650cbb3a0065",
+          "bytes": 198435
+        },
+        {
+          "path": "appendix/native-runtime-factors-t1.png",
+          "sha256": "c579465445dbf8e4bcbf8dafc30dc8e64e17eac9f539d2eac9e76f0e6e63235d",
+          "bytes": 218706
+        }
+      ],
+      "centered_titles": [],
+      "overall_title_count": 0,
+      "height_to_width": 0.39325842696629215,
+      "layout": "matplotlib Figure.tight_layout",
+      "method_font_pt": 7.5,
+      "axis_font_pt": 7,
+      "tick_font_pt": 6
+    }
+  ]
+}

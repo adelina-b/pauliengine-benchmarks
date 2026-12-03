@@ -1,0 +1,16 @@
+{
+  "revision": "92882dcb78d9dfa504d23196f661fc230819cc96",
+  "entry": {
+    "status": "ready",
+    "command": [
+      "<cluster-work>/pauliengine-benchmarks/preparations/20261130-licca-lowweight-products/bin/pauliengine-adaptive"
+    ],
+    "version": "92882dc",
+    "executable_sha256": "8c14a49929759164b5d6ad5a635d518e9d86d14c880f9c9d4b7ab46dc25ba14b",
+    "compiler": "GCC13.3 -std=c++20 -O3 -DNDEBUG -march=znver3 -fopenmp",
+    "adapter": "adaptive mean-weight public C++ sums; Python-equivalent default dispatch; dispatch and conversion timed",
+    "artifacts": {
+      "<cluster-work>/pauliengine-benchmarks/preparations/20261130-licca-lowweight-products/source-v2/benchmarks/related/native/cpp/pauliengine_adaptive.cpp": "70afcf8ed87e6b13dd709c664340d35accc82de8824d89ccf56ea3411f10ed83"
+    }
+  }
+}

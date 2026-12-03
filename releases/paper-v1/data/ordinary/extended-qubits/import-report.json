@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "revision": "92882dcb78d9dfa504d23196f661fc230819cc96",
+  "new_operation_points": 24,
+  "new_ratio_points": 12,
+  "records": 240,
+  "timings": 2400,
+  "matched_input_pairs": 120,
+  "inputs_reconstructed": true,
+  "all_actual_input_hashes_verified": true,
+  "maximum_validation_deviation": 0.0,
+  "validation_scopes": {
+    "selected_coefficients": 240
+  },
+  "archive_members_verified": 1330,
+  "no_existing_data_modified": true,
+  "no_plots_on_cluster": true,
+  "sources": {
+    "<local-work>/pauliengine_benchmarks/cluster-results/20261130-licca-ratio-extension-v2-production/summaries/summary.json": "5075cf6aa0e471c9c934d9a5e48846c728c6778f22c22d7a4bf326ad7e1d37e6",
+    "<local-work>/pauliengine_benchmarks/cluster-results/20261130-licca-ratio-extension-v2-production/summaries/timings.csv": "62e112b5af0ce3c4a33f14d12abe2111d6d9bb7a1d785223783d7a8e872edd6d"
+  }
+}

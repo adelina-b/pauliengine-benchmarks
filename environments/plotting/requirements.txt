@@ -1,0 +1,6 @@
+# Local rendering versions, Python 3.12.
+matplotlib==3.11.2
+numpy==2.3.5
+Pillow==13.0.0
+fonttools==4.69.1
+pypdf==6.21.4

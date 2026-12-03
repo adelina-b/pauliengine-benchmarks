@@ -1,0 +1,28 @@
+{
+  "version": "0.1.dev198",
+  "revision": "92882dcb78d9dfa504d23196f661fc230819cc96",
+  "python": "3.12.16",
+  "artifacts": {
+    "<cluster-work>/pauliengine-benchmarks/preparations/20261130-licca-sparse-qubits/envs/pauliengine/lib/python3.12/site-packages/pauliengine/sparse.py": "83b0dd3b2715bbbda4a31bb0ddde2cb152fb934d0dd7acf06cfcb7eda7349868",
+    "<cluster-work>/pauliengine-benchmarks/preparations/20261130-licca-sparse-qubits/envs/pauliengine/lib/python3.12/site-packages/pauliengine/__init__.py": "4cd24176ba90b7b4d6fb54d7c14e44d21815fe3956ef846624bf4ace4fad146a",
+    "<cluster-work>/pauliengine-benchmarks/preparations/20261130-licca-sparse-qubits/envs/pauliengine/lib/python3.12/site-packages/pauliengine/_version.py": "b41677805291ac4ac2f0af7f8bc56f865ab230f05ead8ad1c232ea6b79c840e8",
+    "<cluster-work>/pauliengine-benchmarks/preparations/20261130-licca-sparse-qubits/envs/pauliengine/lib/python3.12/site-packages/pauliengine/pauli_string.py": "c76f10f625a1997681a808e9dee720745fb67e7c668f96e94025b4a017520d6c",
+    "<cluster-work>/pauliengine-benchmarks/preparations/20261130-licca-sparse-qubits/envs/pauliengine/lib/python3.12/site-packages/pauliengine/qubit_hamiltonian.py": "e3b2b0f1531bf06f5a4b5e2203d266ef66ced6092506a7315ba968fd44f43b10",
+    "<cluster-work>/pauliengine-benchmarks/preparations/20261130-licca-sparse-qubits/envs/pauliengine/lib/python3.12/site-packages/pauliengine/pauli_orbit.py": "742a5b547aa8efeea06b7e6b0def694f42ca3c3c783eeb94b24be3a64ee4d893",
+    "<cluster-work>/pauliengine-benchmarks/preparations/20261130-licca-sparse-qubits/envs/pauliengine/lib/python3.12/site-packages/pauliengine/_core.abi3.so": "900834cd07ecfa5de3aacbae217553eacf1c8a7c44896361edbe403ad195a0da",
+    "<cluster-work>/pauliengine-benchmarks/preparations/20261130-licca-sparse-qubits/envs/pauliengine/lib/python3.12/site-packages/pauliengine/pauli_cycle.py": "f71028734d13d94d069aa437a4624ab5c521721451b7afaf7ec4a93c9ca0a415",
+    "<cluster-work>/pauliengine-benchmarks/preparations/20261130-licca-sparse-qubits/envs/pauliengine/lib/python3.12/site-packages/pauliengine/pauli_string_sum.py": "17517c8901fb0b3000be8efe992050009b5c83212b93025e52f907dda882e308"
+  },
+  "compiler_flags": {
+    "build-type-flags": "-O3 -DNDEBUG",
+    "from-environment": "-O3 -march=znver3",
+    "project-defaults": "-std=c++20 -Wall -Wno-unknown-pragmas -Wno-sign-compare -Woverloaded-virtual -Wwrite-strings -Wno-unused -Wextra -Wconversion -Wnon-virtual-dtor -Wcast-align -Wunused-parameter -fdiagnostics-color=always",
+    "user-appended": "",
+    "vectorization": ""
+  },
+  "openmp": true,
+  "sparse_threshold": {
+    "min_qubits": 256.0,
+    "max_density": 0.00390625
+  }
+}

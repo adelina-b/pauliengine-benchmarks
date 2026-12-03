@@ -1,0 +1,506 @@
+[
+  {
+    "interface": "frontend",
+    "library": "cirq",
+    "scope": "complete_coefficients",
+    "records": 200,
+    "max_abs_deviation": 2.6645352591003757e-15
+  },
+  {
+    "interface": "frontend",
+    "library": "cirq",
+    "scope": "not_checked",
+    "records": 460,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "frontend",
+    "library": "fast_pauli",
+    "scope": "complete_coefficients",
+    "records": 600,
+    "max_abs_deviation": 2.6645352591003757e-15
+  },
+  {
+    "interface": "frontend",
+    "library": "fast_pauli",
+    "scope": "not_checked",
+    "records": 1380,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "frontend",
+    "library": "fastfermion",
+    "scope": "complete_coefficients",
+    "records": 510,
+    "max_abs_deviation": 1.7763568394002505e-15
+  },
+  {
+    "interface": "frontend",
+    "library": "fastfermion",
+    "scope": "not_checked",
+    "records": 1470,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "frontend",
+    "library": "openfermion",
+    "scope": "complete_coefficients",
+    "records": 200,
+    "max_abs_deviation": 2.6645352591003757e-15
+  },
+  {
+    "interface": "frontend",
+    "library": "openfermion",
+    "scope": "not_checked",
+    "records": 460,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "frontend",
+    "library": "pauliarray",
+    "scope": "complete_coefficients",
+    "records": 200,
+    "max_abs_deviation": 1.7763568394002505e-15
+  },
+  {
+    "interface": "frontend",
+    "library": "pauliarray",
+    "scope": "not_checked",
+    "records": 460,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "frontend",
+    "library": "paulib",
+    "scope": "complete_coefficients",
+    "records": 600,
+    "max_abs_deviation": 1.7763568394002505e-15
+  },
+  {
+    "interface": "frontend",
+    "library": "paulib",
+    "scope": "not_checked",
+    "records": 1380,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "frontend",
+    "library": "paulie",
+    "scope": "complete_coefficients",
+    "records": 200,
+    "max_abs_deviation": 2.6645352591003757e-15
+  },
+  {
+    "interface": "frontend",
+    "library": "paulie",
+    "scope": "not_checked",
+    "records": 460,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "frontend",
+    "library": "pauliengine",
+    "scope": "complete_coefficients",
+    "records": 900,
+    "max_abs_deviation": 2.6645352591003757e-15
+  },
+  {
+    "interface": "frontend",
+    "library": "pauliengine",
+    "scope": "not_checked",
+    "records": 1020,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "frontend",
+    "library": "pauliengine",
+    "scope": "selected_coefficients",
+    "records": 60,
+    "max_abs_deviation": 0.0
+  },
+  {
+    "interface": "frontend",
+    "library": "paulistrings",
+    "scope": "complete_coefficients",
+    "records": 480,
+    "max_abs_deviation": 1.7763568394002505e-15
+  },
+  {
+    "interface": "frontend",
+    "library": "paulistrings",
+    "scope": "not_checked",
+    "records": 1500,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "frontend",
+    "library": "pennylane",
+    "scope": "complete_coefficients",
+    "records": 200,
+    "max_abs_deviation": 1.7763568394002505e-15
+  },
+  {
+    "interface": "frontend",
+    "library": "pennylane",
+    "scope": "not_checked",
+    "records": 460,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "frontend",
+    "library": "pytket",
+    "scope": "complete_coefficients",
+    "records": 188,
+    "max_abs_deviation": 0.0
+  },
+  {
+    "interface": "frontend",
+    "library": "pytket",
+    "scope": "not_checked",
+    "records": 472,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "frontend",
+    "library": "qiskit_so",
+    "scope": "complete_coefficients",
+    "records": 600,
+    "max_abs_deviation": 0.0
+  },
+  {
+    "interface": "frontend",
+    "library": "qiskit_so",
+    "scope": "not_checked",
+    "records": 1380,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "frontend",
+    "library": "qiskit_spo",
+    "scope": "complete_coefficients",
+    "records": 600,
+    "max_abs_deviation": 0.0
+  },
+  {
+    "interface": "frontend",
+    "library": "qiskit_spo",
+    "scope": "not_checked",
+    "records": 1380,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "frontend",
+    "library": "qulacs",
+    "scope": "complete_coefficients",
+    "records": 539,
+    "max_abs_deviation": 0.0
+  },
+  {
+    "interface": "frontend",
+    "library": "qulacs",
+    "scope": "not_checked",
+    "records": 1441,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "frontend",
+    "library": "stim",
+    "scope": "complete_coefficients",
+    "records": 600,
+    "max_abs_deviation": 1.7763568394002505e-15
+  },
+  {
+    "interface": "frontend",
+    "library": "stim",
+    "scope": "not_checked",
+    "records": 1380,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "frontend",
+    "library": "struqture",
+    "scope": "complete_coefficients",
+    "records": 600,
+    "max_abs_deviation": 2.6645352591003757e-15
+  },
+  {
+    "interface": "frontend",
+    "library": "struqture",
+    "scope": "not_checked",
+    "records": 1380,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "frontend",
+    "library": "symmer",
+    "scope": "complete_coefficients",
+    "records": 200,
+    "max_abs_deviation": 2.6645352591003757e-15
+  },
+  {
+    "interface": "frontend",
+    "library": "symmer",
+    "scope": "not_checked",
+    "records": 460,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "frontend",
+    "library": "zixy",
+    "scope": "complete_coefficients",
+    "records": 600,
+    "max_abs_deviation": 2.6645352591003757e-15
+  },
+  {
+    "interface": "frontend",
+    "library": "zixy",
+    "scope": "not_checked",
+    "records": 1380,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "native",
+    "library": "binsim",
+    "scope": "complete_coefficients",
+    "records": 160,
+    "max_abs_deviation": 0.0
+  },
+  {
+    "interface": "native",
+    "library": "binsim",
+    "scope": "not_checked",
+    "records": 500,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "native",
+    "library": "fast_pauli",
+    "scope": "complete_coefficients",
+    "records": 540,
+    "max_abs_deviation": 0.0
+  },
+  {
+    "interface": "native",
+    "library": "fast_pauli",
+    "scope": "not_checked",
+    "records": 1440,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "native",
+    "library": "fastfermion",
+    "scope": "complete_coefficients",
+    "records": 450,
+    "max_abs_deviation": 0.0
+  },
+  {
+    "interface": "native",
+    "library": "fastfermion",
+    "scope": "not_checked",
+    "records": 1530,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "native",
+    "library": "paulib",
+    "scope": "complete_coefficients",
+    "records": 540,
+    "max_abs_deviation": 0.0
+  },
+  {
+    "interface": "native",
+    "library": "paulib",
+    "scope": "not_checked",
+    "records": 1440,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "native",
+    "library": "pauliengine",
+    "scope": "complete_coefficients",
+    "records": 800,
+    "max_abs_deviation": 2.6645352591003757e-15
+  },
+  {
+    "interface": "native",
+    "library": "pauliengine",
+    "scope": "not_checked",
+    "records": 1140,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "native",
+    "library": "pauliengine",
+    "scope": "selected_coefficients",
+    "records": 40,
+    "max_abs_deviation": 0.0
+  },
+  {
+    "interface": "native",
+    "library": "paulistrings_jl",
+    "scope": "complete_coefficients",
+    "records": 180,
+    "max_abs_deviation": 0.0
+  },
+  {
+    "interface": "native",
+    "library": "paulistrings_jl",
+    "scope": "not_checked",
+    "records": 480,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "native",
+    "library": "qiskit_so",
+    "scope": "complete_coefficients",
+    "records": 540,
+    "max_abs_deviation": 0.0
+  },
+  {
+    "interface": "native",
+    "library": "qiskit_so",
+    "scope": "not_checked",
+    "records": 1440,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "native",
+    "library": "quantumclifford",
+    "scope": "complete_coefficients",
+    "records": 180,
+    "max_abs_deviation": 0.0
+  },
+  {
+    "interface": "native",
+    "library": "quantumclifford",
+    "scope": "not_checked",
+    "records": 480,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "native",
+    "library": "qulacs",
+    "scope": "complete_coefficients",
+    "records": 515,
+    "max_abs_deviation": 0.0
+  },
+  {
+    "interface": "native",
+    "library": "qulacs",
+    "scope": "not_checked",
+    "records": 1465,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "native",
+    "library": "stim",
+    "scope": "complete_coefficients",
+    "records": 180,
+    "max_abs_deviation": 0.0
+  },
+  {
+    "interface": "native",
+    "library": "stim",
+    "scope": "not_checked",
+    "records": 480,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "native",
+    "library": "struqture",
+    "scope": "complete_coefficients",
+    "records": 540,
+    "max_abs_deviation": 0.0
+  },
+  {
+    "interface": "native",
+    "library": "struqture",
+    "scope": "not_checked",
+    "records": 1440,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "native",
+    "library": "tket",
+    "scope": "complete_coefficients",
+    "records": 180,
+    "max_abs_deviation": 0.0
+  },
+  {
+    "interface": "native",
+    "library": "tket",
+    "scope": "not_checked",
+    "records": 480,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "native",
+    "library": "zixy",
+    "scope": "complete_coefficients",
+    "records": 540,
+    "max_abs_deviation": 0.0
+  },
+  {
+    "interface": "native",
+    "library": "zixy",
+    "scope": "not_checked",
+    "records": 1440,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "pairloop",
+    "library": "parts",
+    "scope": "not_checked",
+    "records": 80,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "pairloop",
+    "library": "pauliarray",
+    "scope": "not_checked",
+    "records": 80,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "pairloop",
+    "library": "paulie",
+    "scope": "not_checked",
+    "records": 80,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "pairloop",
+    "library": "pauliengine",
+    "scope": "not_checked",
+    "records": 80,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "pairloop",
+    "library": "pauliengine_dense",
+    "scope": "not_checked",
+    "records": 80,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "pairloop",
+    "library": "stim",
+    "scope": "not_checked",
+    "records": 80,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "pairloop",
+    "library": "unweighted",
+    "scope": "not_checked",
+    "records": 80,
+    "max_abs_deviation": null
+  },
+  {
+    "interface": "pairloop",
+    "library": "unweighted_dense",
+    "scope": "not_checked",
+    "records": 80,
+    "max_abs_deviation": null
+  }
+]
